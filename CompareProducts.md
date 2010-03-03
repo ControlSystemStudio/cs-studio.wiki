@@ -7,5 +7,5 @@ This table lists the content of each product.
 Some packages are available as binaries for various operating systems. The source code down-load includes the sources for all products offered by SNS. The complete sources are in the DESY CVS repository. 
 
 || ||[[Image(https://ics-web.sns.ornl.gov/css/images/css_uni.png)]][[BR]]'''Basic EPICS'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_sns.png)]][[BR]]'''SNS Office'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_sns.png)]][[BR]]'''SNS CCR'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_desy.png)]][[BR]]'''DESY SNS'''||
-||'''Best OPI Yet''' [[BR]] ''Operator Panel Editor Prototype''||X||X||X||O||
+||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype''||X||X||X||O||
 ||'''Data Browser''' [[BR]] '' 'Stripchart' live and archived data ''||X||X||X||X||
