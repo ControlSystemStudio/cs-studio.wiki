@@ -9,3 +9,7 @@
 == Developer Documentation ==
 
  * TracGuide -- Documenation for Trac (this wiki and issue tracking)
+
+== Collaborator Sites ==
+ * DESY: http://css.desy.de
+ * SNS: http://ics-web.sns.ornl.gov/css
