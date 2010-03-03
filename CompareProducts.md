@@ -22,7 +22,8 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''PV Utility''' [[BR]] ''Map Devices and IOCs to PVs'' ||     -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
 ||'''Rack Utility''' [[BR]] ''Locate devices in racks'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
 ||'''PV Fields''' [[BR]] ''View EPICS record info for PVs'' ||     -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
-||'''SNS ELog Support''' [[BR]] ''Interfaces various tools to SNS ELog'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''LogbookSupport''' [[BR]] ''Interfaces various tools to a Logbook'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''EMailSupport''' [[BR]] ''Interfaces various tools to a email'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
 ||'''Message Log Viewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
 ||'''BEAST GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     -- ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||
 ||'''LDAP Authentication &amp; Authorization''' [[BR]] ''Login support for alarm GUI and SDS'' ||      -- ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||
