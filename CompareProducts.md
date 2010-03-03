@@ -8,7 +8,7 @@ Some packages are available as binaries for various operating systems. The sourc
 
 || || [[Image(wiki:images:css_uni.png)]] [[BR]] '''Basic EPICS''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS Office''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS CCR''' || [[Image(wiki:images:css_desy.png)]] [[BR]] '''DESY SNS''' ||
 ||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
-||'''[wiki:DataBrowser]''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''DataBrowser''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Post Analyzer''' [[BR]] ''Basic fitting and correlation of Data Browser data'' ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
 ||'''Probe''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
 ||'''EPICS PV Tree''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
@@ -17,6 +17,28 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Therapist''' [[BR]] ''How do you feel about that?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''Clock''' [[BR]] ''Time to go home, yet?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
-||'''Channel Access Client''' [[BR]] ''EPICS network library'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''Channel Archive Client''' [[BR]] ''Access to 'old' Channel Archiver'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
-||'''RDB Archive Client''' [[BR]] ''Access to BEAUTY'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''LiveDataSupport''' [[BR]] ''Access to control system data'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''ArchiveSupport''' [[BR]] ''Access to historic data'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''PV Utility''' [[BR]] ''Map Devices and IOCs to PVs'' ||     -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''Rack Utility''' [[BR]] ''Locate devices in racks'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''PV Fields''' [[BR]] ''View EPICS record info for PVs'' ||     -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''SNS ELog Support''' [[BR]] ''Interfaces various tools to SNS ELog'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''Message Log Viewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''BEAST GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     -- ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''LDAP Authentication &amp; Authorization''' [[BR]] ''Login support for alarm GUI and SDS'' ||      -- ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''Kerberos + LDAP Authentication &amp; Authorization''' [[BR]] ''Login support ...'' ||  -- ||  -- ||  -- || [[Image(wiki:images:check.jpg)]] ||
+||'''Synoptic Display''' [[BR]] ''Operator Panel Editor'' ||    -- ||    -- ||    -- || [[Image(wiki:images:check.jpg)]] ||
+||'''Non-EPICS DAL Clients''' [[BR]] ''Network library for TINE, ...'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''Screenshot''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    -- ||    -- ||    -- || [[Image(wiki:images:check.jpg)]] ||
+||'''SNL Editor''' [[BR]] ''EPICS Sequencer IDE'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''DCT''' [[BR]] ''DESY Database Creation Tool'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''Namespace Tool''' [[BR]] ''DESY LDAP Access'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''AMS GUI''' [[BR]] ''GUI for DESY alarm management system'' ||     -- ||    -- ||    -- || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''Generic 'Welcome'''' [[BR]] ''Generic CSS Introduction, Channel Access setup info'' || [[Image(wiki:images:check.jpg)]] ||    -- ||    -- ||    -- ||
+||'''SNS-specific 'Welcome'''' [[BR]] ''CSS Introduction with SNS Example PVs'' ||    -- || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''DESY-specific 'Welcome'''' [[BR]] ''How to download optional plug-ins'' ||    -- ||    -- ||    -- || [[Image(wiki:images:check.jpg)]] ||
+||'''No Specific Settings''' [[BR]] ''Channel Access, Archive etc. not configured'' || [[Image(wiki:images:check.jpg)]] ||    -- ||    -- ||    -- ||
+||'''Settings for SNS Office Network''' [[BR]] ''Setup for SNS CA Gateway and Archives'' ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||    -- ||
+||'''Settings for SNS CCR''' [[BR]] ''Setup for SNS CCR IOCs etc.'' ||    -- ||    -- || [[Image(wiki:images:check.jpg)]] ||    -- ||
+||'''Settings for DESY''' [[BR]] ''Setup for DESY Kerberos, LDAP, JMS etc.'' ||    -- ||    -- ||    -- ||[[Image(wiki:images:check.jpg)]] ||
