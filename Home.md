@@ -15,7 +15,7 @@ of the page. WikiFormatting will give you a detailed description of
 available Wiki formatting commands.
 
 
-TracGuide is a good place to start.
+TracGuide is a very good place to start.
 
 Enjoy! [[BR]]
 ''The Trac Team''
