@@ -6,6 +6,6 @@ This table lists the content of each product.
 
 Some packages are available as binaries for various operating systems. The source code down-load includes the sources for all products offered by SNS. The complete sources are in the DESY CVS repository. 
 
-|| ||[[Image(https://ics-web.sns.ornl.gov/css/images/css_uni.png)]][[BR]]'''Basic EPICS'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_sns.png)]][[BR]]'''SNS Office'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_sns.png)]][[BR]]'''SNS CCR'''||[[Image(https://ics-web.sns.ornl.gov/css/images/css_desy.png)]][[BR]]'''DESY SNS'''||
-||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype''||X||X||X||O||
-||'''Data Browser''' [[BR]] '' 'Stripchart' live and archived data ''||X||X||X||X||
+|| || [[Image(https://ics-web.sns.ornl.gov/css/images/css_uni.png)]] [[BR]] '''Basic EPICS''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS Office''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS CCR''' || [[Image(wiki:images:css_desy.png)]] [[BR]] '''DESY SNS''' ||
+||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''Data Browser''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
