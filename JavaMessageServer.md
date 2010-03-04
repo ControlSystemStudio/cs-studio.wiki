@@ -4,6 +4,23 @@ The CSS MessageLog and the [wiki:BEAST Best Ever Alarm System Toolkit] use a Jav
 Specifically, the Apache ActiveMQ implementation of JMS.
 Download it from http://activemq.apache.org.
 
+JMS and the Apache ActiveMQ are very flexible.
+
+Fundamentally, JMS is a publish/subscribe mechanism:
+Publish messages to a named ''Topic'', subscribe to receive updates from a topic.
+There are many modes:
+ a. All subscribers get updates to topics of interest. When there's no subscriber, the messages are lost.
+ b. Each subscriber has a specific queue. While the subscriber is down, JMS buffers the messages until the subscriber connects again to read the messages.
+
+CSS uses mode (a), and the messages are MapMessages, i.e. tag/value maps.
+
+ActiveMQ supports several setups:
+ a. Single server
+ b. Master/Slave servers
+ c. Message forwarding between servers in various topologies
+
+For CSS use, (a) is all you need.
+
 == Minimal Setup ==
 Unpack the ActiveMQ package from the Apache web site, then
 {{{
@@ -52,7 +69,7 @@ To enable HTTP Transport, add these 2 jars from the xstream ZIP file to the JMS 
 }}}
 JMS clients that use the HTTP Transport need commons-httpclient in addition to activemq-all.
 
-Add this the JMS server activemq.xml file:
+Add this to the JMS server activemq.xml file:
 {{{
 <transportConnectors>
 ...
