@@ -3,8 +3,8 @@ The Data Browser is a CSS tool for displaying live and historic control system d
 
 [[Image(screenshot.png)]]
 
-== PV Access ==
-Live data is accessed via the utility.pv plugin which currently supports EPICS Channel Access as well as local, constant, and simulated PVs and allows plug-able extensions.
+Based on LiveDataSupport, it supports EPICS Channel Access as well as local, constant, and simulated PVs and allows plug-able extensions.
 
-== Historic Data Access == 
-Historic Data is accessed via the archivereader plugin which currently support the Channel Archiver and a new RDB-based archive data source.
+Historic Data is accessed via ArchiveSupport is extensible as well.
+
+The current plot can be emailed or logged via EmailSupport resp. LogbookSupport. 
