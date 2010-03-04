@@ -2,5 +2,9 @@
 
 This tool displays a Process Variable's value and the value of its inputs.
 
-While it uses the LiveDataSupport to obtain the PV's value, which in principle is portable to control systems other than EPICS, the PV Tree contains specific knowledge about the structure of EPICS records, looking for a PV's "RTYP" field to obtain the record type, then recursively reading a record's input links based on the record type.
+[[Image(screenshot.png)]]
+
+The EPICS network protocol does currently not support record introspection.
+The tool thus attempts to read a record's "RTYP" field to obtain the record type.
+A record-specific list of fields defined in the PV tree preferences is then used to read those fields. If their value appears to be another record name, the tool recurses into that record.
 
