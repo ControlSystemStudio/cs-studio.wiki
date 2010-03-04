@@ -11,7 +11,7 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''DataBrowser''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Post Analyzer''' [[BR]] ''Basic fitting and correlation of Data Browser data'' ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
 ||'''Probe''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
-||'''EPICS PV Tree''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''[EPICSPVTree EPICS PV Tree]''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''PACE''' [[BR]] ''Table editor for 'critical' PVs'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''RDB Table''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
