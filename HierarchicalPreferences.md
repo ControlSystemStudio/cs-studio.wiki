@@ -52,4 +52,4 @@ If a select installation at a site requires a few extra changes, for example a t
 
 
 == End User Settings ==
-Finally, the GUI code can offer Preference Pages via which the end user can change the settings.
+Finally, the GUI code can offer Preference Pages via which the end user can change the settings. Typically, these end-user settings are saved in the user's workspace, i.e. they persist for the user but don't change the settings of other users or even the site-wide defaults. Details depend on the preference store that the code uses when creating the preference page.
