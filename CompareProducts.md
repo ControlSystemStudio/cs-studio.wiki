@@ -16,7 +16,7 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''[wiki:RDBTableEditor RDB Table Editor]''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Therapist''' [[BR]] ''How do you feel about that?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
-||'''Clock''' [[BR]] ''Time to go home, yet?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''[wiki:Clock]''' [[BR]] ''Time to go home, yet?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''LiveDataSupport''' [[BR]] ''Access to control system data'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''ArchiveSupport''' [[BR]] ''Access to historic data'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''PV Utility''' [[BR]] ''Map Devices and IOCs to PVs'' ||     - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
