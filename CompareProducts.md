@@ -21,7 +21,7 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''ArchiveSupport''' [[BR]] ''Access to historic data'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''PV Utility''' [[BR]] ''Map Devices and IOCs to PVs'' ||     - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''Rack Utility''' [[BR]] ''Locate devices in racks'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
-||'''PV Fields''' [[BR]] ''View EPICS record info for PVs'' ||     - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''[wiki:PVFieldsViewer PV Fields]''' [[BR]] ''View EPICS record info for PVs'' ||     - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''LogbookSupport''' [[BR]] ''Interfaces various tools to a Logbook'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''EmailSupport''' [[BR]] ''Interfaces various tools to a email'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''Message Log Viewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||
