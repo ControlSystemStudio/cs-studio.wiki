@@ -37,4 +37,4 @@ The default RCP IDE includes Draw3D and GEF, but not the sources which can be us
  * If they're still not used:
   1. Eclipse Preferences, Plug-in Development, target Platform
   1. "Edit" the active platform
-   1. "Add" the directory that contains the source plugins
+  1. "Add" the directory that contains the source plugins
