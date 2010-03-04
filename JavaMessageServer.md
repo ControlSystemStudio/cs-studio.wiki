@@ -12,7 +12,7 @@ There are many modes:
  a. All subscribers get updates to topics of interest. When there's no subscriber, the messages are lost.
  b. Each subscriber has a specific queue. While the subscriber is down, JMS buffers the messages until the subscriber connects again to read the messages.
 
-CSS uses mode (a), and the messages are MapMessages, i.e. tag/value maps.
+CSS uses mode (a), and the messages are !MapMessages, i.e. tag/value maps.
 
 ActiveMQ supports several setups:
  a. Single server
@@ -80,7 +80,7 @@ Your JMS server will now offer a http transport that clients can access under
 {{{
    failover:(http://host-name:61618)
 }}}
-Use the real host name! 'localhost' will not work as a host-name, unless you really __only__ want local clients which use "http://localhost:61618" to connect!
+Use the real host name! 'localhost' will not work as a host-name, unless you really __only__ want local clients which use "!http://localhost:61618" to connect!
 
 When using JMS with HTTP transport, it's then easy to configure an Apache HTTPD as a Proxy to that JMS server, so no firewall exception is needed for JMS.
 
