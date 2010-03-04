@@ -13,7 +13,8 @@ Each plugin with configurable settings has a file "preferences.ini" that
 # Example preferences.ini for plugin org.csstudio.demo
 
 # Enable the super feature.
-enable_super=true
+# Set to 'on', 'off' or 'automatic' which enables it whenever possible
+enable_super=automatic
 
 # URL of server where the super feature connects
 url=http://localhost/superdata
