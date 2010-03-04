@@ -13,7 +13,7 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''Probe''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
 ||'''[wiki:EPICSPVTree EPICS PV Tree]''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''PACE''' [[BR]] ''Table editor for 'critical' PVs'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
-||'''RDB Table''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''[wiki:RDBTableEditor RDB Table Editor]''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Therapist''' [[BR]] ''How do you feel about that?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''Clock''' [[BR]] ''Time to go home, yet?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
