@@ -21,7 +21,7 @@ CSS uses JMS the !MapMessage type with these mandatory elements:
  * CLASS: Name of (Java) class were message was created
  * NAME: Name of Java method
  * FILENAME: Source file
- * APPLICATION_ID: Application (CSS, AlarmServer, ..)
+ * APPLICATION_ID: Application (CSS, !AlarmServer, ..)
  * HOST: Host name running the application
  * USER: User name
 
