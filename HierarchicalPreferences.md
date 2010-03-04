@@ -21,6 +21,11 @@ url=http://localhost/superdata
 
 The Eclipse preference service for a plugin will automatically use this file.
 
+Note that Eclipse offers more ways to establish defaults, which are discouraged for CSS:
+ 1. Defaults hardcoded in calls to the preference service. These are difficult to find in the code.
+ 1. Preference Initializer defined in plugin.xml. This again hides the preference tags and their default values in the code.
+
+Putting the defaults into preferences.ini seems the best way to define and document them.
 
 == Product (Site) Defaults ==
 When bundling plugins into a site-specific product, a file "plugin_customization.ini" in the product plugin is automatically used by Eclipse to override settings.
@@ -35,6 +40,7 @@ org.csstudio.demo/url=http://my.site.org/mysuperdata
 
 This way, "your" product has the settings for "your" site built-in.
 
+If you wonder about the names of preference settings supported by each plugin, consult the preferences.ini of the respective plugin.
 
 == Slight Tweaks to the Site Defaults == 
 If a select installation at a site requires a few extra changes, for example a test network installation needs settings that differ from your main campus network, put those into a file with the same format as "plugin_customization.ini", for example "testnet.ini", and run the product with a command-line option
