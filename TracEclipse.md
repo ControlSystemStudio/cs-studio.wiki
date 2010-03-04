@@ -3,11 +3,14 @@
 == Configure Trac Access ==
  1. Open the "Task List" view
  1. "Add Repository" from view menu
- 1. "Install more Connectors" when Trac is not listed
+ 1. If Trac is not on the list of supported repositories, press "Install more Connectors".
  1. Finally "Add Repository" with 
   * Server: https://sourceforge.net/apps/trac/cs-studio
   * Label: Anything
   * Additional Settings, Access Type: Web
+
+This is for Eclipse 3.5.1.
+Eclipse 3.4 doesn't seem to have the convenient "Install more Connectors" button in the Add Repository dialog.
 
 == View Tickets ==
  1. Open the "Task List" view
