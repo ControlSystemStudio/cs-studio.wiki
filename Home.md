@@ -8,10 +8,13 @@
 
 == Developer Documentation ==
 
- * TracGuide -- Documenation for Trac (this wiki and issue tracking)
+ * TracGuide -- Documentation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
  * [wiki:Building Building CSS from sources]
- * HierarchicalPreferences
+ * HierarchicalPreferences -- How to customize CSS for your site
+ * JavaMessageServer
+ * MessageLog
+ 
 
 == Collaborator Sites ==
  * DESY: http://css.desy.de
