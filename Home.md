@@ -10,6 +10,8 @@
 
  * TracGuide -- Documenation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
+ * [Building Building CSS from sources]
+ * HierarchicalPreferences
 
 == Collaborator Sites ==
  * DESY: http://css.desy.de
