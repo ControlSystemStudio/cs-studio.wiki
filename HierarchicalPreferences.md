@@ -1,6 +1,6 @@
 = Hierarchical Preferences =
 
-Eclipse has a preference system that allows each plugin to provide default settings, but the builder of a "product" can then add site-specific settings, and finally the user might be able to adjust them. This describes the suggested use for CSS
+Eclipse has a preference system that allows each plugin to provide default settings. The builder of a "product" can then add site-specific settings, and finally the user might be able to adjust them. This describes the suggested use for CSS
 
 == Plugin Defaults ==
 
