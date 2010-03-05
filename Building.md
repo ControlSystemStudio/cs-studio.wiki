@@ -1,5 +1,7 @@
 = Building CSS from Sources =
 
+[[PageOutline]]
+
 == Prerequisites ==
  1. Sun or Apple Java SDK. Not just JRE. 
  1. Eclipse for RCP/Plug-in Developers.
@@ -38,3 +40,22 @@ The default RCP IDE includes Draw3D and GEF, but not the sources which can be us
   1. Eclipse Preferences, Plug-in Development, target Platform
   1. "Edit" the active platform
   1. "Add" the directory that contains the source plugins
+
+== UML Diagrams ==
+Some plugin sources contain UML class diagrams. Typically in a {{{doc}}} subdirectory, these are illustrational, meant to describe the source code.
+The source code is not auto-generated from a complete UML description.
+
+The Eclipse UML2 Tools are required to directly open and edit the *.umlclass files.
+To add them via the update manager from within the IDE:
+ * Help/Install New Software...
+ * Main Eclipse site (at that time http://download.eclipse.org/releases/galileo).
+ * Select Modeling/UML2 Tools
+Dependencies were downloaded automatically.
+
+To simply view the diagrams, an image should also be included, for example:
+{{{
+ # Diagram for Eclipse UML2 Tools:
+ org.csstudio.trends.databrowser2/doc/Data Browser.umlclass
+ # Screenshot for viewing:
+ org.csstudio.trends.databrowser2/doc/Data Browser.png
+}}} 
