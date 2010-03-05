@@ -6,6 +6,7 @@
 
  * [wiki:Applications CSS Applications] -- The general idea behind CSS
  * CompareProducts -- Compare the different distributions of CSS
+ * [wiki:Workspaces Workspaces] -- Where to store files in CSS
 
 == Developer Documentation ==
 
