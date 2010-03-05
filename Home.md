@@ -4,7 +4,7 @@
 
 == User Documentation ==
 
- * [wiki:Idea Idea] -- The general idea behind CSS
+ * [wiki:Applications CSS Applications] -- The general idea behind CSS
  * CompareProducts -- Compare the different distributions of CSS
 
 == Developer Documentation ==
