@@ -31,7 +31,7 @@ This table lists the content of several such products which are available from C
 ||'''EmailSupport''' [[BR]] ''Interfaces various tools to a email'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''MessageLogViewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||
 ||'''[wiki:BEAST] GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
-||'''LDAP Authentication &amp; Authorization''' [[BR]] ''Login support for alarm GUI and SDS'' ||      - ||    - || [[Image(wiki:images:check.jpg)]] ||  - ||
+||'''LDAP Authentication and Authorization''' [[BR]] ''Login support for alarm GUI and SDS'' ||      - ||    - || [[Image(wiki:images:check.jpg)]] ||  - ||
 ||'''Kerberos + LDAP Authentication &amp; Authorization''' [[BR]] ''Login support ...'' ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]] ||
 ||'''Synoptic Display''' [[BR]] ''Operator Panel Editor'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
 ||'''Screenshot''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
