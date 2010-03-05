@@ -1,10 +1,15 @@
 = Compare CSS Products =
 
-CSS is a collection of Eclipse Plug-ins which then get combined into a '''Product'''. We offer a Basic EPICS product where the startup screen guides you through the EPICS Channel Access settings. Other products are pre-configured for the SNS Office network or control room, and include support for the SNS ELog, Oracle Database, and Alarm System.
+CSS is a collection of Eclipse Plug-ins.
 
-This table lists the content of each product.
+System integrators select plug-ins that they want to offer to their users,
+define the site-specific [wiki:HierarchicalPreferences settings] for access to network, database etc.,
+add a 'Welcome' screen that guides users through their initial steps,
+and the result is then a '''Product'''.
 
-Some packages are available as binaries for various operating systems. The source code down-load includes the sources for all products offered by SNS. The complete sources are in the DESY CVS repository. 
+This table lists the content of several such products which are available from CSS collaborators including
+ * DESY: http://css.desy.de
+ * SNS: http://ics-web.sns.ornl.gov/css
 
 || || [[Image(wiki:images:css_uni.png)]] [[BR]] '''Basic EPICS''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS Office''' || [[Image(wiki:images:css_sns.png)]] [[BR]] '''SNS CCR''' || [[Image(wiki:images:css_desy.png)]] [[BR]] '''DESY SNS''' ||
 ||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
