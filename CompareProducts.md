@@ -10,9 +10,9 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''[https://ics-web.sns.ornl.gov/css/boy.html Best OPI Yet]''' [[BR]] ''Operator Panel Editor Prototype'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''DataBrowser''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Post Analyzer''' [[BR]] ''Basic fitting and correlation of Data Browser data'' ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
-||'''Probe''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
+||'''[wiki:Probe]''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||
 ||'''[wiki:EPICSPVTree EPICS PV Tree]''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''PACE''' [[BR]] ''Table editor for 'critical' PVs'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''[wiki:PACE]''' [[BR]] ''Table editor for 'critical' PVs'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''[wiki:RDBTableEditor RDB Table Editor]''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Therapist''' [[BR]] ''How do you feel about that?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
@@ -25,7 +25,7 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''LogbookSupport''' [[BR]] ''Interfaces various tools to a Logbook'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''EmailSupport''' [[BR]] ''Interfaces various tools to a email'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''MessageLogViewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||
-||'''BEAST GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''[wiki:BEAST] GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''LDAP Authentication &amp; Authorization''' [[BR]] ''Login support for alarm GUI and SDS'' ||      - ||    - || [[Image(wiki:images:check.jpg)]] ||  - ||
 ||'''Kerberos + LDAP Authentication &amp; Authorization''' [[BR]] ''Login support ...'' ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]] ||
 ||'''Synoptic Display''' [[BR]] ''Operator Panel Editor'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
@@ -38,7 +38,8 @@ Some packages are available as binaries for various operating systems. The sourc
 ||'''Generic 'Welcome'''' [[BR]] ''Generic CSS Introduction, Channel Access setup info'' || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||   - ||
 ||'''SNS-specific 'Welcome'''' [[BR]] ''CSS Introduction with SNS Example PVs'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||
 ||'''DESY-specific 'Welcome'''' [[BR]] ''How to download optional plug-ins'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
-||'''No Specific Settings''' [[BR]] ''Channel Access, Archive etc. not configured'' || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||    - ||
-||'''Settings for SNS Office Network''' [[BR]] ''Setup for SNS CA Gateway and Archives'' ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||
-||'''Settings for SNS CCR''' [[BR]] ''Setup for SNS CCR IOCs etc.'' ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
-||'''Settings for DESY''' [[BR]] ''Setup for DESY Kerberos, LDAP, JMS etc.'' ||    - ||    - ||    - ||[[Image(wiki:images:check.jpg)]] ||
+||'''[HierarchicalPreferences No Specific Settings]''' [[BR]] ''Channel Access, Archive etc. not configured'' || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||    - ||
+||'''[HierarchicalPreferences Settings for SNS Office Network]''' [[BR]] ''Setup for SNS CA Gateway and Archives'' ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||
+||'''[HierarchicalPreferences Settings for SNS CCR]''' [[BR]] ''Setup for SNS CCR IOCs etc.'' ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''[HierarchicalPreferences Settings for DESY]''' [[BR]] ''Setup for DESY Kerberos, LDAP, JMS etc.'' ||    - ||    - ||    - ||[[Image(wiki:images:check.jpg)]] ||
+
