@@ -17,7 +17,6 @@
  * JavaMessageServer
  * MessageLog
  
-
 == Collaborator Sites ==
  * DESY: http://css.desy.de
  * SNS: http://ics-web.sns.ornl.gov/css
