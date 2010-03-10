@@ -19,6 +19,13 @@ Eclipse on OS X can build products for Windows, Linux, OS X, ... when the "Delta
 Same for Linux.
 Eclipse on Windows can do this with limitations: The file permissions of the generated product for Linux will not be "executable" because the Windows file system doesn't have that notion.
 
+Obtaining the delta pack is surprisingly hard. For Eclipse 3.5.2, aka eclipse-rcp-galileo-SR2, this seems to work:
+ 1. Goto http://www.eclipse.org/, "Downloads"
+ 1. Click "Projects" (in my web browser, nothing happened until clicking "Packages" and "Projects" several times)
+ 1. Select "Eclipse Project", which leads to http://download.eclipse.org/eclipse/downloads/
+ 1. Select the correct version ("3.5.2")
+ 1. Locate "Delta Pack", eclipse-3.5.2-delta-pack.zip
+
 Simply unzipping the delta pack into the IDE installation allows the __headless__ build for multiple platforms.
 With 3.5.1, however, the delta pack plugins are not recognized by the IDE when simply unpacking them into the eclipse/plugins directory, resulting in errors when trying to export a product from within the IDE for multiple platforms.
   
