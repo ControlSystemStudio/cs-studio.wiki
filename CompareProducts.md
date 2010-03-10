@@ -47,4 +47,5 @@ This table lists the content of several such products which are available from C
 ||'''[HierarchicalPreferences Settings for SNS Office Network]''' [[BR]] ''Setup for SNS CA Gateway and Archives'' ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||
 ||'''[HierarchicalPreferences Settings for SNS CCR]''' [[BR]] ''Setup for SNS CCR IOCs etc.'' ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''[HierarchicalPreferences Settings for DESY]''' [[BR]] ''Setup for DESY Kerberos, LDAP, JMS etc.'' ||    - ||    - ||    - ||[[Image(wiki:images:check.jpg)]] ||
+||'''CVS Support''' [[BR]] ''Access to CVS repository from within CSS.'' ||    - ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||
 
