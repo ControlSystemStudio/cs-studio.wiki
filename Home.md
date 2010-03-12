@@ -14,8 +14,8 @@
  * [TracEclipse Access tickets in Eclipse/Mylyn]
  * [wiki:Building Building CSS from sources]
  * HierarchicalPreferences -- How to customize CSS for your site
- * JavaMessageServer
- * MessageLog
+ * JavaMessageServer -- Optional for logging, required for alarm handling
+ * MessageLog -- Persistent message log in relational database
  * [wiki:AuthAndAuth Authentication and Authorization]
  
 == Collaborator Sites ==
