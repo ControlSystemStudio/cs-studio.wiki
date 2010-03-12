@@ -16,6 +16,7 @@
  * HierarchicalPreferences -- How to customize CSS for your site
  * JavaMessageServer
  * MessageLog
+ * [wiki:AuthAndAuth Authentication and Authorization]
  
 == Collaborator Sites ==
  * DESY: http://css.desy.de
