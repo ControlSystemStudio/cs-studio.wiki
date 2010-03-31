@@ -2,9 +2,8 @@
 = SNL Editor =
 '''Purpose: Editor for the State Notation Language (SNL)'''
 
-The State Notation Language is a superset of the C language, used for programming EPICS-based IOCs. The SNL perspective aids in editing through syntax highlighting, code completion and outline-based navigation in the source code.
-
-'''Steps in using the SNL Development perspective:'''
+The State Notation Language is a superset of the C language, used for programming EPICS-based IOCs. The SNL perspective aids in editing through syntax highlighting, display of problems, code completion and outline-based navigation in the source code.[[BR]]
+A brief introduction for using the SNL Development perspective follows.
 
 == SNL Development Perspective ==
 Open the SNL Development perspective (resetting it if appropriate) so your display has a layout similar to this one:[[BR]]
@@ -68,5 +67,7 @@ The actual amount of source code which is stored in the local history is a matte
 
 == Compilation (not yet available) ==
 Finally your source code will be ready to be compiled. However, this is currently not supported (for non-DESY versions).
+
+== Documentation ==
 Documentation for the State Notation Language is available from the Argonne National Laboratory at the EPICS Home http://www.aps.anl.gov/epics/
 
