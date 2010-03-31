@@ -35,7 +35,7 @@ This table lists the content of several such products which are available from C
 ||'''[wiki:AuthAndAuth Kerberos + LDAP Authentication and Authorization]''' [[BR]] ''Login support ...'' ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]] ||
 ||'''Synoptic Display''' [[BR]] ''Operator Panel Editor'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
 ||'''Screenshot''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||
-||'''SNL Editor''' [[BR]] ''EPICS Sequencer IDE'' ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||
+||'''[wiki:SnlEditor SNL Editor]''' [[BR]] ''EPICS Sequencer IDE'' ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''DCT''' [[BR]] ''DESY Database Creation Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||
 ||'''Namespace Tool''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||
