@@ -3,7 +3,8 @@
 '''Purpose: Editor for the State Notation Language (SNL)'''
 
 The State Notation Language is a superset of the C language, used for programming EPICS-based IOCs. The SNL perspective aids in editing through syntax highlighting, display of problems, code completion and outline-based navigation in the source code.[[BR]]
-A brief introduction for using the SNL Development perspective follows.
+
+[[PageOutline(2-3, A brief introduction for using the SNL Development perspective follows, inline)]]
 
 == SNL Development Perspective ==
 Open the SNL Development perspective (resetting it if appropriate) so your display has a layout similar to this one:[[BR]]
