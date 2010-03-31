@@ -38,7 +38,7 @@ Now double click a file containing source code from the navigator. The editor wi
 
 [[Image(SNL Editor And Outline With Selection.png)]][[BR]]
 
-Code Completion helps in editing:[[BR]]
+Code Completion (triggered by Ctrl-Space as usual) helps in editing:[[BR]]
 
 [[Image(SNL Editor Code Completion.png)]][[BR]]
 
