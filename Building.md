@@ -7,10 +7,36 @@
  1. Eclipse for RCP/Plug-in Developers.
 
 == In IDE ==
+During development, products are run from within the IDE. This also allows full source code debugging.
  1. Open the *.product' file
- 1. Run 'export'
+ 1. Use the '... export ..' link in the "Overview" tab
+
+=== Step-by-Step Example ===
+Eventually, you should directly connect to the source repository, but in this example we assume you obtained a specific snapshot of the sources,
+for example sns_css_src_1.1.2.tgz from the SNS web page, and you want to build the Archive Engine product.
+
+ 1. Create some 'my_workspace' directory, unzip all the files onto that. You now have 'workspace' with a bunch of org.csstudio.* and other subdirs.
+ 1. Start Eclipse. It should be th e"Eclipse for RCP/Plug-in Developers" version, at the time of this writing eclipse-rcp-galileo-SR2-linux-gtk.tar.gz, eclipse-rcp-galileo-SR2-macosx-carbon.tar or the Windows version.
+ 1. When prompted for a workspace, use 'my_workspace'.
+ 1. The workspace directory on the disk contains all the plugins, but you have to tell Eclipse that you actually want to use them. The Eclipse Package Explorer will not show them until you do this:
+  * File/Import, General, Existing Projects into Workspace.
+  * Select root directory: That workspace.
+  * By default all the plugins on the disk will be selected. Press Finish.
+  * It may take some time for Eclipse to compile all the sources. There should be no errors, i.e. in the package explorer there should be no red marks on any plugin.
+ 1. In org.csstudio.archive.engine, open the !ArchiveEngine.product file.
+ 1. In the "Overview" tab, press "Synchronize", "Launch an Eclipse Application" or "Debug ..." to run the product from within the IDE. It should start.
+ 1. The archive engine will actually exit with an error message because it requires more command-line arguments. You could go into Run/Run Configurations.. and supply the required command-line arguments to run/debug the product from within the IDE, but the main point here is that the product should start. There should be no errors regarding missing plugins or compilation problems.
+ 1. To export the product: Press the "Eclipse Product export wizard" link in the !ArchiveEngine.product Overview tab.
+  * Root directory: !ArchiveEngine
+  * Directory: /tmp
+  * Generate metadata repository: Uncheck(!) that option!
+  * Finish.
+
+You should now have a directory /tmp/ArchiveEngine which contains an "ArchiveEngine" executable.
+
 
 == Headless ==
+For nightly builds, the 'headless' generation of Eclipse products from the command-line might be more convenient, but it does require you to create configuration files and scripts.
  1. Read Eclipse online docs
  1. See scripts in org.csstudio.sns.updatesite or DESY web page
 
