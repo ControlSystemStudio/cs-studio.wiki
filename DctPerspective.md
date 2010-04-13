@@ -166,14 +166,39 @@ If something fails, you may use the demo database named '''!SimpleDemo.db'''. It
 dbLoadRecords("./SimpleDemo.db")
 dbLoadRecords("./AlarmDemo.db")
 }}}
-The database !SimpleDemo.db is already at its correct place. If you have trouble installing !AlarmDemo.db you may comment out the line
+The database '''!SimpleDemo.db''' is already at its correct place. If you have trouble installing '''!AlarmDemo.db''' you may comment out the line
 {{{
 #dbLoadRecords("./AlarmDemo.db")
 }}}
 
 To find out about the existing EPICS record names you may load the demo database into the editor. It will tell you this:[[BR]]
 
-[[Image(210)]][[BR]]
+[[Image(210 - Showing Record Names Of SimpleDemo.png)]][[BR]]
 
-Now you may use '''Probe''' and '''EPICS PV Hierarchy''' again.
+Now you may use '''Probe''' and '''EPICS PV Hierarchy''' again to inspect the running SoftIOC.
+
+== Defining Prototypes using Prototypes ==
+Now we are going to take a look at the '''!SimpleDemo.db''' database. Please load it into the editor, if not already done. You will notice another prototype with the name '''!SawAndIncr''' and two instances named '''!SawAndIncr0/1'''.[[BR]]
+
+[[Image(220 - Showing Outline Of SimpleDemo.png)]][[BR]]
+
+Select the prototype '''!SawAndIncr''' in the outline. The instance view will tell you, that indeed the two new instances are derived from this prototype.
+
+[[Image(230 - Showing Instances Of SawAndIncr Prototype.png)]][[BR]]
+
+To define such a structured beast, proceed in the following way:
+ * Add a new prototype and give it a name.
+ * Now add an '''instance''' to the new prototype. You will be asked, which prototype the instance should be based on.
+ * For this example, the Sawtooth prototype has been selected.
+ * Along with the newly created instance of Sawtooth, a record (called '''Incrementer''') is added. It will give us a sequence of numbers. This record is again of type '''calc'''. Inspect its fields, esp. the '''Epics Name''' in the '''Common Settings''' section and the calculation (delivering 1, 3, 7, 15 and so on).
+ * In the '''!SawAndIncr0''' instance, only the instance name is defined.
+   * In the local !Sawtooth instance, the usual parameters are defined, setting the ranges.
+   * The name is bound to the name from the outer scope.
+   * But the increment no longer is given as a constant as in the previously defined instances, but uses the local incrementer as a function.
+
+[[Image(240 - Showing Parameters Of Sawtooth Instance.png)]][[BR]]
+
+
+
+
 
