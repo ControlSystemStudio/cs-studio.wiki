@@ -31,7 +31,7 @@ name it MyDCT.css-dct and store it in the sample project folder.[[BR]]
 [[Image(040 - Name And Save New DCT File.png)]][[BR]]
 
 To provide the DCT with the metadata for the current EPICS version, you have to tell the DCT file which '''database definition file''' it shall use. 
-Pick the '''test.dbd''' file:[[BR]]
+Simply click into the value field of the '''DBD File Path''' property. The Resource Finder will open. Pick the '''test.dbd''' file:[[BR]]
 
 [[Image(045 - Select DBD File.png)]][[BR]]
 
@@ -42,17 +42,17 @@ In general you work from the outline view, using the context menu with the mouse
 
 [[Image(050 - Creating Items In Outline View.png)]][[BR]]
 
-There are four kinds of items you may create: '''Folders''', '''Prototypes''', '''Instances''' and '''Records'''.[[BR]]
+There are four kinds of items you may create: '''Folders''', '''Instances''', '''Prototypes''' and '''Records'''.[[BR]]
 
-Folders are the usual means for organizing your items, there is nothing special about them. For a larger system you may want to create folders to separate Prototypes and Instances, so let us start this way for this demo too.[[BR]]
+Folders are the usual means for organizing your items, there is nothing special about them. For a larger system you may want to create folders to separate Prototypes and Instances, so let us start this way for this demo too. The following outline already contains these folders.[[BR]]
 
 [[Image(055 - Creating Folders.png)]][[BR]]
 
 == Creating a prototype ==
-In the prototype folder, you create a prototype using the context menu. In the editor several form fields grouped in sections will show up. You should enter a telling name in the Name field (in the Common Settings section), this will be used for identifying your prototype inside DCT.
-For the time being, nothing will be entered in the Properties section, so it may be left collapsed.[[BR]]
+In the prototype folder, you create a prototype using the context menu. In the editor several form fields grouped in sections will show up. You should enter a telling name in the Name field (in the '''Common Settings''' section), this will be used for identifying your prototype inside DCT.
+For the time being, nothing will be entered in the '''Properties''' section, so it may be left collapsed.[[BR]]
 
-The Parameter section makes up the essential section. Here you enter the names of the parameters which you may later give values to to create instances. Sounds complicated? Not at all. We are going to create a simple generator for a sawtooth function. The following parameters will come in handy:[[BR]]
+The '''Parameter''' section makes up the essential section. Here you enter the names of the parameters which you may later give values to to create instances. Sounds complicated? Not at all. We are going to create a simple generator for a sawtooth function. The following parameters will come in handy:[[BR]]
 
  * '''dispMin, dispMax''' give the bounds of the display
  * '''lolo, hihi''' give the bounds of the major alarm zone
@@ -71,7 +71,7 @@ Ok, let us go. Add a record for the prototype using the context menu of the outl
 
 [[Image(065 - Creating Record For Sawtooth Prototyp.png)]][[BR]]
 
-Now we have to define the calc record based on the parameters. Most important are the Name and the Epics Name, the latter being based on a parameter. Enter them like shown here[[BR]]
+Now we have to define the calc record based on the parameters. Most important are the Name and the Epics Name, the latter being based on the '''name parameter''' of the prototype. Enter them like shown here[[BR]]
 
 [[Image(067 - Entering EPICSName Into Prototype Record.png)]][[BR]]
 
