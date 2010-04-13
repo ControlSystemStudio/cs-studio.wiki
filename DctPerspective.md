@@ -177,8 +177,10 @@ To find out about the existing EPICS record names you may load the demo database
 
 Now you may use '''Probe''' and '''EPICS PV Hierarchy''' again to inspect the running SoftIOC.
 
+There is also a file named '''!MyDCTReady.css-dct''', which contains the result of this tutorial so far.
+
 == Defining Prototypes using Prototypes ==
-Now we are going to take a look at the '''!SimpleDemo.db''' database. Please load it into the editor, if not already done. You will notice another prototype with the name '''!SawAndIncr''' and two instances named '''!SawAndIncr0/1'''.[[BR]]
+Now we are going to take a look at the '''!SimpleDemo.css-dct'''. Please load it into the editor, if not already done. You will notice another prototype with the name '''!SawAndIncr''' and two instances named '''!SawAndIncr0/1'''.[[BR]]
 
 [[Image(220 - Showing Outline Of SimpleDemo.png)]][[BR]]
 
