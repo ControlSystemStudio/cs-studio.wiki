@@ -53,3 +53,14 @@ If a select installation at a site requires a few extra changes, for example a t
 
 == End User Settings ==
 Finally, the GUI code can offer Preference Pages via which the end user can change the settings. Typically, these end-user settings are saved in the user's workspace, i.e. they persist for the user but don't change the settings of other users or even the site-wide defaults. Details depend on the preference store that the code uses when creating the preference page.
+
+
+== Passwords ==
+The CSS !SecureStorage and !PasswordFieldEditor allow to keep preferences for passwords encrypted.
+It is for example used to store passwords for accessing the relational database of the SNS alarm and archive system.
+The typical use case is like this:
+ * System administrator installs CSS
+ * System administrator starts CSS and enters the passwords once in the preference GUI
+Since the !SecureStorage and !PasswordFieldEditor store the passwords in an encrypted file in the CSS install location, these passwords now
+apply to all instances of CSS. Contrary to the default way of storing preference settings from the GUI, they are not held in the user's workspace,
+so there is no need for each user to know and enter the passwords again.
