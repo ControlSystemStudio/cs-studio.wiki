@@ -146,11 +146,25 @@ Usually the extension .db is used for EPICS database files so we will give the r
 [[Image(175 - Save DB File.png)]][[BR]]
 
 == Running the Soft-IOC ==
-This database can be run in a so-called SoftIOC (this is supported only under Windows). Copy SoftIOC.zip from the Sample Project Folder to some other place (e.g. C:\SoftIOC) and unzip it. Now copy '''!AlarmDemo.db''' into the demo folder. Then start the SoftIOC with the '''RunSoftIOC.bat''' command. To stop it, simply type '''exit''' at its prompt.[[BR]]
+This database can be run in a so-called SoftIOC (this is supported only under Windows). Copy '''SoftIOC.zip''' from the Sample Project Folder to some other place (e.g. C:\SoftIOC) and unzip it. Now copy '''!AlarmDemo.db''' into the demo folder. Then start the SoftIOC with the '''RunSoftIOC.bat''' command. To stop it, simply type '''exit''' at its prompt.[[BR]]
 
 == Finally watching the IOC work ==
-Now you can take a look at the two sawtooth generators. Select the '''CSS Standard perspective''' and start two '''Probe''' views (the second one will open when you press the control key too) and an '''EPICS PV Hierarchy''', all from the '''CSS'''->'''Diagnostic Tools''' menu. The EPICS-Names are well known to you (SawCalc0/1 resp.). You will need to arrange the views properly to achieve the following layout:[[BR]]
+Now you can take a look at the two sawtooth generators. Select the '''CSS Standard perspective''' and start two '''Probe''' views (the second one will open when you press the control key too) and an '''EPICS PV Hierarchy''', all from the '''CSS'''->'''Diagnostic Tools''' menu. The EPICS-Names are well known to you (!SawCalc0/1 resp.). If not, have a look at the names with the selection '''Record Names''' from the combobox in the upper left corner of the '''Preview DB-File''' tab
+
+[[Image(190 - Showing Record Names.png)]][[BR]]
+
+You will need to arrange the views properly to achieve the following layout:[[BR]]
 
 [[Image(200 - Standard Perspective With Two Instances.png)]][[BR]]
 
 Watching the generators do their work will hopefully be a reward for all your activities.[[BR]]
+
+== Troubleshooting ==
+If something fails, you may use the demo database named '''!SimpleDemo.db'''. It is already contained in the SoftIOC, so you only have to start the SoftIOC running '''RunSoftIOC.bat''' as explained above. There is a file named '''st.cmd''', which contains the ((omitted))
+
+To find out about the existing EPICS record names you may load the demo database into the editor. It will tell you this:[[BR]]
+
+[[Image(210)]][[BR]]
+
+Now you may use '''Probe''' and '''EPICS PV Hierarchy''' again.
+
