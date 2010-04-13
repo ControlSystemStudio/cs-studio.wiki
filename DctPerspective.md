@@ -5,7 +5,7 @@
 
 Usually during the creation of EPICS-Databases a lot of redundant information has to be entered. The DCT perspective offers an editor and three views to aid in this task. A DCT-source file (this is an xml-file with the ending .css-dct) contains information about so-called '''prototypes''', '''instances''' and '''records'''. The '''records''' are parameterized versions of EPICS records. The '''instances''' are used to create an EPICS-Database file, the '''prototypes''' are used to allow for easy construction of the instances. Prototypes are a means for structuring the system by grouping sets of parameters. Prototypes may be nested which gives you a lot of flexibility at hand. Based on the prototypes, instances are created. Instances represent EPICS-records. They are created by binding values to the parameters of the prototypes. Well, now we are about to try it ...[[BR]]
 
-[[PageOutline(2-3, A brief introduction for using the DCT erspective follows, inline)]]
+[[PageOutline(2-3, A brief introduction for using the DCT perspective follows, inline)]]
 
 == At first open the DCT perspective ==
 [[Image(010 - Open DCT Perspective.png)]][[BR]]
