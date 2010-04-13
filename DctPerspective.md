@@ -192,13 +192,11 @@ To define such a structured beast, proceed in the following way:
  * For this example, the Sawtooth prototype has been selected.
  * Along with the newly created instance of Sawtooth, a record (called '''Incrementer''') is added. It will give us a sequence of numbers. This record is again of type '''calc'''. Inspect its fields, esp. the '''Epics Name''' in the '''Common Settings''' section and the calculation (delivering 1, 3, 7, 15 and so on).
  * In the '''!SawAndIncr0''' instance, only the instance name is defined.
-   * In the local !Sawtooth instance, the usual parameters are defined, setting the ranges.
-   * The name is bound to the name from the outer scope.
-   * But the increment no longer is given as a constant as in the previously defined instances, but uses the local incrementer as a function.
+   * In the local '''Sawtooth instance''', the usual parameters are defined, setting the ranges.
+   * The '''name''' is bound to the name from the outer scope.
+   * But the '''increment''' no longer is given as a constant as in the previously defined instances, but uses the local incrementer as a function.
 
 [[Image(240 - Showing Parameters Of Sawtooth Instance.png)]][[BR]]
 
-
-
-
+Finally you may want to watch these EPICS records in the '''Probe''' and '''EPICS PV Hierarchy''' view.
 
