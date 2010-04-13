@@ -106,7 +106,7 @@ You have to bind values to the parameters (tab key proceedes to the next value f
 
 [[Image(110 - Entering Parameters For SawCalc Instance.png)]][[BR]]
 
-Don’t forget to give a name to the instance, this will show up in the outline view. [[BR]]
+Don’t forget to give a name to the instance, it will show up in the outline view. [[BR]]
 
 == Creating a second instance ==
 Now we will make use of the prototype by creating a similar instance. Select Copy in the outline view.[[BR]]
@@ -117,11 +117,11 @@ and paste the instance alongside the existing instance.[[BR]]
 
 [[Image(130 - Pasting Instance Of SawCalc Into Instances Folder.png)]][[BR]]
 
-Whoops. An error is shown:[[BR]]
+'''Whoops.''' An error is shown:[[BR]]
 
 [[Image(140 - Outline After Pasting Instance.png)]][[BR]]
 
-You will find help an explanation in the problem view[[BR]]
+You will find help. There is an explanation in the problem view[[BR]]
 
 [[Image(145 - Problems After Pasting Instance.png)]][[BR]]
 
@@ -129,24 +129,27 @@ Quite right, there may not be two EPICS records with the same name. We are going
 
 [[Image(150 - Entering Different Parameter Values For Second Instance.png)]][[BR]]
 
-Now everything looks ok. In the Instance View (bottom right) you can see, which instances rely on the selected prototype. This is great for a reasonably sized system.[[BR]]
+Now everything looks ok. 
+
+== Taking a look at the instance view ==
+In the Instance View (bottom right) you can see, which instances rely on the selected prototype. This is great for a reasonably sized system.[[BR]]
 
 [[Image(160 - Showing Instances Of Prototype Sawtooth.png)]][[BR]]
 
 == Creating the EPICS database ==
-Finally we are going to create the EPICS database file. Simply select the Preview DB file tab at the bottom of the editor pane. Skim through the EPICS database and save it using the Save To File-button.[[BR]]
+Finally we are going to create the EPICS database file. Simply select the '''Preview DB-File''' tab at the bottom of the editor pane. Skim through the EPICS database and save it using the '''Save To File'''-button.[[BR]]
 
 [[Image(170 - Exporting DB File For SoftIOC.png)]][[BR]]
 
-Usually the extension .db is used for EPICS database files so we will give the result the name !'''AlarmDemo.db'''. This name is expected in the EPICS configuration.[[BR]]
+Usually the extension .db is used for EPICS database files so we will give the result the name '''!AlarmDemo.db'''. Please don't use a different name here, because this name is expected in the EPICS configuration of the Soft-IOC used later.[[BR]]
 
 [[Image(175 - Save DB File.png)]][[BR]]
 
 == Running the Soft-IOC ==
-This database can be run in a so-called SoftIOC (this is supported only under Windows). Copy SoftIOC.zip from the Sample Project Folder to some other place (e.g. C:\SoftIOC) and unzip it. Now copy !'''AlarmDemo.db''' into the demo folder. Then start the SoftIOC with the '''RunSoftIOC.bat''' command. To stop it, simply type exit at its prompt.[[BR]]
+This database can be run in a so-called SoftIOC (this is supported only under Windows). Copy SoftIOC.zip from the Sample Project Folder to some other place (e.g. C:\SoftIOC) and unzip it. Now copy '''!AlarmDemo.db''' into the demo folder. Then start the SoftIOC with the '''RunSoftIOC.bat''' command. To stop it, simply type '''exit''' at its prompt.[[BR]]
 
 == Finally watching the IOC work ==
-Now you can take a look at the two sawtooth generators. Select the CSS Standard perspective and start two Probe Views (the second one will open when you press the control key too) and an EPICS PV Hierarchy, all from the CSS-Diagnostic Tools menu. The EPICS-Names are well known to you (SawCalc0/1 resp.). You may need to arrange the views properly to achieve the following layout:[[BR]]
+Now you can take a look at the two sawtooth generators. Select the '''CSS Standard perspective''' and start two '''Probe''' views (the second one will open when you press the control key too) and an '''EPICS PV Hierarchy''', all from the '''CSS'''->'''Diagnostic Tools''' menu. The EPICS-Names are well known to you (SawCalc0/1 resp.). You will need to arrange the views properly to achieve the following layout:[[BR]]
 
 [[Image(200 - Standard Perspective With Two Instances.png)]][[BR]]
 
