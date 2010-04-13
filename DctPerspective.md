@@ -160,7 +160,16 @@ You will need to arrange the views properly to achieve the following layout:[[BR
 Watching the generators do their work will hopefully be a reward for all your activities.[[BR]]
 
 == Troubleshooting ==
-If something fails, you may use the demo database named '''!SimpleDemo.db'''. It is already contained in the SoftIOC, so you only have to start the SoftIOC running '''RunSoftIOC.bat''' as explained above. There is a file named '''st.cmd''', which contains the ((omitted))
+If something fails, you may use the demo database named '''!SimpleDemo.db'''. It is already contained in the SoftIOC, so you only have to start the SoftIOC running '''RunSoftIOC.bat''' as explained above. There is a file named '''st.cmd''' in the demo subfolder, which contains the initialization for the SoftIOC. Here is a snippet from that file:
+{{{
+# Loading the demo databases
+dbLoadRecords("./SimpleDemo.db")
+dbLoadRecords("./AlarmDemo.db")
+}}}
+The database !SimpleDemo.db is already at its correct place. If you have trouble installing !AlarmDemo.db you may comment out the line
+{{{
+#dbLoadRecords("./AlarmDemo.db")
+}}}
 
 To find out about the existing EPICS record names you may load the demo database into the editor. It will tell you this:[[BR]]
 
