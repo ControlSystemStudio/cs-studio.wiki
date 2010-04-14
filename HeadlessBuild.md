@@ -19,7 +19,7 @@ The buildDirectory follows the prescribed architecture
 '''''The setting up of the Target'''''
      The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.[[BR]]
 
-'''Performing the build'''''
+'''''Performing the build'''''
      
      
      
