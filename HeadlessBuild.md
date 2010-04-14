@@ -17,9 +17,12 @@ The CSS-NSLSII build process utilizes this infrastructure to build the CSS-NSLSI
      The category.xml files describes the various categories and the features they contain, for the p2 repository.[[BR]]
 
 '''''The setting up of the Target'''''
+
      The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.[[BR]]
 
 '''''Performing the build'''''
+
+     The build is performed using the default productbuild.xml provided by the pde build plugin, the builder and the base are set to the directories created by the css-nsls2 build script
      
      
      
