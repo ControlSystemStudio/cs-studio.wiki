@@ -10,7 +10,7 @@
 
 == Developer Documentation ==
 
- * Build -- information on the build system, which can be run headless (without the UI) and creates the autoupdate site
+ * BuildSystem -- information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * TracGuide -- Documentation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
  * [wiki:Building Building CSS from sources]
