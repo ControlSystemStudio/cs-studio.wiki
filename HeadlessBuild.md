@@ -22,7 +22,7 @@ The CSS-NSLSII build process utilizes this infrastructure to build the CSS-NSLSI
 
 '''''Performing the build'''''
 
-     The build is performed using the default productbuild.xml provided by the pde build plugin, the builder and the base are set to the directories created by the css-nsls2 build script
+     The build is performed using the default productbuild.xml provided by the pde build plugin.
      
      
      
