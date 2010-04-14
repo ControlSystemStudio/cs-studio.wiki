@@ -12,9 +12,9 @@ The buildDirectory follows the prescribed architecture
           plugins/[[BR]]
           build.properties[[BR]]
           category.xml[[BR]]
-     The features and plugin directories are populated with all the plugins and features required by the product being built from the repository.[[BR]]
-     The build.properties file is imported from the product directory of the product being built.[[BR]]
-     The category.xml files describes the various categories and the features they contain, for the p2 repository.[[BR]]
+     *The features and plugin directories are populated with all the plugins and features required by the product being built from the repository.[[BR]]
+     *The build.properties file is imported from the product directory of the product being built.[[BR]]
+     *The category.xml files describes the various categories and the features they contain, for the p2 repository.[[BR]]
 
 The setting up of the Target
      The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.[[BR]]
