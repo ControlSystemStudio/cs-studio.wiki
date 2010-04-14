@@ -2,9 +2,9 @@ PDE Build comes with infrastructure to build a complete RCP application from a p
 
 The CSS-NSLSII build process utilizes this infrastructure to build the CSS-NSLSII application.
 
-Tasks performed by the build.sh
+'''Tasks performed by the build.sh'''
 
-The BuildDirectory setup    
+'''''The BuildDirectory setup'''''
 
 The buildDirectory follows the prescribed architecture 
      BuildDirectory/[[BR]]
@@ -16,9 +16,10 @@ The buildDirectory follows the prescribed architecture
      *The build.properties file is imported from the product directory of the product being built.[[BR]]
      *The category.xml files describes the various categories and the features they contain, for the p2 repository.[[BR]]
 
-The setting up of the Target
+'''''The setting up of the Target'''''
      The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.[[BR]]
 
-Performing the build
+'''Performing the build'''''
+     
      
      
