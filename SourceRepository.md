@@ -16,6 +16,12 @@ Download it from
 http://mercurial.selenic.com/
 which also offers nice introductions.
 
+=== SSH Access to Mercurial on Source Forge ===
+You should setup SSH key pairs to allow access to the Mercurial on Source Forge without having to type your password for every access.
+While this is certainly of advantage for the command-line access, it is at this time also required for HG Eclipse.
+
+Go to your Source Forge account page, https://sourceforge.net/account/, select the 'Services' tab, and follow the instructions for registering a public ssh key.
+
 === Eclipse Access to Mercurial ===
 The HG Eclipse plugin provides Eclipse 'Team' support for Mercurial, see
 http://www.javaforge.com/project/HGE .
