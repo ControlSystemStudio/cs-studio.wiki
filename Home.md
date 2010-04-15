@@ -3,17 +3,15 @@
 ||[[Image(wiki:images:css-splash-web.jpg)]]|| '''These pages contain user and developer documentation.'''[[BR]] [[BR]]''To edit these pages, request a Source Forge account''[[BR]]''and give the username to any of the project admins.''||
 
 == User Documentation ==
-
  * [wiki:Applications CSS Applications] -- The general idea behind CSS
  * CompareProducts -- Compare the different distributions of CSS
  * [wiki:Workspaces Workspaces] -- Where to store files in CSS
 
 == Developer Documentation ==
  * SourceRepository -- Where to get the sources
- * BuildSystem -- information on the build system, which can be run headless (without the UI) and creates the autoupdate site
+ * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * TracGuide -- Documentation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
- * [wiki:Building Building CSS from sources]
  * HierarchicalPreferences -- How to customize CSS for your site
  * JavaMessageServer -- Optional for logging, required for alarm handling
  * MessageLog -- Persistent message log in relational database
