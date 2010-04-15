@@ -17,4 +17,4 @@ root
          |-- ...
 }}}
 
-Plugins and features within layer are not subdivided in further directory. This makes it easier in Eclipse to open all the dependencies. One can than use standard eclipse functionality (working sets, open dependencies, ...) to easily hide all the extra plugin.
+Plugins and features within layer are not subdivided in further directory. This makes it easier in Eclipse to open all the dependencies and to split/merge plugins without disrupting the developers and the build excessively. One can than use standard eclipse functionality (working sets, open dependencies, ...) to easily hide all the extra plugin.
