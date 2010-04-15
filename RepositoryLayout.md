@@ -1,7 +1,7 @@
 
 == Repository Layout ==
 
-This describes the proposed repository layout as implemented in Mercurial repository css-repo-strawman (browseable at http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/css-repo-strawman/file/7bd356de94ac )
+This describes the proposed repository layout as implemented in the [wiki:SourceRepository Mercurial repository] css-repo-strawman (browseable at http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/css-repo-strawman/file/7bd356de94ac )
 
 {{{
 root
