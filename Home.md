@@ -9,7 +9,7 @@
  * [wiki:Workspaces Workspaces] -- Where to store files in CSS
 
 == Developer Documentation ==
-
+ * SourceRepository -- Where to get the sources
  * BuildSystem -- information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * TracGuide -- Documentation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
