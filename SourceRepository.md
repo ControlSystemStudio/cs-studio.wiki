@@ -79,3 +79,25 @@ At a later time, you can import plugins from the clone's directory tree into the
 When doing that, assert that you __do not__ check the option to "Copy projects into workspace".
 You do want the imported projects to show in the Workspace, but they must physically remain inside the cloned directory tree, not copied into the workspace directory.
 
+
+=== Common 'Team' operations ===
+The 'Team' operations in Eclipse are pretty much the same for Mercurial as they are for CVS.
+You can Commit, Update, Synchronize, view the History, apply tags, ... as in CVS.
+
+What's different: Comments automatically apply to the whole change set, not just individual files.
+The change sets show movements and name changes of files.
+
+
+The main difference: Commit and update operations affect the local Mercurial clone.
+In the distributed repository you can frequently commit changes while working on a project.
+Once a new feature 'works', you __push__ the changes to the main repository at Source Forge.
+
+In essence, the CVS 'commit' turns into a local 'commit' followed by a 'push'.
+
+Similarly, the equivalent of a CVS 'update' is now a 'pull' from the Source Forge repository, then an 'update' from the local clone.
+
+
+=== Adding new Plugins to Mercurial ===
+When you create a new plugin XYZ in Eclipse, you must __uncheck__ the "Use default location" option which would locate your plugin sources in your workspace directory.
+Instead, browse to the desired location in the Mercurial clone directory tree, for example ..../applications/plugins/XYZ.
+
