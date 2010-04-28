@@ -32,14 +32,14 @@ This table lists the content of several such products which are available from C
 ||'''MessageLogViewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||    - ||
 ||'''[wiki:BEAST] GUI''' [[BR]] ''User Interface of the Best Ever Alarm System Toolkit'' ||     - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||
 ||'''[wiki:AuthAndAuth LDAP Authentication and Authorization]''' [[BR]] ''Login support for alarm GUI and SDS'' ||      - ||    - || [[Image(wiki:images:check.jpg)]] ||  - ||    - ||
-||'''[wiki:AuthAndAuth Kerberos + LDAP Authentication and Authorization]''' [[BR]] ''Login support ...'' ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''[wiki:AuthAndAuth Kerberos + LDAP Authentication and Authorization]''' [[BR]] ''Login support ...'' ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||'''Synoptic Display''' [[BR]] ''Operator Panel Editor'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''Screenshot''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''[wiki:SnlEditor SNL Editor]''' [[BR]] ''EPICS Sequencer IDE'' ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''[wiki:DctPerspective DCT]''' [[BR]] ''DESY Database Creation Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''Namespace Tool''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''AMS GUI''' [[BR]] ''GUI for DESY alarm management system'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||'''Namespace Tool''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
+||'''AMS GUI''' [[BR]] ''GUI for DESY alarm management system'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''Generic 'Welcome'''' [[BR]] ''Generic CSS Introduction, Channel Access setup info'' || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||   - || [[Image(wiki:images:check.jpg)]] ||
 ||'''SNS-specific 'Welcome'''' [[BR]] ''CSS Introduction with SNS Example PVs'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||   - ||
 ||'''DESY-specific 'Welcome'''' [[BR]] ''How to download optional plug-ins'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
