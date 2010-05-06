@@ -1,5 +1,7 @@
 = Workspaces =
 
+[[PageOutline]]
+
 CSS uses a ''Workspace''.
 This is a directory where the user stores configuration files for the various CSS tools.
 In addition, Eclipse creates a
@@ -7,6 +9,24 @@ In addition, Eclipse creates a
 .metadata
 }}}
 subdirectory where it persists the current state of the workbench, allowing CSS to start up in the same state as you left it when it was running the last time.
+
+Most of the time, one should leave the .metadata directory to Eclipse/CSS and not touch its content.
+One exception is the .lock file mentioned below, the other is the Eclipse message log that might contain hints in case you experience errors:
+{{{
+ .metadata/.log
+}}}
+
+The .metadata/.plugin directory contains further subdirectories where plugins store their state.
+[wiki:Probe] for example stores the recently entered PV names under
+{{{
+ .metadata/.plugin/org.csstudio.diag.probe/dialog_settings.xml
+}}}
+
+Settings that end users enter in the [wiki:HierarchicalPreferences preferences GUI] are stored under
+{{{
+ .metadata/.plugins/org.eclipse.core.runtime/.settings 
+}}}
+
 
 == One Workspace per Instance ==
 You can only run one instance of CSS for a selected workspace. When multiple users run CSS on the same computer, for example shared accounts in a control room, each CSS instance has to use a different workspace.
