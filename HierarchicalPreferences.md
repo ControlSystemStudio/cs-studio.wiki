@@ -1,5 +1,7 @@
 = Hierarchical Preferences =
 
+[[PageOutline]]
+
 Eclipse has a preference system that allows each plugin to provide default settings. The builder of a "product" can then add site-specific settings, and finally the user might be able to adjust them. This describes the suggested use for CSS
 
 == Plugin Defaults ==
@@ -52,7 +54,8 @@ If a select installation at a site requires a few extra changes, for example a t
 
 
 == End User Settings ==
-Finally, the GUI code can offer Preference Pages via which the end user can change the settings. Typically, these end-user settings are saved in the user's workspace, i.e. they persist for the user but don't change the settings of other users or even the site-wide defaults. Details depend on the preference store that the code uses when creating the preference page.
+Finally, the GUI code can offer Preference Pages via which the end user can change the settings. Typically, these end-user settings are saved in the
+[wiki:Workspaces user's workspace], i.e. they persist for the user but don't change the settings of other users or even the site-wide defaults. Details depend on the preference store that the code uses when creating the preference page.
 
 
 == Passwords ==
