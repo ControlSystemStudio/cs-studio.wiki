@@ -101,3 +101,5 @@ Similarly, the equivalent of a CVS 'update' is now a 'pull' from the Source Forg
 When you create a new plugin XYZ in Eclipse, you must __uncheck__ the "Use default location" option which would locate your plugin sources in your workspace directory.
 Instead, browse to the desired location in the Mercurial clone directory tree, for example ..../applications/plugins/XYZ.
 
+This page also describes adding projects (plugins) to a Mercurial repository:
+http://ekkescorner.wordpress.com/blog-series/git-mercurial/workflow-create-multi-project-repositories-hg/
