@@ -2,17 +2,16 @@
 
 [[PageOutline]]
 
-== Online Updates ==
 Ideally, CSS end users can update their version of CSS seamlessly to the latest version, install desired features or uninstall functionality that they no longer want to use.
 
-Example for online update
+== Online Updates ==
+CSS versions with online update support have a menu entry {{{Help, Check for Updates}}} that contacts a pre-configured update site, then either displays available updates or states that there is nothing to update.
 
-Revert to previous version
+For example, users who downloaded epics_css_1.9.9-macosx.carbon.x86.zip from http://ics-web.sns.ornl.gov/css/updates/apps/ should see that a version 2.0.0 or later is available, and after following the dialog steps to select the version, maybe acknowldege "unsigned" content and agreeing on a CSS restart, CSS updates itself to that version.
 
-Install optional feature
+The menu item {{{Help, About...}}} offers a button {{{Installation Details}}} which leads to a dialog that lists the installation history, allows to revert to a previous version.
 
-Uninstall
-
+In addition,  {{{Help, Install New Software...}}} allows the manual installation of optional features.
 
 == Technical Details ==
 Eclipse "P2" supports all this, see
