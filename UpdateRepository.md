@@ -51,7 +51,7 @@ The only accepted method seems to be:
  * Export the whole product to the update repository
 
 === Use of dropins, direct plugin manipulations ===
-While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circuments P2.
+While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circumvents P2.
 
 SNS CSS does currently not support dropins.
 
