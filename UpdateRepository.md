@@ -51,7 +51,16 @@ The only accepted method seems to be:
  * Export the whole product to the update repository
 
 === Use of dropins, direct plugin manipulations ===
-When using P2, one should not use dropins or even direct plugin folder manipulations, even though that would be convenient when only one plugin is to be updated.
+While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circuments P2.
+
+SNS CSS does currently not support dropins.
+
+When manually adding updated plugins to the plugins/ folder, edit configuration/config.ini to include:
+{{{
+# Allow manual addition to the "plugins/" folder
+# These will be ignored after the next full online update!
+org.eclipse.update.reconcile=true
+}}}
 
 === Imperfect Dependencies ===
 Correctly configuring all dependencies takes a lot of time.
