@@ -38,7 +38,7 @@ This table lists the content of several such products which are available from C
 ||'''[wiki:SnlEditor SNL Editor]''' [[BR]] ''EPICS Sequencer IDE'' ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''[wiki:DctPerspective DCT]''' [[BR]] ''DESY Database Creation Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
-||'''Namespace Tool''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
+||'''[wiki:Namespace Tool]''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''AMS GUI''' [[BR]] ''GUI for DESY alarm management system'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''Generic 'Welcome'''' [[BR]] ''Generic CSS Introduction, Channel Access setup info'' || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||   - || [[Image(wiki:images:check.jpg)]] ||
 ||'''SNS-specific 'Welcome'''' [[BR]] ''CSS Introduction with SNS Example PVs'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||   - ||
