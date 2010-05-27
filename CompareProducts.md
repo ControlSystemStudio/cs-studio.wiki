@@ -35,6 +35,7 @@ This table lists the content of several such products which are available from C
 ||'''Diagnostic Tools'''||'''[wiki:Probe]''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''[wiki:EPICSPVTree EPICS PV Tree]''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||||'''[wiki:SaveValue Save Value]'''[[BR]]Saving current settings for next IOC reboot||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 
 ||'''Configuration'''||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 
