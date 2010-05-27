@@ -35,7 +35,11 @@ This table lists the content of several such products which are available from C
 ||'''Diagnostic Tools'''||'''[wiki:Probe]''' [[BR]] ''Inspect live PVs'' ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''[wiki:EPICSPVTree EPICS PV Tree]''' [[BR]] ''Display a PV's input link hierarchy'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''System Monitor''' [[BR]] ''Memory usage info'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+
 ||||'''[wiki:SaveValue Save Value]'''[[BR]]Saving current settings for next IOC reboot||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
+
+||||'''[wiki:IcsIocMonitor ICS/IOC Monitor]'''||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
+||||'''[wiki:caSnooper]'''||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 
 ||'''Configuration'''||'''I/O Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 
@@ -53,7 +57,7 @@ This table lists the content of several such products which are available from C
 ||||'''[wiki:RDBTableEditor RDB Table Editor]''' [[BR]] ''Generic editor for RDB data'' ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||
 ||||'''[wiki:Clock]''' [[BR]] ''Time to go home, yet?'' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||||'''MessageLogViewer''' [[BR]] ''Viewer for the CSS Message log (in RDB, from JMS)'' ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||   - ||    - ||
-||||'''Screenshot''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
+||||'''[wiki:Screenshot]''' [[BR]] ''Take screen shots, send to DESY ELog'' ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''[wiki:SnlEditor SNL Editor]''' [[BR]] ''EPICS Sequencer IDE'' ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 ||||'''[wiki:NamespaceTools Namespace Tools]''' [[BR]] ''DESY LDAP Access'' ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]] ||    - ||
 ||'''Trends'''||'''DataBrowser''' [[BR]] '' 'Stripchart' live and archived data '' || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
