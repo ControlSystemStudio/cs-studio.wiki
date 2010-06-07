@@ -8,6 +8,7 @@
  * [wiki:Workspaces Workspaces] -- Where to store files in CSS
 
 == Developer Documentation ==
+ * EclipseAndCSS -- Introduction to general Eclipse and CSS Development: Tutorials, ...
  * SourceRepository -- Where to get the sources
  * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * UpdateRepository -- Support for online updates or additions to CSS
