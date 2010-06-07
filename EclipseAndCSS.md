@@ -15,6 +15,20 @@ framework based on extension points. While this was originally developed
 for the Eclipse Java IDE, RCP can be used independently from the IDE to
 create applications like CSS.
 
+== Books, Online Sources ==
+
+When looking for Books on Eclipse, note that you probably don't need books on the
+Eclipse IDE, since those are for general Java programming. Instead, look for books
+on RCP, SWT, JFace, Plug-ins, OSGi.
+
+ * "eclipse Plug-ins, Third Edition" by Eric Clayberg, Dan Rubel (Addison-Wesley Professional) is an update to "Eclipse: Building Commercial-Quality Plug-ins", which used to be ''the'' book on Eclipse, Plug-ins, RCP. 
+ * "Eclipse Rich Client Platform (2nd Edition)" as well as "OSGIi and Equinox", both by Jeff McAffer, Jean-Michel Lemieuxr, Chris Aniszczyk (Addison-Wesley Professional) seem to cover relevant topics as well
+
+With Eclipse evolving at a rapid pace, all books quickly become obsolete.
+The online help of the Eclipse RCP IDE and a google search are often the fastest way to get specific information.
+
+ * http://www.eclipse.org/swt/snippets -- Snippets of SWT code
+
 == Introduction to Eclipse/CSS Development ==
 
 These slides from the Spring 2010 EPICS Collaboration Meeting hosted by ITER at Aix-en-Provence, France show
