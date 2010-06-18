@@ -6,6 +6,7 @@
  * [wiki:Applications CSS Applications] -- The general idea behind CSS
  * CompareProducts -- Compare the different distributions of CSS
  * [wiki:Workspaces Workspaces] -- Where to store files in CSS
+ * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users cs-studio-users] -- User mailing list archive
 
 == Developer Documentation ==
  * [wiki:EclipseAndCSS Eclipse and CSS] -- Introduction to general Eclipse and CSS Development: Tutorials, ...
@@ -18,6 +19,7 @@
  * JavaMessageServer -- Optional for logging, required for alarm handling
  * MessageLog -- Persistent message log in relational database
  * [wiki:AuthAndAuth Authentication and Authorization]
+ * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core cs-studio-core] -- Developer mailing list archive
  
 == Collaborator Sites ==
  * 'Main' CSS page on Source Forge: http://cs-studio.sourceforge.net/
