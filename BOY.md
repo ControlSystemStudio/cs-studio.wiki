@@ -1,5 +1,5 @@
 = Best OPI, Yet (BOY) =
-[[PageOutline(2-3, inline)]]
+[[PageOutline(2-3)]]
 
 == Introduction ==
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a graphical user interface which can display the control system live data graphically and provides the interface to input data to control system. 
@@ -16,9 +16,19 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 BOY has lots of widget available:
 
-[[Image(OPI_Editor_Perspective.png)]]
+[[Image(Widgets.png)]]
+
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application. There is instructions on how to install CSS.
 
 == Getting Started ==
-The OPI Editor Perspective has all the necessary workbench part prearranged so that you can easily start your OPI development. The OPI Editor Perspective can be opened from menu: CSS->Display->OPI Editor Perspective or Window->Open Perspective->OPI Editor . 
+After you installed CSS and started it up, go to menu: CSS->Display->OPI Editor Perspective. The OPI Editor Perspective has all the necessary workbench part prearranged so that you can easily start your OPI development. 
+=== Create your first OPI ===
+* Create a new OPI file from Menu File->new->Others...->BOY->OPI File 
+* Click "Text Update" widget on the palette, then click or drag a rectangle in the editing area to place the widget on the editing area. 
+* Go to the properties view, set "PV Name" to "sim://noise" 
+* Save file by pressing "Ctrl+S". Click the "Run OPI" button on the toolbar or press "Ctrl+G" to run the OPI in the editor. 
+* Congratulations! Now you can see the value update in the widget! 
+You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...) by following the same steps. 
+[[Image(Widgets.png)]]
+
