@@ -30,6 +30,7 @@ After you installed CSS and started it up, go to menu: CSS->Display->OPI Editor 
  1. Save file by pressing "Ctrl+S". Click the "Run OPI" button on the toolbar or press "Ctrl+G" to run the OPI in the editor. 
  1. Congratulations! Now you can see the value update in the widget! 
 You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...) by following the same steps. 
+
 [[Image(firstOPI.png)]]
 
 == Install Examples ==
@@ -40,4 +41,5 @@ You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...
 
  3. Double click Main.opi to open it in the OPI Editor. 
  4. Click the run button or press Ctrl+G to run the Main OPI. Just press those buttons on the main OPI to see how BOY works. 
-[[Image(Examples.png)]]
+
+[[Image(Examples.PNG)]]
