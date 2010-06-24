@@ -1,5 +1,5 @@
 = Best OPI, Yet (BOY) =
-[[PageOutline(2-3, Table of contents, inline)]]
+[[PageOutline(2-3, inline)]]
 
 == Introduction ==
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a graphical user interface which can display the control system live data graphically and provides the interface to input data to control system. 
@@ -14,5 +14,11 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 [[Image(OPI_Editor_Perspective.png)]]
 
+BOY has lots of widget available:
+
+[[Image(OPI_Editor_Perspective.png)]]
 == Download ==
-BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application.
+BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application. There is instructions on how to install CSS.
+
+== Getting Started ==
+The OPI Editor Perspective has all the necessary workbench part prearranged so that you can easily start your OPI development. The OPI Editor Perspective can be opened from menu: CSS->Display->OPI Editor Perspective or Window->Open Perspective->OPI Editor . 
