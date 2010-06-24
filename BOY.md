@@ -43,3 +43,6 @@ You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...
  4. Click the run button or press Ctrl+G to run the Main OPI. Just press those buttons on the main OPI to see how BOY works. 
 
 [[Image(Examples.PNG)]]
+
+== Online Help ==
+Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
