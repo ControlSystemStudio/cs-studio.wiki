@@ -1,4 +1,5 @@
 = Best OPI, Yet (BOY) =
+[[PageOutline(2-3, Table of contents, inline)]]
 
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a graphical user interface which can display the control system live data graphically and provides the interface to input data to control system. 
 
