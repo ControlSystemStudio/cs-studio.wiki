@@ -24,11 +24,20 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index
 == Getting Started ==
 After you installed CSS and started it up, go to menu: CSS->Display->OPI Editor Perspective. The OPI Editor Perspective has all the necessary workbench part prearranged so that you can easily start your OPI development. 
 === Create your first OPI ===
-* Create a new OPI file from Menu File->new->Others...->BOY->OPI File 
-* Click "Text Update" widget on the palette, then click or drag a rectangle in the editing area to place the widget on the editing area. 
-* Go to the properties view, set "PV Name" to "sim://noise" 
-* Save file by pressing "Ctrl+S". Click the "Run OPI" button on the toolbar or press "Ctrl+G" to run the OPI in the editor. 
-* Congratulations! Now you can see the value update in the widget! 
+ 1. Create a new OPI file from Menu File->new->Others...->BOY->OPI File 
+ 1. Click "Text Update" widget on the palette, then click or drag a rectangle in the editing area to place the widget on the editing area. 
+ 1. Go to the properties view, set "PV Name" to "sim://noise" 
+ 1. Save file by pressing "Ctrl+S". Click the "Run OPI" button on the toolbar or press "Ctrl+G" to run the OPI in the editor. 
+ 1. Congratulations! Now you can see the value update in the widget! 
 You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...) by following the same steps. 
-[[Image(Widgets.png)]]
+[[Image(firstOPI.png)]]
 
+== Install Examples ==
+ 1. The OPI Examples can be loaded to your workspace by selecting menu CSS->Display->Install OPI Examples . Now, you can see a project named BOY Examples in the navigator. 
+ 2. Open the BOY Preference page from menu CSS->Preferences->Display->BOY. Set the color and font file as shown in below: 
+
+[[Image(PreferencePage.png)]]
+
+ 3. Double click Main.opi to open it in the OPI Editor. 
+ 4. Click the run button or press Ctrl+G to run the Main OPI. Just press those buttons on the main OPI to see how BOY works. 
+[[Image(Examples.png)]]
