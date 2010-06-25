@@ -49,7 +49,7 @@ Open CSS help via Help->Help Contents. BOY online help is under CSS Applications
 
 == Updates ==
 
-=== SNS CSS Version 2.0.2 ===
+=== [http://ics-web.sns.ornl.gov/css/index.html SNS CSS Version 2.0.2] ===
 
 BOY Version 1.0.4
 
