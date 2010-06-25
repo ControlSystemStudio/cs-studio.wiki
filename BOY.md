@@ -46,3 +46,21 @@ You can also show PV value from other widgets (e.g. Gauge, Meter, Thermometer...
 
 == Online Help ==
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
+
+== Updates ==
+
+=== SNS CSS Version 2.0.2 ===
+
+BOY Version 1.0.4
+
+ * Add Rules support.
+ * Support runtime properties configuration.
+ * Make PV property runtime changeable.
+ * Add a new widget '''ByteMonitor'''. (by John Hammonds at APS)           
+ * Add Macro name validating before exiting macro dialog.
+ * Support `SystemDefault` font name in fonts macro file
+ * Support online reload of font and color file without restarting CSS.
+ * Make run button and Ctrl+G always work even the OPI editor is not active.
+ * Add Exponential and HEX format to Spinner.
+ * Add Maximum and Minimum to TextInput so that the input numeric value can be forced in range.*
+ * Add `Visible property` to XYGraph axes so it is possible now to make axis invisible.
