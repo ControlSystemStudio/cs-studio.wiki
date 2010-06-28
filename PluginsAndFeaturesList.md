@@ -2,7 +2,7 @@
 
 List of plugins and features to be included in the migration from CVS to mercurial
 
-* CSS
+ * CSS
    * core
       * [wiki:corePlugins plugins]
       * [wiki:coreFeatures features]
