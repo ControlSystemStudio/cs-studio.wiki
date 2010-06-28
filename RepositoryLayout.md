@@ -13,6 +13,10 @@ root
   |      |-- plugins   // Contains all the plugins of core.
   |-- products // Contains all the targets of the build system. Each subdirectory contains the conf files, features and plugins specific for each product
          |-- nsls2
+         |     |-- features
+         |     |-- plugins
+         |     |-- build.properties
+         |     |-- other site specific files
          |-- sns
          |-- ...
 }}}
