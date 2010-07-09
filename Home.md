@@ -25,4 +25,4 @@
 == Collaborator Sites ==
  * 'Main' CSS page on Source Forge: http://cs-studio.sourceforge.net/
  * DESY: http://css.desy.de
- * SNS: http://ics-web.sns.ornl.gov/css
+ * SNS: [wiki:SNS SNS Version of CSS], http://ics-web.sns.ornl.gov/css
