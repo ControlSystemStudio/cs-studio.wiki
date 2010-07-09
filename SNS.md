@@ -1,8 +1,8 @@
 = CSS for SNS =
 
-= SNS Version of CSS =
+This describes plugins that might be specific to CSS as used at the SNS
 
-List of plugins and features used by the SNS version
+== Alarm System ==
  1. org.csstudio.alarm
  1. org.csstudio.alarm.annunciator
  1. org.csstudio.alarm.configtool
@@ -10,10 +10,15 @@ List of plugins and features used by the SNS version
  1. org.csstudio.alarm.ui
  1. org.csstudio.alarm.ui.alarmtable
  1. org.csstudio.alarm.ui.alarmtree
+ 1. org.csstudio.sns.jms2rdb
+ 1. org.csstudio.sns.msghist
+
+== Archive System ==
  1. org.csstudio.archive.engine
  1. org.csstudio.archive.rdb
  1. org.csstudio.archive.rdbclient
- 1. org.csstudio.basic.epics.product
+
+== Other ==
  1. org.csstudio.debugging.jmsmonitor
  1. org.csstudio.debugging.rdbshell
  1. org.csstudio.diag.pvfields
@@ -27,6 +32,11 @@ List of plugins and features used by the SNS version
  1. org.csstudio.logbook.sns
  1. org.csstudio.logbook.ui
  1. org.csstudio.sns.dummyAuthorization
+ 1. org.csstudio.sns.ldapAuthorization
+ 1. org.csstudio.sns.ldapAuthorization.ui
+ 1. org.csstudio.sns.passwordprovider
+
+== Products and their Features ==
  1. org.csstudio.sns.feature.alarm
  1. org.csstudio.sns.feature.applications
  1. org.csstudio.sns.feature.basiccore
@@ -40,11 +50,6 @@ List of plugins and features used by the SNS version
  1. org.csstudio.sns.feature.repository
  1. org.csstudio.sns.feature.snsapps
  1. org.csstudio.sns.feature.snscore
- 1. org.csstudio.sns.jms2rdb
- 1. org.csstudio.sns.ldapAuthorization
- 1. org.csstudio.sns.ldapAuthorization.ui
- 1. org.csstudio.sns.msghist
- 1. org.csstudio.sns.passwordprovider
- 1. org.csstudio.sns.product
+ 1. org.csstudio.basic.epics.product
  1. org.csstudio.sns.startuphelper
- 1. org.csstudio.utility.eliza
+ 1. org.csstudio.sns.product
