@@ -140,3 +140,12 @@ List of application plugins.
  1. org.csstudio.utility.tine.ui
  1. org.csstudio.utility.tine
  1. org.csstudio.utility.treemodel
+ 1. de.desy.language.editor.core
+ 1. de.desy.language.editor.details
+ 1. de.desy.language.editor.ui
+ 1. de.desy.language.libraries
+ 1. de.desy.language.snl
+ 1. de.desy.language.snl.configuration.linux
+ 1. de.desy.language.snl.diagram
+ 1. de.desy.language.snl.diagram.ui
+ 1. de.desy.language.snl.ui
