@@ -1,8 +1,22 @@
 = CSS for SNS =
+[[PageOutline]]
 
-This describes plugins that might be specific to CSS as used at the SNS
+SNS uses those CSS plugins that are suitable for the SNS, combined with defaults that apply to our network and control system infrastructure
 
-== Alarm System ==
+ * Data Browser with support for the Channel Archiver and RDB archive
+ * BOY
+ * Generic CSS EPICS tools
+ * Alarm system for SNS control rooms
+ * Tools that obtain information about PVs, devices from SNS Oracle (somewhat similar to IRMIS)
+ * Startup dialog that allows workspace selection
+ * SNS-specific settings for Channel Access, LDAP, ELog, Email
+
+These are available to SNS users for download from http://ics-web.sns.ornl.gov/css
+
+== Plugins, Features ==
+.... that might be specific to CSS as used at the SNS, but unless they have 'sns' in their name, they could quite easily work for other sites
+
+=== Alarm System ===
  1. org.csstudio.alarm
  1. org.csstudio.alarm.annunciator
  1. org.csstudio.alarm.configtool
@@ -13,12 +27,12 @@ This describes plugins that might be specific to CSS as used at the SNS
  1. org.csstudio.sns.jms2rdb
  1. org.csstudio.sns.msghist
 
-== Archive System ==
+=== Archive System ===
  1. org.csstudio.archive.engine
  1. org.csstudio.archive.rdb
  1. org.csstudio.archive.rdbclient
 
-== Other ==
+=== Other ===
  1. org.csstudio.debugging.jmsmonitor
  1. org.csstudio.debugging.rdbshell
  1. org.csstudio.diag.pvfields
@@ -36,7 +50,7 @@ This describes plugins that might be specific to CSS as used at the SNS
  1. org.csstudio.sns.ldapAuthorization.ui
  1. org.csstudio.sns.passwordprovider
 
-== Products and their Features ==
+=== Products and their Features ===
  1. org.csstudio.sns.feature.alarm
  1. org.csstudio.sns.feature.applications
  1. org.csstudio.sns.feature.basiccore
