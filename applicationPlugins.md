@@ -113,6 +113,7 @@ List of application plugins.
  1. org.csstudio.utility.caSnooper
  1. org.csstudio.utility.clock
  1. org.csstudio.utility.documentService
+ 1. org.csstudio.utility.eliza
  1. org.csstudio.utility.epicsDataBaseCompare
  1. org.csstudio.utility.httpd
  1. org.csstudio.utility.jmssendcmd
