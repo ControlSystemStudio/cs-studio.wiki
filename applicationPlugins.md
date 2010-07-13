@@ -34,6 +34,9 @@ List of application plugins.
  1. org.csstudio.archive.channelarchiver
  1. org.csstudio.archive.archiveRecord
  1. org.csstudio.archive.desy
+ 1. org.csstudio.archive.engine
+ 1. org.csstudio.archive.rdb
+ 1. org.csstudio.archive.rdbclient
  1. org.csstudio.archivereader
  1. org.csstudio.archivereader.channelarchiver
  1. org.csstudio.archivereader.rdb
@@ -48,6 +51,8 @@ List of application plugins.
  1. org.csstudio.dct.treemodelexporter
  1. org.csstudio.dct.ui
  1. org.csstudio.dct
+ 1. org.csstudio.debugging.jmsmonitor
+ 1. org.csstudio.debugging.rdbshell
  1. org.csstudio.desy.config
  1. org.csstudio.diag.epics.pvtree
  1. org.csstudio.diag.probe
@@ -61,10 +66,13 @@ List of application plugins.
  1. org.csstudio.diag.probe
  1. org.csstudio.diag.rmtcontrol
  1. org.csstudio.diag.snlDebugger
+ 1. org.csstudio.display.pace
  1. org.csstudio.display.pvtable
+ 1. org.csstudio.display.rdbtable
  1. org.csstudio.email
  1. org.csstudio.email.ui
  1. org.csstudio.logbook
+ 1. org.csstudio.logbook.ui
  1. org.csstudio.management.remotecommands
  1. org.csstudio.management.xmpplogindialog
  1. org.csstudio.nams.application.department.decision
