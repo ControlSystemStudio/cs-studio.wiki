@@ -2,6 +2,14 @@
 
 List of application plugins.
 
+ 1. org.csstudio.alarm.beast
+ 1. org.csstudio.alarm.beast.annunciator
+ 1. org.csstudio.alarm.beast.configtool
+ 1. org.csstudio.alarm.beast.msghist
+ 1. org.csstudio.alarm.beast.server
+ 1. org.csstudio.alarm.beast.ui
+ 1. org.csstudio.alarm.beast.ui.alarmtable
+ 1. org.csstudio.alarm.beast.ui.alarmtree
  1. org.csstudio.alarm.dal2jms
  1. org.csstudio.alarm.dbaccess
  1. org.csstudio.alarm.jms2ora
