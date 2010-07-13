@@ -16,17 +16,6 @@ These are available to SNS users for download from http://ics-web.sns.ornl.gov/c
 == Plugins, Features ==
 .... that might be specific to CSS as used at the SNS, but unless they have 'sns' in their name, they could quite easily work for other sites
 
-=== Alarm System ===
- 1. org.csstudio.alarm
- 1. org.csstudio.alarm.annunciator
- 1. org.csstudio.alarm.configtool
- 1. org.csstudio.alarm.server
- 1. org.csstudio.alarm.ui
- 1. org.csstudio.alarm.ui.alarmtable
- 1. org.csstudio.alarm.ui.alarmtree
- 1. org.csstudio.sns.jms2rdb
- 1. org.csstudio.sns.msghist
-
 === Archive System ===
  1. org.csstudio.archive.engine
  1. org.csstudio.archive.rdb
@@ -46,6 +35,7 @@ These are available to SNS users for download from http://ics-web.sns.ornl.gov/c
  1. org.csstudio.logbook.sns
  1. org.csstudio.logbook.ui
  1. org.csstudio.sns.dummyAuthorization
+ 1. org.csstudio.sns.jms2rdb
  1. org.csstudio.sns.ldapAuthorization
  1. org.csstudio.sns.ldapAuthorization.ui
  1. org.csstudio.sns.passwordprovider
