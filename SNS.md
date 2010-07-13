@@ -1,8 +1,10 @@
 = CSS for SNS =
 [[PageOutline]]
 
-SNS uses those CSS plugins that are suitable for the SNS, combined with defaults that apply to our network and control system infrastructure
+CSS plugins suitable for use at the SNS with defaults that apply to our network and control system infrastructure
+are available to SNS users from http://ics-web.sns.ornl.gov/css
 
+This includes:
  * Data Browser with support for the Channel Archiver and RDB archive
  * BOY
  * Generic CSS EPICS tools
@@ -11,29 +13,16 @@ SNS uses those CSS plugins that are suitable for the SNS, combined with defaults
  * Startup dialog that allows workspace selection
  * SNS-specific settings for Channel Access, LDAP, ELog, Email
 
-These are available to SNS users for download from http://ics-web.sns.ornl.gov/css
-
 == Plugins, Features ==
 .... that might be specific to CSS as used at the SNS, but unless they have 'sns' in their name, they could quite easily work for other sites
 
-=== Archive System ===
- 1. org.csstudio.archive.engine
- 1. org.csstudio.archive.rdb
- 1. org.csstudio.archive.rdbclient
-
-=== Other ===
- 1. org.csstudio.debugging.jmsmonitor
- 1. org.csstudio.debugging.rdbshell
  1. org.csstudio.diag.pvfields
  1. org.csstudio.diag.pvfields.sns
  1. org.csstudio.diag.pvutil
  1. org.csstudio.diag.pvutil.sns
  1. org.csstudio.diag.rack
  1. org.csstudio.diag.rack.sns
- 1. org.csstudio.display.pace
- 1. org.csstudio.display.rdbtable
  1. org.csstudio.logbook.sns
- 1. org.csstudio.logbook.ui
  1. org.csstudio.sns.dummyAuthorization
  1. org.csstudio.sns.jms2rdb
  1. org.csstudio.sns.ldapAuthorization
