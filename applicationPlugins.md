@@ -119,6 +119,7 @@ List of application plugins.
  1. org.csstudio.sds
  1. org.csstudio.swt.chart
  1. org.csstudio.swt.xygraph
+ 1. org.csstudio.swt.widgets
  1. org.csstudio.tine2jms
  1. org.csstudio.trends.databrowser
  1. org.csstudio.trends.databrowser2
