@@ -6,7 +6,10 @@
 The CSS sources are currently in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
 
 == Mercurial Tryout ==
-On !SourceForge, a demo setup under Mercurial has been started:
+Use this URL to browse the Mercurial repositories:
+http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/
+
+Access to the demo setup:
 {{{
 ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/css-repo-strawman/
 }}}
