@@ -15,6 +15,7 @@
  * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * UpdateRepository -- Support for online updates or additions to CSS
  * UnitTests -- Suggestions for automated tests
+ * IntroPages -- Suggestions for using the Eclipse Welcome/Intro 
  * TracGuide -- Documentation for Trac (this wiki and issue tracking)
  * [TracEclipse Access tickets in Eclipse/Mylyn]
  * HierarchicalPreferences -- How to customize CSS for your site
