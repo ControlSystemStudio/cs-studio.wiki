@@ -1,5 +1,7 @@
 = "Welcome" to the Eclipse Intro =
 
+[[PageOutline]]
+
 Eclipse provides intro pages, accessible via the menu Help/Welcome, which also show up when the user starts CSS for the first time.
 
 CSS products used to include a custom welcome/intro.
