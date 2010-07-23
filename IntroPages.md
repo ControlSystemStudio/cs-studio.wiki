@@ -18,7 +18,10 @@ That way plugins that offer something that's visible to the user (SDS/BOY, Alarm
 No need to update a custom, product-specific intro when adding/changing plugins.
 
 == How to Contribute ==
-For plugin org.csstudio.XXX, provide intro in separate plugin org.csstudio.XXX.intro. That way the product integrator can select to include or omit the intro content.
+Assuming you have a plugin org.csstudio.XXX and you want to provide intro content, there are two options:
+
+ a. Within the plugin org.csstudio.XXX. This is the easiest to do, and all users of the plugin will get the intro content. If site integrators want to disable it, they can do this via a "<hidden>" section in the org.eclipse.ui.intro.universal/INTRO_DATA
+ b. In a separate plugin org.csstudio.XXX.intro. Makes the inclusion/exclusion more straight forward, but adds more plugins, and is additional work.
 
 == Where to Contribute ==
 Technically, one can contribute to universal intro pages
