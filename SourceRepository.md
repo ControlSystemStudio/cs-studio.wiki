@@ -27,6 +27,11 @@ While this is certainly of advantage for the command-line access, it is at this 
 
 Go to your Source Forge account page, https://sourceforge.net/account/, select the 'Services' tab, and follow the instructions for registering a public ssh key.
 
+In the end, you should be able to clone a repository from the command line using an SSH connection without being prompted for your password.
+
+With Linux and OS X that's easy because SSH is included. See
+http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows.
+
 === Eclipse Access to Mercurial ===
 The HG Eclipse plugin provides Eclipse 'Team' support for Mercurial, see
 http://www.javaforge.com/project/HGE .
