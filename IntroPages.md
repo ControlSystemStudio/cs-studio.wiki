@@ -20,8 +20,8 @@ No need to update a custom, product-specific intro when adding/changing plugins.
 == How to Contribute ==
 Assuming you have a plugin org.csstudio.XXX and you want to provide intro content, there are two options:
 
- a. Within the plugin org.csstudio.XXX. This is the easiest to do, and all users of the plugin will get the intro content. If site integrators want to disable it, they can do this via a "<hidden>" section in the org.eclipse.ui.intro.universal/INTRO_DATA
- b. In a separate plugin org.csstudio.XXX.intro. Makes the inclusion/exclusion more straight forward, but adds more plugins, and is additional work.
+ a. Within the plugin org.csstudio.XXX. This is the easiest to do, and all users of the plugin will get the intro content. If site integrators want to disable it, they can do this via a "<hidden>" section in the org.eclipse.ui.intro.universal/INTRO_DATA. Since the plugin depends on org.eclipse.ui.intro and ....universal, these dependencies are forced into the product, which is OK if you want to use the universal intro.
+ b. In a separate plugin org.csstudio.XXX.intro. Makes the inclusion/exclusion more straight forward, but adds more plugins, and is additional work. Allows building products without universal intro (or no intro at all).
 
 == Where to Contribute ==
 Technically, one can contribute to universal intro pages
@@ -44,8 +44,7 @@ To get started, read the 'first steps' that introduce the various tools. You can
 This is where each tool, via a separate org.csstudio.<the tool>.intro plugin, can contribute some how-to-get-started content.
 
  * whatsnew
-This is were each site and each tool may add info about most recent changes, so users who've used CSS before can read up on what changed
-
+This is were each site and each tool may add info about most recent changes, so users who've used CSS before can read up on what changed.
 
 == Issue: Main Intro Screen ==
 There isn't much to customize beyond
