@@ -23,9 +23,12 @@ Assuming you have a plugin org.csstudio.XXX and you want to provide intro conten
  a. Within the plugin org.csstudio.XXX. This is the easiest to do, and all users of the plugin will get the intro content. If site integrators want to disable it, they can do this via a "<hidden>" section in the org.eclipse.ui.intro.universal/INTRO_DATA. Since the plugin depends on org.eclipse.ui.intro and ....universal, these dependencies are forced into the product, which is OK if you want to use the universal intro.
  b. In a separate plugin org.csstudio.XXX.intro. Makes the inclusion/exclusion more straight forward, but adds more plugins, and is additional work. Allows building products without universal intro (or no intro at all).
 
+In the long run, intro content in a separate plugin is probably most flexible.
+In the short run, it might be OK to add the intro to the existing plugin, then extract it to a separate plugin as the need arises.
+
 == Where to Contribute ==
 Technically, one can contribute to universal intro pages
-overview,firststeps,tutorials,samples,whatsnew,migrate,webresources.
+overview,firststeps,tutorials,samples,whatsnew,migrate,webresources, or even define new pages.
 
 Should we enable them all in a CSS product?
 Many may remain empty, which confuses the user.
