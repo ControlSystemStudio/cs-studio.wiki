@@ -17,14 +17,16 @@ hg clone ssh://YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net/hgroot/cs-studio/c
 
 === Mercurial Software ===
 You need to install the Mercurial software.
-Most of the time, using Mercurial from within Eclipse will be more convenient, but there
-might be some use for the Mercurial command-line tool,
-one of them being to verify your setup.
-
-The Mercurial command-line tools is similar but in many aspects easier to use than the CVS command-line tool
-because it automatically handles subdirectories. Download it from
+Download it from
 http://mercurial.selenic.com/
 which also offers nice introductions.
+
+The Mercurial command-line tools is similar but in many aspects easier to use than the CVS command-line tool
+because it automatically handles subdirectories. 
+
+Most of the time, using Mercurial from within Eclipse will be more convenient, but there
+might be some use for the Mercurial command-line tool,
+one of them being to verify your SSH access: read on.
 
 === SSH Access to Mercurial on Source Forge ===
 You should setup SSH key pairs to allow access to the Mercurial on Source Forge without having to type your password for every access.
@@ -85,7 +87,7 @@ The 'clone', however, will have the same directory tree for both people.
 To perform the clone in Eclipse:
  1. File/New/Other.../Mercurial/Clone repository using Mercurial
  1. Enter repository location like {{{ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/cs-studio}}}
- 1. Enter user name. In principle, also enter password, but at this time it does not work. You have to setup ssh key pairs.
+ 1. Enter user name. In principle, also enter your Source Forge password, but at this time it does not work. You have to setup ssh key pairs.
  1. Clone directory name: This will be the name of the clone's directory tree. You might want to place it __outside of your workspace__ because it will __not__ show up in the workspace anyway. Eclipse will work OK if you place the clone directory in the workspace because during the initial clone it knows that it's the clone, not a directory that actually belongs to the workspace file. Later, however, if you have a need to re-create the workspace (delete .metadata, re-import the directory), Eclipse will be confused about finding a clone directory tree in the workspace, so it's best to keep the clone outside of the workspace directory.
  1. Press 'Next'
 
