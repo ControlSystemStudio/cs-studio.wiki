@@ -11,6 +11,7 @@
 == Developer Documentation ==
  * [wiki:EclipseAndCSS Eclipse and CSS] -- Introduction to general Eclipse and CSS Development: Tutorials, ...
  * SourceRepository -- Where to get the sources
+ * [wiki:DevelopmentGuidlines] -- Discussion on the Development procedures
  * [wiki:MercurialMigration] -- Discussion on the migration of the repository from CVS to hg
  * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * UpdateRepository -- Support for online updates or additions to CSS
