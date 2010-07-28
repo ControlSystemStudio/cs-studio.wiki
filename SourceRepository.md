@@ -29,7 +29,27 @@ might be some use for the Mercurial command-line tool,
 one of them being to verify your SSH access: read on.
 
 === SSH Access to Mercurial on Source Forge ===
-You should setup SSH key pairs to allow access to the Mercurial on Source Forge without having to type your password for every access.
+Your computer needs to be able to connect to the repository server with ssh, which you can try as follows:
+{{{
+    ssh YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
+The authenticity of host 'cs-studio.hg.sourceforge.net (216.34.181.121)' can't be established.
+RSA key fingerprint is 86:7b:1b:12:85:35:8a:b7:98:b6:d2:97:5e:96:58:1d.
+Are you sure you want to continue connecting (yes/no)? yes
+Warning: Permanently added 'cs-studio.hg.sourceforge.net,216.34.181.121' (RSA) to the list of known hosts.
+YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net's password: 
+
+Welcome to *.hg.sourceforge.net
+
+This is a restricted Shell Account
+You cannot execute anything here.
+Connection to cs-studio.hg.sourceforge.net closed.
+}}}
+
+When doing this for the first time, you will be prompted about the authenticity.
+It should ask for a password, and then disconnect as shown.
+The point is that you must be able to reach the server:
+
+You should setup SSH key pairs to allow access to the Mercurial on Source Forge __without having to type your password__ for every access.
 While this is certainly of advantage for the command-line access, it is at this time also required for HG Eclipse.
 
 Go to your Source Forge account page, https://sourceforge.net/account/, select the 'Services' tab, and follow the instructions for registering a public ssh key.
