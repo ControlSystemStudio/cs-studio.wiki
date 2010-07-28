@@ -31,7 +31,7 @@ one of them being to verify your SSH access: read on.
 === SSH Access to Mercurial on Source Forge ===
 Your computer needs to be able to connect to the repository server with ssh, which you can try as follows:
 {{{
-    ssh YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
+ssh YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
 The authenticity of host 'cs-studio.hg.sourceforge.net (216.34.181.121)' can't be established.
 RSA key fingerprint is 86:7b:1b:12:85:35:8a:b7:98:b6:d2:97:5e:96:58:1d.
 Are you sure you want to continue connecting (yes/no)? yes
@@ -45,6 +45,7 @@ You cannot execute anything here.
 Connection to cs-studio.hg.sourceforge.net closed.
 }}}
 
+On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh.
 When doing this for the first time, you will be prompted about the authenticity.
 It should ask for a password, and then disconnect as shown.
 The point is that you must be able to reach the server:
