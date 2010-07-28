@@ -29,6 +29,9 @@ might be some use for the Mercurial command-line tool,
 one of them being to verify your SSH access: read on.
 
 === SSH Access to Mercurial on Source Forge ===
+All the examples in here are for Linux or OS X. On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh, or see
+http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows.
+
 Your computer needs to be able to connect to the repository server with ssh, which you can try as follows:
 {{{
 ssh YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
@@ -45,7 +48,6 @@ You cannot execute anything here.
 Connection to cs-studio.hg.sourceforge.net closed.
 }}}
 
-On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh.
 When doing this for the first time, you will be prompted about the authenticity.
 It should ask for a password, and then disconnect as shown.
 The point is that you must be able to reach the server:
@@ -54,12 +56,23 @@ You should setup SSH key pairs to allow access to the Mercurial on Source Forge 
 While this is certainly of advantage for the command-line access, it is at this time also required for HG Eclipse.
 
 Go to your Source Forge account page, https://sourceforge.net/account/, select the 'Services' tab, and follow the instructions for registering a public ssh key.
+Now you should be able to connect to the repository server without authenticity warnings and without a password prompt:
+{{{
+ssh -i /path/to/my/sf_key YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
+Welcome to *.hg.sourceforge.net
+This is a restricted Shell Account
+You cannot execute anything here.
+Connection to cs-studio.hg.sourceforge.net closed.
+}}}
+
+Finally, you might have to edit your mercurial.ini file to include something like this so that it uses the key:
+{{{
+ssh = ssh -i /path/to/my/sf_key
+}}}
 
 In the end, you should be able to clone a repository from the command line using an SSH connection as shown above ("hg clone ssh://.....")
 without being prompted for your password.
 
-With Linux and OS X that's easy because SSH is included. See
-http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows.
 
 === Eclipse Access to Mercurial ===
 The HG Eclipse plugin provides Eclipse 'Team' support for Mercurial, see
