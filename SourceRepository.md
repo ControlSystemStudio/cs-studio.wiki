@@ -3,21 +3,26 @@
 [[PageOutline]]
 
 == CVS Repository ==
-The CSS sources are currently in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
+Originally, the CSS sources were in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
 
-== Mercurial Tryout ==
+== Mercurial Repository ==
+In July 2010, the goal is to move to a Mercurial repository on Source Forge.
 Use this URL to browse the Mercurial repositories:
 http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/
 
-Access to the demo setup:
+Fundamentally, you obtain a copy like this, using your Source Forge account name:
 {{{
-ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/css-repo-strawman/
+hg clone ssh://YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net/hgroot/cs-studio/cs-studio
 }}}
 
-=== Mercurial ===
-At some point it might be necessary to use the Mercurial command-line tool.
-It is similar but in many aspects easier to use than the CVS command-line tool because it automatically handles subdirectories.
-Download it from
+=== Mercurial Software ===
+You need to install the Mercurial software.
+Most of the time, using Mercurial from within Eclipse will be more convenient, but there
+might be some use for the Mercurial command-line tool,
+one of them being to verify your setup.
+
+The Mercurial command-line tools is similar but in many aspects easier to use than the CVS command-line tool
+because it automatically handles subdirectories. Download it from
 http://mercurial.selenic.com/
 which also offers nice introductions.
 
@@ -27,7 +32,8 @@ While this is certainly of advantage for the command-line access, it is at this 
 
 Go to your Source Forge account page, https://sourceforge.net/account/, select the 'Services' tab, and follow the instructions for registering a public ssh key.
 
-In the end, you should be able to clone a repository from the command line using an SSH connection without being prompted for your password.
+In the end, you should be able to clone a repository from the command line using an SSH connection as shown above ("hg clone ssh://.....")
+without being prompted for your password.
 
 With Linux and OS X that's easy because SSH is included. See
 http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows.
@@ -52,7 +58,7 @@ That directory is hierarchical, for example with subdirectories for 'core' compo
 It will contain a copy of all sources, and in that directory tree you can also invoke the headless build or other operations.
 Eclipse can perform that 'clone' operation.
 
-At the same time, Eclipse will __not__ show all the sources in the clone, and it will not show the directory hierarchy.
+At the same time, Eclipse will __not__ show all the sources in the clone. Neither will it show the directory hierarchy.
 Instead, the Eclipse workspace will only show the flat list of plugins that you decide to import into the workspace.
 
 For example, the directory tree might look like this
@@ -65,8 +71,8 @@ For example, the directory tree might look like this
 /products/site2/site2_office_product
 }}}
 
-The workspace for a person working at site 2 might then look like this, only showing the flat list of plugins
-of interest:
+The workspace for a person working at site 2 might then look as follows, only showing the flat list of plugins
+of interest to that person:
 {{{
 shared_lib
 app1
@@ -74,11 +80,13 @@ app2
 site2_office_product
 }}}
 
+The 'clone', however, will have the same directory tree for both people.
+
 To perform the clone in Eclipse:
  1. File/New/Other.../Mercurial/Clone repository using Mercurial
- 1. Enter repository location like {{{ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/css-repo-strawman}}}
+ 1. Enter repository location like {{{ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/cs-studio}}}
  1. Enter user name. In principle, also enter password, but at this time it does not work. You have to setup ssh key pairs.
- 1. Clone directory name: This will be the name of the clone's directory tree. You might want to place it outside of your workspace because it will __not__ show up in the workspace anyway.
+ 1. Clone directory name: This will be the name of the clone's directory tree. You might want to place it __outside of your workspace__ because it will __not__ show up in the workspace anyway. Eclipse will work OK if you place the clone directory in the workspace because during the initial clone it knows that it's the clone, not a directory that actually belongs to the workspace file. Later, however, if you have a need to re-create the workspace (delete .metadata, re-import the directory), Eclipse will be confused about finding a clone directory tree in the workspace, so it's best to keep the clone outside of the workspace directory.
  1. Press 'Next'
 
 On the second page of the clone wizard you will be able to select the plugins that you want to import into the workspace.
