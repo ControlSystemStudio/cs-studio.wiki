@@ -30,7 +30,7 @@ one of them being to verify your SSH access: read on.
 
 === SSH Access to Mercurial on Source Forge ===
 All the examples in here are for Linux or OS X. On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh, or see
-http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows.
+http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows. Make sure that there is no default settings in putty, that will make the plink won't work!
 
 Your computer needs to be able to connect to the repository server with ssh, which you can try as follows:
 {{{
