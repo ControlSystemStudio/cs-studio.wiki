@@ -123,6 +123,7 @@ To perform the clone in Eclipse:
  1. File/New/Other.../Mercurial/Clone repository using Mercurial
  1. Enter repository location like {{{ssh://cs-studio.hg.sourceforge.net/hgroot/cs-studio/cs-studio}}}
  1. Enter user name. In principle, also enter your Source Forge password, but at this time it does not work. You have to setup ssh key pairs.
+ 1. Clone destination: You could keep the defaults, but it might be better to __un-check__ the default and instead pick a parent directory outside of the workspace. 
  1. Clone directory name: This will be the name of the clone's directory tree. You might want to place it __outside of your workspace__ because it will __not__ show up in the workspace anyway. Eclipse will work OK if you place the clone directory in the workspace because during the initial clone it knows that it's the clone, not a directory that actually belongs to the workspace file. Later, however, if you have a need to re-create the workspace (delete .metadata, re-import the directory), Eclipse will be confused about finding a clone directory tree in the workspace, so it's best to keep the clone outside of the workspace directory.
  1. Press 'Next'
 
