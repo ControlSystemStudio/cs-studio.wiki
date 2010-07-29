@@ -157,3 +157,9 @@ Instead, browse to the desired location in the Mercurial clone directory tree, f
 
 This page also describes adding projects (plugins) to a Mercurial repository:
 http://ekkescorner.wordpress.com/blog-series/git-mercurial/workflow-create-multi-project-repositories-hg/
+
+
+=== Admin Info ===
+See
+ * https://sourceforge.net/apps/trac/sourceforge/wiki/Shell%20service
+ * https://sourceforge.net/apps/trac/sourceforge/wiki/Mercurial
