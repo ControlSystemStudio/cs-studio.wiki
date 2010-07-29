@@ -80,10 +80,11 @@ http://www.javaforge.com/project/HGE .
 
 The HG Eclipse web page suggests an installation into Eclipse from the HG Eclipse update site.
 If you have a well running Eclipse RDP IDE setup, that can cause problems because it might update all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', but then you lack the matching source plugins for source-level debugging.
+I also got confused when installing !MercurialEclipse 1.6 into a fresh setup, because the update site will in addition install some hgeclipse 1.5 transition plugin, then tell you had 1.5 installed and should install !MercurialEclipse 1.6 again.
 
 To avoid such problems, you can install HG Eclipse from the update site into another copy of your IDE, and then only copy the plugin
 {{{
-com.vectrace.MercurialEclipse_1.5.<some version>.jar
+com.vectrace.MercurialEclipse_<some version>.jar
 }}} 
 into your 'real' IDE.
 
