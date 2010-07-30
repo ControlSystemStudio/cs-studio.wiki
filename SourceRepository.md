@@ -65,14 +65,14 @@ You cannot execute anything here.
 Connection to cs-studio.hg.sourceforge.net closed.
 }}}
 
-Finally, you might have to edit your mercurial.ini (on Windows) or ~/.hgrc (on Linux) file to include something like this so that it uses the key (use the key file without .pub):
+Finally, you might have to edit your mercurial.ini (on Windows) or ~/.hgrc (on Linux) file to include something like this so that it uses the key:
 
 On Windows:
 {{{
 ssh = plink.exe -i "/path/to/my/sf_key.ppk" -ssh
 }}}
 
-On Linux:
+On Linux ((use the key file without .pub extension):
 {{{
 ssh = ssh -i /path/to/my/sf_key
 }}}
