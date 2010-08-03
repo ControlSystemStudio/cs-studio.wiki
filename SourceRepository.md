@@ -65,16 +65,31 @@ You cannot execute anything here.
 Connection to cs-studio.hg.sourceforge.net closed.
 }}}
 
-Finally, you might have to edit your mercurial.ini (on Windows) or ~/.hgrc (on Linux) file to include something like this so that it uses the key:
+Next, (for Linux or Mac) configure ssh to automatically use this key when connecting to the project by adding the following to your ~/.ssh/config file (create file if necessary):
+{{{
+Host cs-studio.hg.sourceforge.net
+  PreferredAuthentications publickey
+  IdentityFile /path/to/my/id_dsa_sourceforge
+  User YOUR_SF_ACCOUNT_NAME
+}}}
+You should now be able to connect to the sourceforge server with a simple ssh command:
+{{{
+ssh cs-studio.hg.sourceforge.net
+Welcome to *.hg.sourceforge.net
+This is a restricted Shell Account
+You cannot execute anything here.
+Connection to cs-studio.hg.sourceforge.net closed.
+}}}
+or with a simple hg command line:
+{{{
+hg clone ssh://cs-studio.hg.sourceforge.net/hgroot/...
+}}}
+
+Finally, you might have to edit your mercurial.ini (on Windows) file to include something like this so that it uses the key:
 
 On Windows:
 {{{
 ssh = plink.exe -i "/path/to/my/sf_key.ppk" -ssh
-}}}
-
-On Linux ((use the key file without .pub extension):
-{{{
-ssh = ssh -i /path/to/my/sf_key
 }}}
 
 In the end, you should be able to clone a repository from the command line using an SSH connection as shown above ("hg clone ssh://.....")
