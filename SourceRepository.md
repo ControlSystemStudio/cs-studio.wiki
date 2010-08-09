@@ -98,7 +98,7 @@ without being prompted for your password.
 
 === Eclipse Access to Mercurial ===
 The HG Eclipse plugin provides Eclipse 'Team' support for Mercurial, see
-http://www.javaforge.com/project/HGE .
+http://www.javaforge.com/project/HGE (***).
 
 The HG Eclipse web page suggests an installation into Eclipse from the HG Eclipse update site.
 If you have a well running Eclipse RDP IDE setup, that can cause problems because it might update all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', but then you lack the matching source plugins for source-level debugging.
@@ -110,9 +110,9 @@ com.vectrace.MercurialEclipse_<some version>.jar
 }}} 
 into your 'real' IDE.
 
-NOTE: Meanwhile, there is another new version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots.
+(***) NOTE: Meanwhile, there is another new version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots.
 
-I (bknerr@desy.de) just gave it a try and it feels way better!
+I just gave it a try and it feels way better! 
 
 
 === Cloning the Mercurial Repository from within Eclipse ===
