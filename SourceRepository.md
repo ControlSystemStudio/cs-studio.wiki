@@ -110,7 +110,7 @@ com.vectrace.MercurialEclipse_<some version>.jar
 }}} 
 into your 'real' IDE.
 
-(***) NOTE: Meanwhile, there is another new version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots.
+(***) NOTE: Meanwhile, there is another version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots.
 
 I just gave it a try and it feels way better! 
 
