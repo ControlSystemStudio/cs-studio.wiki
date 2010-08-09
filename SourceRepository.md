@@ -167,7 +167,6 @@ You can Commit, Update, Synchronize, view the History, apply tags, ... as in CVS
 What's different: Comments automatically apply to the whole change set, not just individual files.
 The change sets show movements and name changes of files.
 
-
 The main difference: Commit and update operations affect the local Mercurial clone.
 In the distributed repository you can frequently commit changes while working on a project.
 Once a new feature 'works', you __push__ the changes to the main repository at Source Forge.
@@ -175,6 +174,35 @@ Once a new feature 'works', you __push__ the changes to the main repository at S
 In essence, the CVS 'commit' turns into a local 'commit' followed by a 'push'.
 
 Similarly, the equivalent of a CVS 'update' is now a 'pull' from the Source Forge repository, then an 'update' from the local clone.
+
+=== Handling Conflicts ===
+Just like CVS, Mercurial detects conflicts. Assume two people working on the same file.  Somebody changes a line to
+{{{
+Hello Fred
+}}}
+and succesfully commits and pushes that change.
+
+Meanwhile, you changed the __same line__ to
+{{{
+Hello Dolly
+}}}
+
+You commit to your local clone of the repository, but when you try to push, you get an error
+'''push creates new remote heads ...'''
+Or you try to pull the latest from the remote repository, then update, which ends in an error '''... crosses branches'''.
+Both indicate the same issue: There is a conflicting change for the file. When you look at the {{{Team/Show History}}}, you see a graph with two heads: The "tip" has the "Hello Fred" change, but there is also a branch with the "Dolly" version.
+
+What do do:
+ 1. {{{Team/Pull}}}. Eclipse will by default automatically perform an Update, and that fails with "crosses branches".
+ 1. {{{Team/Merge}}}. You will be promped for the head with which to merge. If there's only one, just press "OK".
+ 1. In the {{{Mercurial Merge}}} View, open each conflicting file, handle the conflicts, then mark as "resolved".
+ 1. {{{Team/Commit}}}, {{{Team/Push}}}
+
+What is new in Mercurial, compared to CVS, is the idea of change sets. If you change one file, but somebody else
+added another file, that is also considered a conflict, because the overall set of files changed, so you have to ''merge'' the changes into your copy of the fileset.
+The solution is again to pull, merge, commit, push, but since there are no conflicts within individual files, the ''merge'' step will be quicker.
+
+To avoid conflicts, pull & update before changing files.
 
 
 === Adding new Plugins to Mercurial ===
