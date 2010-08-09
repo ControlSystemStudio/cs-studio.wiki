@@ -7,7 +7,7 @@ define the site-specific [wiki:HierarchicalPreferences settings] for access to n
 add a 'Welcome' screen that guides users through their initial steps,
 and the result is then a '''Product'''.
 For details on how to create a product, refer to generic Eclipse RCP programming books like
-"Eclipse Rich Client Platform" J. McAffer, J.-M.  Lemieux, and C. Aniszczyk, and also check
+"Eclipse Rich Client Platform" J. !McAffer, J.-M.  Lemieux, and C. Aniszczyk, and also check
 the documentation that is included with the org.csstudio.startuphelper plugin. 
 
 This table lists the content of several such products which are available from CSS collaborators including
