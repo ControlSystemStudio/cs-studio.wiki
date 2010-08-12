@@ -110,7 +110,7 @@ com.vectrace.MercurialEclipse_<some version>.jar
 }}} 
 into your 'real' IDE.
 
-(***) NOTE: Meanwhile, there is another version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots.
+(***) NOTE: Meanwhile, there is another version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots. Again install just the plugin by copying into your IDE's 'dropin' directory.
 
 I just gave it a try and it feels way better! 
 
@@ -154,6 +154,9 @@ To perform the clone in Eclipse:
  1. Press 'Next'
 
 On the second page of the clone wizard you will be able to select the plugins that you want to import into the workspace.
+You can either
+ a. Select all plugins. That way you see all there is to see, which can be a lot.
+ a. Select only the plugins that you need. To know what you need, you can look into the clone's {{{products}}} directory. For example, {{{products/NSLS2}}} has files plugins.list and features.list that tell you what's needed for the NSLS2 product. The SNS product has similar {{{*.list}}} files.
 
 At a later time, you can import plugins from the clone's directory tree into the workspace via the usual File/Import/General/Existing Projects into Workspace.
 When doing that, assert that you __do not__ check the option to "Copy projects into workspace".
