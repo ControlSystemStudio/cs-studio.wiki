@@ -103,19 +103,20 @@ without being prompted for your password.
 The HG Eclipse plugin provides Eclipse 'Team' support for Mercurial, see
 http://www.javaforge.com/project/HGE (***).
 
-The HG Eclipse web page suggests an installation into Eclipse from the HG Eclipse update site.
-If you have a well running Eclipse RDP IDE setup, that can cause problems because it might update all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', but then you lack the matching source plugins for source-level debugging.
-I also got confused when installing !MercurialEclipse 1.6 into a fresh setup, because the update site will in addition install some hgeclipse 1.5 transition plugin, then tell you had 1.5 installed and should install !MercurialEclipse 1.6 again.
-
-To avoid such problems, you can install HG Eclipse from the update site into another copy of your IDE, and then only copy the plugin
+It seems best to __not__ install from the update site, but instead copy the latest !MercurialEclipse, i.e. the file
 {{{
 com.vectrace.MercurialEclipse_<some version>.jar
 }}} 
-into your 'real' IDE.
+into your IDE's 'dropin' directory.
 
-(***) NOTE: Meanwhile, there is another version of the mercurial plugin that got rid of many problems (the install issue, the very slow refresh mechanism, the missing or very slowly appearing decorators and such, etc) available here http://hge.javaforge.com/mercurialeclipse-snapshots (should that be http://javaforge.com/proj/doc.do?doc_id=76461 ?). Again install just the plugin by copying into your IDE's 'dropin' directory.
+From http://www.javaforge.com/project/HGE, follow the links to "download the plugin jars and install manually from here: plugin directory".
+Will lead to http://hge.javaforge.com/mercurialeclipse-snapshots or http://javaforge.com/proj/doc.do?doc_id=76461.
+Locate a recent version (com.vectrace.MercurialEclipse_1.7.0.201006082155.jar ?), copy into your IDE's 'dropin' directory.
 
-I just gave it a try and it feels way better! 
+Older versions resulted in a slow refresh mechanism, missing or very slowly appearing decorators.
+There were also installation problems with the HG Eclipse update site.
+If you have a well running Eclipse RDP IDE setup, it updated all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', and then you lack the matching source plugins for source-level debugging.
+It further got confused when installing !MercurialEclipse 1.6 into a fresh setup, because the update site will in addition install some hgeclipse 1.5 transition plugin, then claim you had 1.5 installed and should install !MercurialEclipse 1.6 again.
 
 
 === Cloning the Mercurial Repository from within Eclipse ===
