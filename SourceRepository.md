@@ -28,6 +28,9 @@ Most of the time, using Mercurial from within Eclipse will be more convenient, b
 might be some use for the Mercurial command-line tool,
 one of them being to verify your SSH access: read on.
 
+=== Getting started with Mercurial ===
+ * http://hgbook.red-bean.com/read/ - is a free online book which serves as an exhaustive guide for mercurial.
+
 === SSH Access to Mercurial on Source Forge ===
 All the examples in here are for Linux or OS X. On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh, or see
 http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows. Make sure that there is no default settings in putty, that will make the plink won't work! Add -ssh option in mercurial.ini so that plink.exe will use SSH protocol.
@@ -214,7 +217,6 @@ Instead, browse to the desired location in the Mercurial clone directory tree, f
 
 This page also describes adding projects (plugins) to a Mercurial repository:
 http://ekkescorner.wordpress.com/blog-series/git-mercurial/workflow-create-multi-project-repositories-hg/
-
 
 === Admin Info ===
 See
