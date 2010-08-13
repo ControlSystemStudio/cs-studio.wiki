@@ -13,10 +13,10 @@ During development, products are run from within the IDE. This also allows full 
 
 === Step-by-Step Example ===
 Eventually, you should directly connect to the source repository, but in this example we assume you obtained a specific snapshot of the sources,
-for example sns_css_src_1.1.2.tgz from the SNS web page, and you want to build the Archive Engine product.
+for example sns_css_src_2.2.0.zip from the SNS web page, and you want to build the Archive Engine product.
 
  1. Create some 'my_workspace' directory, unzip all the files onto that. You now have 'workspace' with a bunch of org.csstudio.* and other subdirs.
- 1. Start Eclipse. It should be th e"Eclipse for RCP/Plug-in Developers" version, at the time of this writing eclipse-rcp-galileo-SR2-linux-gtk.tar.gz, eclipse-rcp-galileo-SR2-macosx-carbon.tar or the Windows version.
+ 1. Start Eclipse. It should be the "Eclipse for RCP/Plug-in Developers" version, with 3.6 renamed to "Eclipse for RCP and RAP Developers".
  1. When prompted for a workspace, use 'my_workspace'.
  1. The workspace directory on the disk contains all the plugins, but you have to tell Eclipse that you actually want to use them. The Eclipse Package Explorer will not show them until you do this:
   * File/Import, General, Existing Projects into Workspace.
@@ -38,19 +38,19 @@ You should now have a directory /tmp/ArchiveEngine which contains an "ArchiveEng
 == Headless ==
 For nightly builds, the 'headless' generation of Eclipse products from the command-line might be more convenient, but it does require you to create configuration files and scripts.
  1. Read Eclipse online docs
- 1. See scripts in org.csstudio.sns.updatesite or DESY web page
+ 1. See scripts in build subdirectory of the Mercurial repository, or in products/SNS/product/org.csstudio.sns.updatesite
 
 == Delta Pack, Cross-Platform Export ==
 Eclipse on OS X can build products for Windows, Linux, OS X, ... when the "Delta Pack" is installed.
 Same for Linux.
 Eclipse on Windows can do this with limitations: The file permissions of the generated product for Linux will not be "executable" because the Windows file system doesn't have that notion.
 
-Obtaining the delta pack is surprisingly hard. For Eclipse 3.5.2, aka eclipse-rcp-galileo-SR2, this seems to work:
+Obtaining the delta pack is surprisingly hard. For Eclipse 3.5.2 and 3.6, this seems to work:
  1. Goto http://www.eclipse.org/, "Downloads"
  1. Click "Projects" (in my web browser, nothing happened until clicking "Packages" and "Projects" several times)
  1. Select "Eclipse Project", which leads to http://download.eclipse.org/eclipse/downloads/
- 1. Select the correct version ("3.5.2")
- 1. Locate "Delta Pack", eclipse-3.5.2-delta-pack.zip
+ 1. Select the correct version ("3.6")
+ 1. Locate "Delta Pack", eclipse-3.6-delta-pack.zip
 
 Simply unzipping the delta pack into the IDE installation allows the __headless__ build for multiple platforms.
 With 3.5.1, however, the delta pack plugins are not recognized by the IDE when simply unpacking them into the eclipse/plugins directory, resulting in errors when trying to export a product from within the IDE for multiple platforms.
@@ -75,20 +75,23 @@ The default RCP IDE includes Draw3D and GEF, but not the sources which can be us
   1. "Add" the directory that contains the source plugins
 
 == UML Diagrams ==
-Some plugin sources contain UML class diagrams. Typically in a {{{doc}}} subdirectory, these are illustrational, meant to describe the source code.
+Some plugin sources contain UML class diagrams.
+
+Typically in a {{{doc}}} subdirectory, these are illustrational, meant to describe the source code.
 The source code is not auto-generated from a complete UML description.
 
-The Eclipse UML2 Tools are required to directly open and edit the *.umlclass files.
-To add them via the update manager from within the IDE:
+They were created with the Modeling/UML2 Tools that were available for 3.5.2.
+Unclear if there is an equivalent tool for 3.6.
+To add them via the update manager from within the 3.5.2 IDE:
  * Help/Install New Software...
- * Main Eclipse site (at that time http://download.eclipse.org/releases/galileo).
+ * Main Eclipse site (http://download.eclipse.org/releases/galileo for 3.5.2).
  * Select Modeling/UML2 Tools
 Dependencies were downloaded automatically.
 
-To simply view the diagrams, an image should also be included, for example:
+To simply view the diagrams, an image should is also included, for example:
 {{{
  # Diagram for Eclipse UML2 Tools:
  org.csstudio.trends.databrowser2/doc/Data Browser.umlclass
  # Screenshot for viewing:
  org.csstudio.trends.databrowser2/doc/Data Browser.png
-}}} 
+}}}
