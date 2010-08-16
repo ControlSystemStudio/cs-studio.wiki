@@ -118,6 +118,7 @@ There were also installation problems with the HG Eclipse update site.
 If you have a well running Eclipse RDP IDE setup, it updated all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', and then you lack the matching source plugins for source-level debugging.
 It further got confused when installing !MercurialEclipse 1.6 into a fresh setup, because the update site will in addition install some hgeclipse 1.5 transition plugin, then claim you had 1.5 installed and should install !MercurialEclipse 1.6 again.
 
+Once installed, it might be necessary to configure !MercurialEclipse to find the command-line version of hg, which might be {{{/usr/local/bin/hg}}}, via the Eclipse Preferences {{{Team/Mercurial}}}.
 
 === Cloning the Mercurial Repository from within Eclipse ===
 It's important to understand that you will 'clone' the whole mercurial repository into some directory.
