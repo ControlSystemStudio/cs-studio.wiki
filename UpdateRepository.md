@@ -31,6 +31,37 @@ A Product must be based on Features, which in turn list Plugins.
 The version numbers of the product, features and plugins must change when their content is modified for P2 to recognize the change.
 The use of  "1.1.2.qualifier" is suggested to assert that new builds will create individual versions based on the build date.
 
+=== Caching, Updates not visible? ===
+In one case it was necessary to delete the
+{{{
+   .eclipse
+}}}
+directory in the home directory to make online updates take effect.
+
+This was for a shared installation, and seems to be related to the fact that Eclipse uses several "Locations" as visible in the menu {{{Help, About..., Installation Details, Configuration}}}.
+
+This setting points to a directory with P2 information about installed plugins:
+{{{
+eclipse.p2.data.area=@config.dir/../p2
+}}}
+
+The configuration area defaults to a location inside the CSS installation:
+{{{
+osgi.configuration.area=......./CSS/configuration
+}}}
+
+When the "owner" of CSS performs the online updates and then runs CSS, all is fine.
+When another user runs CSS, a user who does and should not have write permission to the install location,
+Eclipse sets the configuration area to a ".eclipse" directory in the user's home directory, and uses the original
+configuration area as a shared, read-only location:
+{{{
+osgi.configuration.area=/usr/fred/.eclipse/2083432532/configuration
+osgi.sharedConfiguration.area=......./CSS/configuration
+}}}
+
+In one scenario, that ".eclipse" directory somehow caused CSS to ignore the latest online updates.
+Removing the ".eclipse" directory, then restarting CSS, fixed the problem.
+
 === Site-Specific Repositories ===
 Each CSS "Product" and each "Feature" has its default update repository built-in.
 Since different sites use different products, and probably also need to control what updates
