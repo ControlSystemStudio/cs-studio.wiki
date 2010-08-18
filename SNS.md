@@ -13,10 +13,13 @@ This includes:
  * Startup dialog that allows workspace selection
  * SNS-specific settings for Channel Access, LDAP, ELog, Email
 
-In the repository,
-{{{products/SNS}}}
-contains the SNS-specific sources.
+In the repository, SNS-specific sources are under
+{{{
+products/SNS
+}}}
 
 The headless build scripts are under
-{{{products/SNS/product/org.csstudio.sns.updatesite}}}
+{{{
+products/SNS/product/org.csstudio.sns.updatesite
+}}}
 
