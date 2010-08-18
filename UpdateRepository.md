@@ -84,14 +84,23 @@ The only accepted method seems to be:
 === Use of dropins, direct plugin manipulations ===
 While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circumvents P2.
 
-SNS CSS does currently not support dropins.
+SNS CSS from version 2.3.0 on has limited support for dropins, meaning
+ 1. There is a folder {{{dropins}}} in the product
+ 1. The product contains the plugin {{{org.eclipse.equinox.p2.reconciler.dropins}}}
+ 1. The file {{{configuration/org.eclipse.equinox.simpleconfigurator/bundles.info}}} configures the reconciler.dropins plugin to be started (line ends in {{{true}}})
 
-When manually adding updated plugins to the plugins/ folder, edit configuration/config.ini to include:
+When dropins are enabled, arbitrary plugins copied into the dropins directory will be included in the product on the next restart.
+
+Without dropins, when manually adding plugins to the {{{plugins}}} folder, edit {{{configuration/config.ini}}} to include:
 {{{
 # Allow manual addition to the "plugins/" folder
 # These will be ignored after the next full online update!
 org.eclipse.update.reconcile=true
 }}}
+
+However, for both manually added plugins or the dropins folder the  whole-product update restrictions still apply:
+You cannot put a new Data Browser plugin into the dropins directory when the product configuration already contains a Data Browser version.
+
 
 === Imperfect Dependencies ===
 Correctly configuring all dependencies takes a lot of time.
