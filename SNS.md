@@ -13,36 +13,10 @@ This includes:
  * Startup dialog that allows workspace selection
  * SNS-specific settings for Channel Access, LDAP, ELog, Email
 
-== Plugins, Features ==
-.... that might be specific to CSS as used at the SNS, but unless they have 'sns' in their name, they could quite easily work for other sites
+In the repository,
+{{{products/SNS}}}
+contains the SNS-specific sources.
 
- 1. org.csstudio.diag.pvfields
- 1. org.csstudio.diag.pvfields.sns
- 1. org.csstudio.diag.pvutil
- 1. org.csstudio.diag.pvutil.sns
- 1. org.csstudio.diag.rack
- 1. org.csstudio.diag.rack.sns
- 1. org.csstudio.logbook.sns
- 1. org.csstudio.sns.dummyAuthorization
- 1. org.csstudio.sns.jms2rdb
- 1. org.csstudio.sns.ldapAuthorization
- 1. org.csstudio.sns.ldapAuthorization.ui
- 1. org.csstudio.sns.passwordprovider
+The headless build scripts are under
+{{{products/SNS/product/org.csstudio.sns.updatesite}}}
 
-=== Products and their Features ===
- 1. org.csstudio.sns.feature.alarm
- 1. org.csstudio.sns.feature.applications
- 1. org.csstudio.sns.feature.basiccore
- 1. org.csstudio.sns.feature.core
- 1. org.csstudio.sns.feature.databrowser
- 1. org.csstudio.sns.feature.eclipse
- 1. org.csstudio.sns.feature.opi
- 1. org.csstudio.sns.feature.optional
- 1. org.csstudio.sns.feature.optional.linux
- 1. org.csstudio.sns.feature.optional.win32
- 1. org.csstudio.sns.feature.repository
- 1. org.csstudio.sns.feature.snsapps
- 1. org.csstudio.sns.feature.snscore
- 1. org.csstudio.basic.epics.product
- 1. org.csstudio.sns.startuphelper
- 1. org.csstudio.sns.product
