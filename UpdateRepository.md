@@ -81,6 +81,16 @@ The only accepted method seems to be:
  * Update the version number of the product
  * Export the whole product to the update repository
 
+Maybe I'm missing some way to configure a product such that plugin version "N or higher" is accepted, which right now seems to use an exact match to version N.
+
+Otherwise, or even in general the solution might be to do this:
+ 1. Headless build of the very basic product
+ 1. Headless build of all the possible features
+ 1. Use P2 command-line tools to install desired features into the product
+ 1. ZIP the result for users to download
+
+Since the features would then be just like features that the user has installed via P2, they're no longer required components of the product, each feature can be updated separately via P2.
+
 === Use of dropins, direct plugin manipulations ===
 While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circumvents P2.
 
