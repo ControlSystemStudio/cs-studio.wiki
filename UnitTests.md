@@ -3,6 +3,11 @@ Ideally, CSS code is developed in a test-driven manner, and tests are executed a
 
 -----
 The following is currently under discussion. It's not finalized.
+
+Please add comments for improvements and more elegant solutions on anything and try to run the configurations.
+Lots of tests cannot be properly loaded, or be initialized, they might run forever, or freeze the test process completely.
+Certainly many tests fail due to site specific settings.
+And of course many tests just fail.
 -----
 
 Tests should have the following features:
@@ -47,7 +52,27 @@ Any loaded class is analysed to be either an extension of junit.framework.TestCa
 If the class is a test, but does not end on *Test, a warning is logged, as this class is not added to the testsuite.
 If the class is not a test, but ends on *Test.class, another warning is printed (often observed for demo applications).
 
+= Test configuration and test data for different sites =
 
+Many tests require different configurations and expected test data to function properly on different sites. For instance the org.csstudio.rack.sns.SNSRackDataTest depends on the hard coded jdbc connections specific to the sns product and environment. If other developers would like to run this test, they have to refactor the test to be configured by a org.csstudio.platform.test.TestDataProvider.
 
+An example can be found in a allegedly obsolete test class (org.csstudio.archive.rdb.TestSetup). Here, I extracted the site specific properties and parameters into snsTestConfiguration.ini and desyTestConfiguration.ini files. 
+Any test class requiring these site specific properties can include the following code:
+{{{
+    private static TestDataProvider PROV;
+    static {
+        PROV = TestDataProvider.getInstance(Activator.ID);
+    }
+}}}
+and run with these properties, making database connections, configuring specific search queries, and comparing specific return values.
+The properties are just loaded once per bundle, even when this code is put into every single test class of a bundle.
 
+How does the unit plugin know which of the both files shall be loaded?
+Go to the Eclipse menu, Windows->Preferences->Java->Installed JREs.
+Choose any installed JRE and edit the jvm args to contain:
+-DsiteId=DESY or -DsiteId=SNS
 
+A bit tedious with the jvm arg, I just did not find a better and quick way to implement the site switch.
+
+The valid values for this parameter can be found in org.csstudio.platform.test.SiteKey.
+Until now, only three keys have been added. Please add or modify the list.
