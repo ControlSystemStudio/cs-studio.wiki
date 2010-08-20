@@ -6,11 +6,11 @@ The following is currently under discussion. It's not finalized.
 -----
 
 Tests should have the following features:
-* Automatically executable without any user interaction or user supervision.
-* Not taking an exceptional long time, if it is not necessary for the test.
-** E.g. check for database connections in the test setup once. Do not wait for connection timeout for any test to figure out that the test eventually fails.
-* Do not use excessive logging (there'S no need if no one's watching), concentrate on important test debug info.
-* Use a Logger, not the standard console, if possible.
+ * Automatically executable without any user interaction or user supervision.
+ * Not taking an exceptional long time, if it is not necessary for the test.
+  ** E.g. check for database connections in the test setup once. Do not wait for connection timeout for any test to figure out that the test eventually fails.
+ * Do not use excessive logging (there'S no need if no one's watching), concentrate on important test debug info.
+ * Use a Logger, not the standard console, if possible.
 
 
 We distinguish between different types of tests, which are identified by the filename and/or annotations
