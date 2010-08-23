@@ -74,7 +74,7 @@ Go to the Eclipse menu, Windows->Preferences->Java->Installed JREs.
 Choose any installed JRE and edit the jvm args to contain:[[BR]]
 {{{-DsiteId=DESY}}} or {{{-DsiteId=SNS}}} or {{{-DsiteId=ITER}}} or {{{-DsiteId=WhatEver}}}
 
-The valid values for this siteId parameter can be found in org.csstudio.platform.test.SiteKey. There a configuration file prefix is defined for any site: 
+The valid values for this siteId parameter can be found in org.csstudio.platform.test.!SiteKey. There a configuration file prefix is defined for any site: 
  * DESY : desy => desyTestConfiguration.ini
  * SNS  : sns  => snsTestConfiguration.ini
  * WHATEVER : blubb => blubbTestConfiguration.ini
