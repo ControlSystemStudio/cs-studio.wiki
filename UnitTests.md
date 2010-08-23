@@ -33,7 +33,7 @@ Once a properly functioning test environment has been established, the hg push p
 Whether such an ideal pushing routine is possible with our number of developers has yet to be found out - push wars might probably occur as the tests run for quite a while. [[BR]]
 Possible ways to easen the trouble of push/commit wars are 'push queues' in which you reserve your place to commit and wait for your turn (or negotiate your place in the queue with somebody else). Or having a DVS after all, any site or group collects their changesets locally before the push, reducing the number of pushes to the sourceforge repo.
 
-== A first setup in {{{org.platform.testsuite}}} ==
+== A first setup in {{{org.csstudio.testsuite}}} ==
 We distinguish between different types of tests, which are identified by the filename and/or annotations
  * Plain JUnit tests: {{{*UnitTest.java}}}
  * JUnit Plug-in tests that need the Eclipse runtime: {{{*UiPluginTest.java}}}
@@ -41,7 +41,7 @@ We distinguish between different types of tests, which are identified by the fil
  * A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: {{{*Demo.java}}}
 
 
-There is a plugin org.platform.testsuite that implements a testsuite that is configured by different launch configurations:
+There is a plugin org.csstudio.testsuite that implements a testsuite that is configured by different launch configurations:
 
  * !AllTests.launch      (any *Test.class) started vs the common css product with a lot of perm gen space
  * !HeadlessTests.launch (any *!HeadlessTest.class) started vs the headless application
