@@ -2,43 +2,43 @@
 Ideally, CSS code is developed in a test-driven manner, and tests are executed as part of an integration build.
 
 -----
-The following is currently under discussion. It's not finalized.
+'''The following is currently under discussion. It's not finalized.'''
 
 Please add comments for improvements and more elegant solutions on anything and try to run the configurations.
 Lots of tests cannot be properly loaded, or be initialized, they might run forever, or freeze the test process completely.
 Certainly many tests fail due to site specific settings.
 And of course many tests just fail.
 -----
-
+== General ==
 Tests should have the following features:
  * Automatically executable AND terminating without any user interaction or user supervision.
  * Not taking an exceptional long time, if it is not necessary for the test.
-  ** E.g. check for database connections in the test setup once. Do not wait for connection timeout for any test to figure out that the test eventually fails.
+    * E.g. check for database connections in the test setup once. Do not wait for connection timeout for any test to figure out that the test eventually fails.
  * Do not use excessive logging (there's no need if no one's watching), concentrate on important test debug info.
  * Use a Logger, not the standard console, if possible.
 
 
 We distinguish between different types of tests, which are identified by the filename and/or annotations
- * Plain JUnit tests: {{{*UnitTest.java}}}
- * JUnit Plug-in tests that need the Eclipse runtime: {{{*UiPluginTest.java}}}
- * JUnit Plug-in tests that need the runtime but no GUI: {{{*HeadlessTest.java}}}
- * A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: {{{*Demo.java}}}
+ * Plain JUnit tests: {{{*UnitTest\.java}}}
+ * JUnit Plug-in tests that need the Eclipse runtime: {{{*UiPluginTest\.java}}}
+ * JUnit Plug-in tests that need the runtime but no GUI: {{{*HeadlessTest\.java}}}
+ * A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: {{{*Demo\.java}}}
 
 
 There is a plugin org.platform.testsuite that implements a testsuite that is configured by different launch configurations:
 
- * AllTests.launch      (any *Test.class) started vs the common css product with a lot of perm gen space
- * HeadlessTests.launch (any *HeadlessTest.class) started vs the headless application
- * UnitTests.launch     (any *UnitTest.class) started vs the headless application
- * UiPluginTests.launch (any *UiPluginTest.class) started vs the common css product 
+ * AllTests\.launch      (any *Test\.class) started vs the common css product with a lot of perm gen space
+ * HeadlessTests\.launch (any *HeadlessTest\.class) started vs the headless application
+ * UnitTests\.launch     (any *UnitTest\.class) started vs the headless application
+ * UiPluginTests\.launch (any *UiPluginTest\.class) started vs the common css product 
 
 
 Any of these configurations starts a JUnit Plugin test that is supposed to load all classes from all plugins present and analyse them for being a test.
 
 Valid bundle roots are currently:
- * org.csstudio
- * org.remotercp
- * de.desy
+ * org\.csstudio
+ * org\.remotercp
+ * de\.desy
 
 Blacklisted bundles (not considered):
  * org.csstudio.platform.libs (is supposed to contain loads of classes from 3rd parties)
@@ -50,7 +50,7 @@ Any loaded class is analysed to be either an extension of junit.framework.TestCa
 If the class is a test, but does not end on *Test, a warning is logged, as this class is not added to the testsuite.
 If the class is not a test, but ends on *Test.class, another warning is logged (often observed for demo applications).
 
-= Test configuration and test data for different sites =
+== Test configuration and test data for different sites ==
 
 Many tests require different configurations and expected data to function properly on different sites. For instance the org.csstudio.rack.sns.SNSRackDataTest depends on the hard coded jdbc connections specific to the sns product and environment. If other developers would like to run this test, they have to refactor the test to be configured for their use.
 
