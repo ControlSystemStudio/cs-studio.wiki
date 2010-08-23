@@ -27,7 +27,7 @@ We distinguish between different types of tests, which are identified by the fil
 
 There is a plugin org.platform.testsuite that implements a testsuite that is configured by different launch configurations:
 
- * !AllTests.launch      (any *!Test.class) started vs the common css product with a lot of perm gen space
+ * !AllTests.launch      (any *Test.class) started vs the common css product with a lot of perm gen space
  * !HeadlessTests.launch (any *!HeadlessTest.class) started vs the headless application
  * !UnitTests.launch     (any *!UnitTest.class) started vs the headless application
  * !UiPluginTests.launch (any *!UiPluginTest.class) started vs the common css product 
@@ -71,8 +71,8 @@ The properties are just loaded once per bundle, even when this code snippet is p
 
 === How does the plugin including the tests know which of the test configuration files shall be loaded? ===
 Go to the Eclipse menu, Windows->Preferences->Java->Installed JREs.
-Choose any installed JRE and edit the jvm args to contain:
--DsiteId=DESY or -DsiteId=SNS or -DsiteId=ITERorwhatever
+Choose any installed JRE and edit the jvm args to contain:[[BR]]
+{{{-DsiteId=DESY}}} or {{{-DsiteId=SNS}}} or {{{-DsiteId=ITER}}} or {{{-DsiteId=WhatEver}}}
 
 The valid values for this siteId parameter can be found in org.csstudio.platform.test.SiteKey. There a configuration file prefix is defined for any site: 
  * DESY : desy => desyTestConfiguration.ini
