@@ -18,6 +18,11 @@ In the repository, SNS-specific sources are under
 products/SNS
 }}}
 
+The SNS products are under
+{{{
+products/SNS/product/*product
+}}}
+
 The headless build scripts are under
 {{{
 products/SNS/product/org.csstudio.sns.updatesite
