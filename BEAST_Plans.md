@@ -2,7 +2,7 @@
 
 [[PageOutline]]
 
-This page lists plans for the BEAST, functionality that is currently not available but under discussion by the developers.
+This page lists plans for the [wiki:BEAST], functionality that is currently not available but under discussion by the developers.
 
 == Dialer, Phone System ==
 Alarms in designated subsections of the alarm tree should, after a delay, trigger a phone dialer and send a voice message.
