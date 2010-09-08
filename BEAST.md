@@ -18,3 +18,4 @@ See also:
  * ICALEPCS 2009 presentation http://icalepcs2009.spring8.or.jp/abstract/pdf/TUA001_TALK.PDF
  * DESY Alarm System
  * Setup instructions https://ics-web.sns.ornl.gov/css/docs/BEAST.doc
+ * [wiki:BEAST_Plans Plans for future BEAST developments]
