@@ -39,6 +39,8 @@ Or as a separate “alarm from a secondary alarm server”?
 
 When operators in the main setup see that there is an alarm from a secondary setup, they should have an easy way to access the secondary setup, for example: Switch the CSS alarm GUI to use the secondary configuration, view/ack alarms in there, then switch back to the main configuration.
 
+How is "Maintenance Mode" handled? Basically as now? INVALID alarms, no matter if local or from a sub-setup, are auto-ack'ed? They're not annunciated unless configured as 'priority' annunciations?
+
 ==== How to configure? ====
 In for example the “Cryo” setup, an “Area” or the whole alarm setup can be configured to trigger alarms in the “Main” setup.
 The “Main” setup can be configured to either show or ignore alarms from secondary setups.
