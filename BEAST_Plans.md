@@ -26,6 +26,7 @@ Support multiple setups, for example at the SNS
  * Cryo Control Room
 
 At ITER, there are several "Plant Systems" and the desire to have an integrating overall view.
+They maybe at least 160 Plant Systems, but they would be grouped into about 15 alarm setups.
 
 === Goal ===
 Each Control Room or Plant System has its own setup (Alarm configuration, Alarm Server, Annunciator, CSS GUIs). Most of the time they simply run in parallel without interaction.
@@ -58,7 +59,8 @@ This should change to just one text identifier (“CUB”), which is then used a
 All setups use the same RDB and JMS.
 Combined with the next item, all could use the same JMS topics.
 
-That way, the CSS Alarm GUI could offer a list of identifiers (all root elements from the RDB) and allow users to switch between them.
+That way, the CSS Alarm GUI could offer a list of identifiers and allow users to switch between them.
+The CSS preferences will define which identifiers are available for browsing and set the __default___ for the overall identifier (e.g. "CUB") that replaces the combination of root element and JMS topics.
 
 ==== Alarm Server knows Hierarchy, Sends Full PV Path ====
 Right now each Alarm Server only knows the list of PVs in its setup.
@@ -84,3 +86,13 @@ This topic can then be used to trigger a dialer or a new alarm GUI that watches 
 Since the alarm server sends the messages, it could include the description, path etc. so the dialer or a new alarm GUI for secondary alarms has all the information.
 
 But also seems more work, and is the delay handled on the client side? Or on the server side?
+
+
+== Alarm Message Viewer ==
+Right now there's a generic message history viewer.
+It allows to filter on messages of type 'ALARM', one can also filter on the 'NAME' which for alarm messages would be the PV name.
+But it is still a generic tool that also shows CSS log messages, EDM 'write' messages etc.
+
+Should it be linked closer to the alarm system? How?
+ * Show only alarm messages?
+ * .. of the currently selected alarm setup?
