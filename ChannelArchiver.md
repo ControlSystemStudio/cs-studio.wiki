@@ -6,4 +6,4 @@ See Channel Archiver is an EPICS archive system, see
  * Old page https://ics-web.sns.ornl.gov/kasemir/archiver/index.html, sources now on Source Forge, see https://sourceforge.net/apps/trac/epicschanarch/wiki
 
 Since current developments concentrate on the [wiki:RDBArchive RDB Archive],
-the Channel Archiver is no longer actively maintained, but the Data Browser and the CSS ArchiveSupport still allow access to Channel Archiver data. 
+the Channel Archiver is no longer actively maintained, but the DataBrowser and the CSS ArchiveSupport still allow access to Channel Archiver data. 
