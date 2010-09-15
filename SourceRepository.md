@@ -113,7 +113,7 @@ From http://www.javaforge.com/project/HGE, follow the links to "download the plu
 Will lead to http://hge.javaforge.com/mercurialeclipse-snapshots or http://javaforge.com/proj/doc.do?doc_id=76461.
 Locate a recent version (com.vectrace.MercurialEclipse_1.7.0.201006082155.jar ?), copy into your IDE's 'dropin' directory.
 
-Older versions resulted in a slow refresh mechanism, missing or very slowly appearing decorators, or "history" showing info for the wring file..
+Older versions resulted in a slow refresh mechanism, missing or very slowly appearing decorators, or "history" showing info for the wrong file.
 There were also installation problems with the HG Eclipse update site.
 If you have a well running Eclipse RDP IDE setup, it updated all the HG Eclipse dependencies, including basic plugins like SWT to the 'latest', and then you lack the matching source plugins for source-level debugging.
 It further got confused when installing !MercurialEclipse 1.6 into a fresh setup, because the update site will in addition install some hgeclipse 1.5 transition plugin, then claim you had 1.5 installed and should install !MercurialEclipse 1.6 again.
