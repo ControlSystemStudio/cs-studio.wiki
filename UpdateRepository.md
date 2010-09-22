@@ -73,23 +73,29 @@ The only practical way to create products is a "headless build", but in a headle
 (https://bugs.eclipse.org/bugs/show_bug.cgi?id=282260).
 
 === Whole-product update ===
+We currently create products that list all the desired features in their *.product file.
+That way, the features are an integral part of the product and they cannot be updated without updating the whole product.
+
 When for example the Data Browser feature changes, it would be nice to only export this latest feature to the repository so that users can fetch an update.
-This, however, does currently not work if the product already included the Data Browser.
+This, however, does currently not work since the product already included the Data Browser.
 There will be an error message "Only one of the following can be installed at once", declaring a conflict between the Data Browser plugin that's part of the product and the one from the intended update.
 
-The only accepted method seems to be:
+So we have to
  * Update the version number of the product
  * Export the whole product to the update repository
 
-Maybe I'm missing some way to configure a product such that plugin version "N or higher" is accepted, which right now seems to use an exact match to version N.
+The problem is also described here:
+http://aniefer.blogspot.com/2009/07/composing-and-updating-custom-eclipse.html
 
-Otherwise, or even in general the solution might be to do this:
+A more general solution is this:
  1. Headless build of the very basic product
  1. Headless build of all the possible features
  1. Use P2 command-line tools to install desired features into the product
  1. ZIP the result for users to download
 
 Since the features would then be just like features that the user has installed via P2, they're no longer required components of the product, each feature can be updated separately via P2.
+Instead of performing these steps in a script, they can also be performed as part of the headless build via customAssembly.xml, see aniefer blog post.
+
 
 === Use of dropins, direct plugin manipulations ===
 While it can be convenient when "only updating one plugin", one should not use dropins or direct plugin folder manipulations, because that circumvents P2.
