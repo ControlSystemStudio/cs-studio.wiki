@@ -6,14 +6,21 @@
 Originally, the CSS sources were in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
 
 == Mercurial Repository ==
-In July 2010, the goal is to move to a Mercurial repository on Source Forge.
+In July 2010, most CSS sources moved to a Mercurial repository on Source Forge.
 Use this URL to browse the Mercurial repositories:
 http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/
 
 Fundamentally, you obtain a copy like this, using your Source Forge account name:
 {{{
+# Read-only
+hg clone http://cs-studio.hg.sourceforge.net:8000/hgroot/cs-studio/cs-studio 
+
+# Read/write access
 hg clone ssh://YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net/hgroot/cs-studio/cs-studio
 }}}
+
+Users at some laboratories whose IT security protects them from accessing non-standard HTTP ports like 8000
+can unfortunately not use the read-only method. They can still browse the sources or use ssh.
 
 === Mercurial Software ===
 You need to install the Mercurial software.
