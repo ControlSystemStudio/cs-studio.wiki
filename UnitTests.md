@@ -72,7 +72,7 @@ Many tests require different configurations and expected data to function proper
 
 A first solution is provided by the org.csstudio.platform.test.!TestDataProvider.
 
-An example can be found in a allegedly obsolete test class (org.csstudio.archive.rdb.!TestSetup). Here, the site specific properties and parameters have been extracted into snsTestConfiguration.ini and desyTestConfiguration.ini files. 
+An example can be found in test classes (very easy to understand in org.csstudio.email.EMailSenderHeadlessTest, a bit more complicated in org.csstudio.utility.ldap.service.impl.LdapServiceImplHeadlessTest). Here, the site specific properties and parameters have been extracted into desyTestConfiguration.ini and snsTestConfiguration.ini (empty) files. 
 Any test class requiring these site specific properties can include the following code:
 {{{
     private static TestDataProvider PROV;
