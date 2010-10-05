@@ -49,6 +49,15 @@ Open CSS help via Help->Help Contents. BOY online help is under CSS Applications
 
 == Updates ==
 
+=== [http://ics-web.sns.ornl.gov/css/index.html SNS CSS Version 2.3.1] ===
+
+BOY Version 1.0.6
+
+ * Memory usage optimization on Intensity Graph
+ * Handle NAN alarm limits
+ * Add Description to every widget action
+ * Add Virtual Linac Example
+ 
 === [http://ics-web.sns.ornl.gov/css/index.html SNS CSS Version 2.0.2] ===
 
 BOY Version 1.0.4
