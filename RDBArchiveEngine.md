@@ -9,7 +9,6 @@ Differences:
  * Configured from RDB instead of XML files
 
 == Configuration Details ==
-
 Compared to the Channel Archiver, the configuration options of the RDB Archive Engine has a few differences:
 
 === Enable/Disable ===
@@ -26,3 +25,20 @@ Since scanned operation is usually either missing short value changes or needles
 you are strongly encouraged to use Monitored operation with an appropriate ADEL on the IOC side.
 
 If the IOC cannot be configured with a suitable ADEL, the sample engine itself can now perform the deadband check via the "smpl_val" parameter.
+
+=== Ignored Futuristic Samples ===
+This used to be configurable via 'ignored_future', it's for now fixed at "1 day".
+
+=== Batch Size ===
+While the Archive Engine fundamentally performs one SQL 'INSERT' per sample, it submits these in batches.
+For example, with the default batch_size=500 it will collect 500 INSERTs and then perform a JDBC executeBatch().
+See JDBC documentation for details.
+
+This does __not__ override the write_period: The engine will still perform writes at that period.
+If for example 100 values have accumulated at a write period, they will be written as one batch.
+If on the other hand 1100 values have accumulated, 500 will be written in one batch, then 500 in another, finally 100 in a last batch, and then the engine will wait for the next write period.
+
+=== Logging Options ===
+The engine uses the CSS logger based on Log4J, and can thus log to a console, file, or JMS.
+In addition, it has some additional 'throttles' to reduce the number of log messages by only logging them once,
+then suppressing additional messages of the same kind for some time with a message like "... More messsages suppressed for 2.00 sec ...."
