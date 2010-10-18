@@ -19,4 +19,5 @@ Access to data was cumbersome.
 With an RDB setup, data access for customized reports is trivial, and the state of the system (which engine stored how many samples in the last hour?) is easy to determine.
 
 == More ==
-https://ics-web.sns.ornl.gov/css/devel.html#archiver
+ * https://ics-web.sns.ornl.gov/css/devel.html#archiver
+ * Manual of the new [wiki:RDBArchiveEngine]
