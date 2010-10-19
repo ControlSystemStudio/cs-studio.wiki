@@ -2,7 +2,13 @@
 
 [[PageOutline]]
 
-Eclipse has a preference system that allows each plugin to provide default settings. The builder of a "product" can then add site-specific settings, and finally the user might be able to adjust them. This describes the suggested use for CSS
+Eclipse has a preference system that allows each plugin to provide default settings. The builder of a "product" can then add site-specific settings, and finally the user might be able to adjust them. This describes the suggested use for CSS.
+
+Note that the following is a technical view of preference settings: How they are originally defined and then adjusted on several levels,
+i.e. the information that CSS developers need.
+As an end user, you might want to read this __from the back__, jumping right away to the "End User Settings" section.
+As somebody who downloaded some generic version of CSS and wants to provide all the settings for his/her site, you would follow the "Slight Tweaks to the Site Defaults" section.
+
 
 == Plugin Defaults ==
 
@@ -58,7 +64,9 @@ Finally, the GUI code can offer Preference Pages via which the end user can chan
 [wiki:Workspaces user's workspace], i.e. they persist for the user but don't change the settings of other users or even the site-wide defaults. Details depend on the preference store that the code uses when creating the preference page.
 
 
-== Passwords ==
+------
+
+== Note: Passwords ==
 The CSS !SecureStorage and !PasswordFieldEditor allow to keep preferences for passwords encrypted.
 It is for example used to store passwords for accessing the relational database of the SNS alarm and archive system.
 The typical use case is like this:
