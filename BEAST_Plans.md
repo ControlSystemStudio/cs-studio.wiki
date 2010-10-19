@@ -67,7 +67,7 @@ The CSS preferences will define which identifiers are available for browsing and
 ==== Alarm Server knows Hierarchy, Sends Full PV Path ====
 Right now each Alarm Server only knows the list of PVs in its setup.
 
-This should change: The Alarm Server knows the Root/Area/System/PV hierarchy. It sends updates with the full path to a PV.
+This should change: The Alarm Server knows the Root/Area/System/PV hierarchy (partially implemented). It sends updates with the full path to a PV.
 
 That way, GUIs can listen to updates from multiple alarm servers and decide based on the path if they want to react to an update. The server could determine if a PV belongs to an Area that requires updates to other setups.
 
