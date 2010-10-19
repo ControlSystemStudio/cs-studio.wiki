@@ -2,6 +2,9 @@
 
 ||[[Image(wiki:images:css-splash-web.jpg)]]|| '''These pages contain user and developer documentation.'''[[BR]] [[BR]]''To edit these pages, request a Source Forge account''[[BR]]''and give the username to any of the project admins.''||
 
+== [wiki:Quiz Are you a user or a developer? Take the Quiz!] ==
+Do you need Eclipse? Do you need to know Java? Find out!
+
 == User Documentation ==
  * [wiki:Applications CSS Applications] -- The general idea behind CSS
  * CompareProducts -- Compare the different distributions of CSS
