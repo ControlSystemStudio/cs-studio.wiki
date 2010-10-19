@@ -111,11 +111,11 @@ Corollary: You have to understand your configuration. If the alarm system compon
 
 Configuration example:
 
-||                                    ||Default                 || Main Control Room ||	Aux. Control Room||
-| |Configuration Name || ALARM                || MAIN                         || AUX               ||
-|| JMS ‘server’ topic    || ALARM_SERVER  || MAIN_SERVER          || AUX_SERVER||
-|| JMS ‘client’ topic     || ALARM_CLIENT  || MAIN_CLIENT           || AUX_CLIENT||
-|| JMS ‘talk’ topic        || ALARM_TALK      || MAIN_TALK              ||AUX_TALK||
+||                                      ||Default                 || Main Control Room ||	Aux. Control Room||
+|| Configuration Name || ALARM                || MAIN                         || AUX               ||
+|| JMS Server topic        || ALARM_SERVER  || MAIN_SERVER          || AUX_SERVER||
+|| JMS Client topic        || ALARM_CLIENT   || MAIN_CLIENT           || AUX_CLIENT||
+|| JMS Talk topic           || ALARM_TALK      || MAIN_TALK              ||AUX_TALK||
 
 Configuration Name: Each configuration is identified by the “root” element of its alarm configuration in the RDB. Exactly one instance of the alarm server is required for each alarm configuration.
 
@@ -128,71 +128,90 @@ JMS ‘talk’ topic: Having separate talk topics for each configuration as in t
 
 == 6 Configuration of Eclipse Tools In General ==
 Refer to the file
-{{{org.csstudio.sns.product/plugin_customization.ini}}}
-for a summary of the Eclipse preference mechanism. Most alarm-relevant defaults are in the file
-  org.csstudio.alarm.beast/preferences.ini
+{{{org.csstudio.sns.product/plugin_customization.ini}}} or [wiki: HierarchicalPreferences]
+for a summary of the Eclipse preference mechanism.
+
+Most alarm-relevant defaults are in the file
+{{{org.csstudio.alarm.beast/preferences.ini}}}
+
 Each product (AlarmConfigTool, AlarmServer, …, CSS with Alarm GUI) has a plugin_customization.ini file to override those and other settings, so you have multiple levels of either configuring site-wide defaults at compile time, or setting them when installing the tools, or providing them with the “-pluginCustomization …” command-line switch whenever running the tools.
-7	AlarmConfigTool
+
+== 7 AlarmConfigTool ==
 This command-line tool can
-•	export alarm configurations into XML files
-•	import those XML files again (replacing or modifying the configuration)
-•	create the XML configuration file format from EPICS ALH configuration files (with certain assumptions resp. limitations)
+ * export alarm configurations into XML files
+ * import those XML files again (replacing or modifying the configuration)
+ * create the XML configuration file format from EPICS ALH configuration files (with certain assumptions resp. limitations)
+
 This tool might also be the easiest way to start a new configuration by importing an empty or very basic XML configuration, then editing it in the alarm GUI.
 To build, use the Eclipse product file
-  org.csstudio.alarm.beast.configtool/AlarmConfigTool.product
+{{{org.csstudio.alarm.beast.configtool/AlarmConfigTool.product}}}
+
 To run, refer to the Readme.txt in the AlarmConfigTool’s source directory.
-8	Alarm Server
+
+== 8 Alarm Server ==
 The alarm server reads the alarm configuration from the RDB, connects to all the requested PVs, monitors their state changes and generates alarms, handling annunciation, latching, acknowledgment and some amount of filtering.
+
 You have to start an alarm server instance for each alarm system setup. On Linux systems you may create scripts that perform this via /etc/rc.d/init.d, but it is still up to you to arrange for an Alarm Server to be running. Neither the alarm GUI nor JMS will launch an alarm server for you. The Alarm Server remains running so it can continue to trigger annunciations and log alarm system actions even when no alarm GUI is active.
+
 To build, use the Eclipse product file
-  org.csstudio.alarm.beast.server/AlarmServer.product
+{{{org.csstudio.alarm.beast.server/AlarmServer.product}}}
 To run, you probably want to use a customized copy of 
-  org.csstudio.alarm.beast.server/plugin_customization.ini
+{{{org.csstudio.alarm.beast.server/plugin_customization.ini}}}
+
 Of main interest are
-•	RDB URL, user, password
-•	JMS Server URL, user password
-•	Name of alarm configuration (root element)
-•	JMS Topics for ALARM_SERVER, ALARM_CLIENT, TALK
-•	EPICS Channel Access settings
-It is possible to run more than one Alarm Server to support different alarm system configurations on the same network as long as they use a different alarm configuration root element and JMS topics for the ALARM_SERVER and ALARM_CLIENT. They may use the same TALK topic to share an annunciator.
+ * RDB URL, user, password
+ * JMS Server URL, user password
+ * Name of alarm configuration (root element)
+ * EPICS Channel Access settings
+
+It is possible to run more than one Alarm Server to support different alarm system configurations on the same network as long as they use a different alarm configuration root element and thus JMS topics.
  
-9	CSS Alarm GUI
+== 9 CSS Alarm GUI ==
 The GUI consists of these plugins
-•	org.csstudio.alarm.beast.ui.alarmtree:
-Hierarchical Alarm Tree, allows configuration as well as acknowledgement.
-•	org.csstudio.alarm.beast.ui.alarmtable:
-Table of currently active alarms. Meant to be the main end-user interface.
-•	org.csstudio.alarm.beast..msghist:
-Table of message log history, can be used to analyze sequence of events from alarm via annunciation to acknowledgement until the alarm finally clears.
-Web reports of the alarm log are meant to present this “raw” information in a more user-friendly format.
-•	org.csstudio.debugging.jmsmonitor:
-Can be used to monitor JMS traffic
+ * org.csstudio.alarm.beast.ui.alarmtree: Hierarchical Alarm Tree, allows configuration as well as acknowledgement.
+ * org.csstudio.alarm.beast.ui.alarmtable: Table of currently active alarms. Meant to be the main end-user interface.
+ * org.csstudio.alarm.beast.msghist: Table of message log history, can be used to analyze sequence of events from alarm via annunciation to acknowledgement until the alarm finally clears.
+ * org.csstudio.debugging.jmsmonitor: Can be used to monitor JMS traffic
 The plugins need to be added to an instance of CSS, then refer to their online help.
 
-Once the alarm tree and table GUI show up OK and connect to the Alarm Server, there could be an issue trying to use it because the operations for configuring the alarm system and for acknowledging alarms are controlled by CSS authentication and authorization[4]. At a minimum, you have to understand it enough to configure “dummy” authentication.
+Web reports of the alarm log are meant to present this “raw” information in a more user-friendly format.
 
-10	Annunciator
+Once the alarm tree and table GUI show up OK and connect to the Alarm Server, there could be an issue trying to use it because the operations for configuring the alarm system and for acknowledging alarms are controlled by CSS authentication and authorization[4]. At a minimum, you have to understand it enough to configure "dummy" authentication.
+
+== 10 Annunciator ==
 This tool is available as either the Annunciator view for the CSS GUI, or a standalone Annunciator command-line application. Either one listens to a JMS topic and annunciates (speaks) the “TEXT” property of each received JMS MapMessage. When setup to listen to the “TALK” topic used by the Alarm Server, it serves as the alarm voice annunciator. More than one Alarm Server can write to the same “TALK” topic, and in principle other applications could also write to it in order to request annunciation. The tool can actually listen to a list of JMS topics, so it could annunciate alarms from a “TALK” topic used by some alarm server as well as a “VOICE” topic used by another system that wants to trigger annunciations.
-10.1	Message Queue Threshold
+
+=== 10.1 Message Queue Threshold ==
 When more than a configurable number of messages queue up, for example resulting from a flurry of alarms, the tool will only annunciate the first few and then simply say “There are … more messages”, skipping the remaining messages.
+
 Configurable via the preference setting ‘threshold’, default is 3.
-10.2	Translations
+
+=== 10.2 Translations ==
 A list of translations can be provided to aid in the pronunciation of acronyms, for example
+{{{
     MEBT=mebbit
+}}}
 or even
+{{{
     MEBT=medium energy beam transport.
+}}}
+
 The preference setting ‘translations_file’ specifies the name of such a translation file, which in turn contains a sequence of lines
+{{{
     some_regular_expression_pattern = translation
+}}}
 
 The program will try to perform all translations on each received message. This can result in problems with follow-up or even recursive translations (MEBT=mebbit, bit=binary digit, dig=digital will turn “MEBT” into “mebbinary digitalit”). To avoid such side effects it is suggested to fix a pronunciation problem at the source by for example changing the alarm system description of a PV.
 
 To use the Annunciator GUI, add the plugin
-org.csstudio.alarm.beast.annunciator
+{{{org.csstudio.alarm.beast.annunciator}}}
 to your CSS product.
+
 To build the annunciator as a standalone command-line tool, use the Eclipse product file
-  org.csstudio.alarm.beast.annunciator/Annunciator.product
+{{{org.csstudio.alarm.beast.annunciator/Annunciator.product}}}
+
 To run, you probably want to use a customized copy of the
- plugin_customization.ini
+{{plugin_customization.ini}}}
 in the same plugin.
 
 == 11 JMS2RDB ==
@@ -220,8 +239,8 @@ Collaborators are welcome to work with us on a more modular setup.
 
 [1]	SNS CSS web page, Nov. 2008 https://ics-web.sns.ornl.gov/css/ and https://ics-web.sns.ornl.gov/css/devel.html
 
-[2]	DESY CSS web page, info about CVS access etc. http://css.desy.de
+[2]	Main CSS Wiki: https://sourceforge.net/apps/trac/cs-studio/wiki
 
-[3]	“CSS Message Log”, available on https://ics-web.sns.ornl.gov/css/devel.html
+[3]	"CSS Message Log", available on https://ics-web.sns.ornl.gov/css/devel.html
 
-[4]	“Authentication and Authorization”, available on https://ics-web.sns.ornl.gov/css/devel.html
+[4]	"Authentication and Authorization", available on https://ics-web.sns.ornl.gov/css/devel.html
