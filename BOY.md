@@ -27,7 +27,7 @@ Open CSS help via Help->Help Contents. BOY online help is under CSS Applications
 You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/67d9d72bab0c/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 == Updates ==
 
-=== [SNS CSS Version 2.3.1 (To be released)] ===
+=== SNS CSS Version 2.3.1 (To be released) ===
 
 BOY Version 1.0.6
 
