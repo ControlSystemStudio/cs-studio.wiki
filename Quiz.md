@@ -2,7 +2,7 @@
 
 Many people get confused: do I need to install Eclipse? will I need to learn Java? The answer to that is simple:
  * if you are a User, you don't need Eclipse, you don't need to know Java: you install and use CSS as you would any other application
- * if you are a Developer, you need Eclipse and you may need to know Java.
+ * if you are a Developer, you need Eclipse and you need to know Java.
 
 But which one are you? Find out!
 
