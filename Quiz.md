@@ -14,6 +14,6 @@ Are you going to create a distribution for your site?
  * A: No. I am just taking what you guys have, configure it, and hope for the best.
  * B: Yes! I want to choose what plug-ins are available, and decide which ones are worthy of my site's attention.
 
-If you replied B to any one question, congratulations: you are a Developer! If you only need to create a distribution, you may get away with not knowing too much Java. But you'll need to understand the Eclipse RCP - look for hints on this wiki. Get ready installing Eclipse!
+If you replied B to any one question, congratulations: you are a Developer! You'll need to be a decent Java programmer and understand the Eclipse RCP - look for hints on this wiki. Get ready installing Eclipse!
 
-If you replied A to '''all the questions''', lucky you: you are a User! You will simply need to download a tarball and play around with it, and maybe it will actually work for you. Get your browser ready to report bugs!
+If you replied A to '''all the questions''', lucky you: you are a User! You will simply need to gather your control system expertise, download a tarball and play around with it, and maybe it will actually work for you. Get your browser ready to report bugs!
