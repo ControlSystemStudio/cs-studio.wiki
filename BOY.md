@@ -35,6 +35,7 @@ BOY Version 1.0.6
  * Handle NAN alarm limits
  * Add Description to every widget action
  * Add Virtual Linac Example
+ * Allow changing pv_value property in Rules. This will allow rules to output a calculation result to a PV widget.
  * Fix a bug on Polyline which will cause high CPU usage
  * Fix a bug on Text Update format property which will cause no response on OPI.
  
