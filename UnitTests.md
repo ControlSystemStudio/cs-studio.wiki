@@ -1,5 +1,6 @@
 = Unit Tests =
-Ideally, CSS code is developed in a test-driven manner, and tests are executed as part of an integration build.
+
+[[PageOutline]]
 
 -----
 '''The following is currently under discussion. It's not finalized.'''
@@ -11,8 +12,29 @@ And of course many tests just fail.
 
 Our first task is to get the tests running for all sites, or, as second and worse choice, identifying which of them shall be disabled for a specific site and how to do so automatically.
 -----
-== General ==
 
+== General ==
+Ideally, CSS code is developed in a test-driven manner.
+Writing the test first has many advantages:
+
+ * Helps to brainstorm what the code should do
+ * Almost automatically breaks the code into testable and thus modular sections
+ * Test code serves as a how-to-use documentation for other developers
+ * Test code serves as a specification, in principle allowing anybody to perform the implementation
+ * When the test passes, you know at least something "works" as intended
+
+Last not least, you can use the test later to assert that existing functionality is still available.
+Tests can even  be executed as part of an integration build.
+
+== Types of Tests ==
+Technically, there are different types of tests which we identify by their file names:
+
+ * Plain JUnit tests: {{{*UnitTest.java}}}
+ * JUnit Plug-in tests that need the Eclipse runtime but no GUI: {{{*HeadlessTest.java}}}
+ * JUnit Plug-in tests that need the runtime and the GUI: {{{*UiPluginTest.java}}}
+ * A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: {{{*Demo.java}}}
+
+== Test Guidelines ==
 All developers should import all available plugins into their development environment. The reason is that missing a bundle means missing the tests for this bundle and potentially modifying another bundle that is a prerequisite for the missing one such that this bundle is corrupted (tests would fail but they are not executed).
 
 Tests should have the following features:
@@ -34,20 +56,12 @@ Whether such an ideal pushing routine is possible with our number of developers 
 Possible ways to easen the trouble of push/commit wars are 'push queues' in which you reserve your place to commit and wait for your turn (or negotiate your place in the queue with somebody else). Or having a DVS after all, any site or group collects their changesets locally before the push, reducing the number of pushes to the sourceforge repo.
 
 == A first setup in {{{org.csstudio.testsuite}}} ==
-We distinguish between different types of tests, which are identified by the filename and/or annotations
- * Plain JUnit tests: {{{*UnitTest.java}}}
- * JUnit Plug-in tests that need the Eclipse runtime: {{{*UiPluginTest.java}}}
- * JUnit Plug-in tests that need the runtime but no GUI: {{{*HeadlessTest.java}}}
- * A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: {{{*Demo.java}}}
-
-
-There is a plugin org.csstudio.testsuite that implements a testsuite that is configured by different launch configurations:
+There is a plugin org.csstudio.testsuite that implements a testsuite that is configured by different launch configurations.
 
  * !AllTests.launch      (any *Test.class) started vs the common css product with a lot of perm gen space
  * !HeadlessTests.launch (any *!HeadlessTest.class) started vs the headless application
  * !UnitTests.launch     (any *!UnitTest.class) started vs the headless application
  * !UiPluginTests.launch (any *!UiPluginTest.class) started vs the common css product 
-
 
 Any of these configurations starts a JUnit Plugin test that is supposed to load all classes from all plugins present and analyse them for being a test.
 
@@ -67,12 +81,15 @@ If the class is a test, but does not end on {{{*Test.class}}}, a warning is logg
 If the class is not a test, but ends on *Test.class, another warning is logged (often observed for demo applications).
 
 == Test configuration and test data for different sites ==
-
-Many tests require different configurations and expected data to function properly on different sites. For instance the org.csstudio.rack.sns.SNSRackDataTest depends on the hard coded jdbc connections specific to the sns product and environment. If other developers would like to run this test, they have to refactor the test to be configured for their use.
+Many tests require different configurations and expected data to function properly on different sites.
+For example, test code that accesses the control system or a database will need PV names, URLs, passwords which are specific to each site.
 
 A first solution is provided by the org.csstudio.platform.test.!TestDataProvider.
+It allows modular test configurations by automatically selecting the site-specific configuration file within the plugin.
+On the downside, it requires the Eclipse plugin mechanism, and since the configuration files are part of the code, you should not keep passwords in there.
+A simpler suggestion is in org.csstudio.apputil.test.
 
-An example can be found in test classes (very easy to understand in org.csstudio.email.EMailSenderHeadlessTest, a bit more complicated in org.csstudio.utility.ldap.service.impl.LdapServiceImplHeadlessTest). Here, the site specific properties and parameters have been extracted into desyTestConfiguration.ini and snsTestConfiguration.ini (empty) files. 
+A !TestDataProvider example can be found in test classes (very easy to understand in org.csstudio.email.EMailSenderHeadlessTest, a bit more complicated in org.csstudio.utility.ldap.service.impl.LdapServiceImplHeadlessTest). Here, the site specific properties and parameters have been extracted into desyTestConfiguration.ini and snsTestConfiguration.ini (empty) files. 
 Any test class requiring these site specific properties can include the following code:
 {{{
     private static TestDataProvider PROV;
