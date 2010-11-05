@@ -30,7 +30,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === SNS CSS Version 2.3.1 (To be released) ===
 
 BOY Version 1.0.6
-
+ * Remove the wrapping capability from TextUpdate to improve its performance greatly.
+ * Improve the performance of cloning widgets.
+ * Use Display.asyncExec() in GUI Thread with flood control to get a more smooth GUI update.
  * Memory usage optimization on Intensity Graph
  * Handle NAN alarm limits
  * Add Description to every widget action
