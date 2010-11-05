@@ -21,10 +21,16 @@ BOY has lots of widget available:
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application. There is instructions on how to install CSS.
 
-== Online Help ==
+== Documents ==
+=== Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
 You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/67d9d72bab0c/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
+
+=== Presentations ===
+ * [https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291 Operator Interface Editor and Runtime – BOY ]
+ * [https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291 Writing widgets for BOY]
+
 == Updates ==
 
 === SNS CSS Version 2.3.1 (To be released) ===
