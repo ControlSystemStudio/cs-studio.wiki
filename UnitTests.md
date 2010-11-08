@@ -108,7 +108,7 @@ sensitiveConfigFilePath=relative/path/to/desys/secret/file/xxx.ini
 
 A simpler suggestion is in org.csstudio.apputil.test (SNS).
 
-If you'd like to improve the code, please do so and inform all others! This idea is called collective code ownership!
+If you'd like to improve/change the code, please do so and then inform all potential users! This idea is called collective code ownership! It's a little bit crazy.
 
 
 === How does the plugin including the tests know which of the test configuration files shall be loaded? ===
