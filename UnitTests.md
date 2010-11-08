@@ -85,9 +85,6 @@ Many tests require different configurations and expected data to function proper
 For example, test code that accesses the control system or a database will need PV names, URLs, passwords which are specific to each site.
 
 A first solution is provided by the org.csstudio.platform.test.!TestDataProvider.
-It allows modular test configurations by automatically selecting the site-specific configuration file within the plugin.
-On the downside, it requires the Eclipse plugin mechanism, and since the configuration files are part of the code, you should not keep passwords in there.
-A simpler suggestion is in org.csstudio.apputil.test.
 
 A !TestDataProvider example can be found in test classes (very easy to understand in org.csstudio.email.EMailSenderHeadlessTest, a bit more complicated in org.csstudio.utility.ldap.service.impl.LdapServiceImplHeadlessTest). Here, the site specific properties and parameters have been extracted into desyTestConfiguration.ini and snsTestConfiguration.ini (empty) files. 
 Any test class requiring these site specific properties can include the following code:
@@ -101,6 +98,18 @@ Any test class requiring these site specific properties can include the followin
 }}}
 Once started the test runs with these properties, making database connections, configuring specific search queries, and comparing specific return values.
 The properties are just loaded once per bundle, even when this code snippet is put in many test classes of a bundle.
+
+It allows modular test configurations by automatically selecting the site-specific configuration file within the plugin.
+If you'd like to run the tests without the framework do so, you won't notice, the file is found via the current working dir from where you start your test and if you'd like to extract sensitive data, just reference your sensitive data file from your configuration file with e.g. include this line in xxxTestConfiguration.ini
+{{{
+sensitiveConfigFilePath=relative/path/to/desys/secret/file/xxx.ini
+...
+}}}
+
+A simpler suggestion is in org.csstudio.apputil.test (SNS).
+
+If you'd like to improve the code, please do so and inform all others! This idea is called collective code ownership!
+
 
 === How does the plugin including the tests know which of the test configuration files shall be loaded? ===
 Go to the Eclipse menu, Windows->Preferences->Java->Installed JREs.
