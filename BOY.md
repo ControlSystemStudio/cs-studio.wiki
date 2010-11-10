@@ -36,6 +36,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === SNS CSS Version 2.3.1 (To be released) ===
 
 BOY Version 1.0.6
+ * Add three context menu entries for openning related display as in web browser: Open, Open in New Tab and Open in New Window.
  * Remove the wrapping capability from TextUpdate to improve its performance greatly.
  * Improve the performance of cloning widgets.
  * Use Display.asyncExec() in GUI Thread with flood control to get a more smooth GUI update.
