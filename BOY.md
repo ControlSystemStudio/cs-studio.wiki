@@ -33,7 +33,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 == Updates ==
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] (11/12/2010) ===
 
 BOY Version 1.0.6
  * Add three context menu entries for openning related display as in web browser: Open, Open in New Tab and Open in New Window.
