@@ -33,7 +33,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 == Updates ==
 
-=== SNS CSS Version 2.3.1 (To be released) ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] ===
 
 BOY Version 1.0.6
  * Add three context menu entries for openning related display as in web browser: Open, Open in New Tab and Open in New Window.
@@ -45,9 +45,11 @@ BOY Version 1.0.6
  * Add Description to every widget action
  * Add Virtual Linac Example
  * Allow changing pv_value property in Rules. This will allow rules to output a calculation result to a PV widget.
+ * Remove Drag&Drop capability in Runtime because it would cause unintended change on running OPI.
  * Fix a bug that scaled widgets' max property cannot be negative number.
- * Fix a bug on Polyline which will cause high CPU usage
+ * Fix a bug on Polyline which will cause high CPU usage.
  * Fix a bug on Text Update format property which will cause no response on OPI.
+ * Fix a bug that wav file cannot be played on linux-x64.
  
 === [http://ics-web.sns.ornl.gov/css/index.html SNS CSS Version 2.0.2] ===
 
