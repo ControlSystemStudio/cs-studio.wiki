@@ -34,7 +34,25 @@ How do you proceed if this does not work?
 
 == Configuring access to your EPICS-based system ==
 
+We do this by entering configuration data in the preferences, so open them up:
+
+[[Image(04_Start_Prefs.png)]][[BR]]
+
+
+
+Select the preference page for EPICS in the section 'CSS Core'.
+
+[[Image(05_Pref_Page_EPICS.png)]][[BR]]
+
+Now enter the channel address list for your system in the form '192.168.47.11' into the field 'addr_List'. You may enter more than one address, separated by blanks.
+
+Now you should have access to your system and see the value of the pv updating.
+
 == Watching alarms with the alarm tree ==
+
+[[Image()]][[BR]]
+[[Image()]][[BR]]
+[[Image()]][[BR]]
 
 == Saving the facility model ==
 
