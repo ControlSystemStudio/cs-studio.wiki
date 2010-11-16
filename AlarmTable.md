@@ -29,14 +29,20 @@ How do you proceed if this does not work?
 
 == Setting up a Soft-IOC ==
 
-''missing''
+The Soft-IOC is only available on the windows platform.
+
+Well, do get this working without hassle we put a very simple Soft-IOC into a samples bundle of this application.
+ 1. Open a command window
+ 2. Go to the directory where you installed Island
+ 3. Follow the path {{{Island\plugins\org.csstudio.samples\SimpleSoftIOC}}}
+ 4. In this directory is a batch file {{{RunSoftIOC.bat}}} which starts the Soft-IOC
+It only provides two pvs, the ones with which the screenshots were made by the names !SawCalc0 and !SawCalc1.
 
 == Configuring access to your EPICS-based system ==
 
 We do this by entering configuration data in the preferences, so open them up:
 
 [[Image(04_Start_Prefs.png)]][[BR]]
-
 
 
 Select the preference page for EPICS in the section 'CSS Core'.
