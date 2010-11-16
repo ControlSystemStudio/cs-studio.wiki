@@ -50,7 +50,7 @@ Now you should have access to your system and see the value of the pv updating.
 
 == Watching alarms with the alarm tree ==
 
-For the next sections it is desirable to find a pv which will change alarm state quite often, so we have something to watch for. If you are using the soft-ioc, the pvs SawCalc0 und SawCalc1 are good candidates for this.
+For the next sections it is desirable to find a pv which will change alarm state quite often, so we have something to watch for. If you are using the soft-ioc, the pvs !SawCalc0 und !SawCalc1 are good candidates for this.
 
 At first we are going to open the alarm tree view. The purpose of the alarm tree is to be able to define aggregates of process variables which belong together in a certain way. These aggregates are modeled by so-called component nodes in the alarm tree, reflecting the most important alarm state of the pvs in the aggregate.
 There are two main reasons for this:
@@ -76,10 +76,10 @@ and delete the funny prompt. You will see the tracking of the alarm states of yo
 [[Image(09_Explain_Component_Node.png)]][[BR]]
 
 But what do you actually see?
-1. SawCalc0 has currently no alarm (green dot)
-2. SawCalc0 had a major alarm right before (red shadow)
-3. SawCalc1 has currently a minor alarm (yellow dot)
-4. SawCalc1 also had a major alarm right before
+1. !SawCalc0 has currently no alarm (green dot)
+2. !SawCalc0 had a major alarm right before (red shadow)
+3. !SawCalc1 has currently a minor alarm (yellow dot)
+4. !SawCalc1 also had a major alarm right before
 5. The component node shows the most important of its childrens alarms.
 
 == Saving the facility model ==
@@ -109,10 +109,10 @@ and watch the alarms for the set of pvs you defined in the XML file coming in. I
 [[Image(12_Tree_Table.png)]][[BR]]
 
 Now this is pretty colorful, but what does it mean? We are looking at the Alarm Table View:
-1. The topmost line is red, meaning that from pv SawCalc1 a major alarm was reported. But the font of its text is gray, so we know it is outdated.
-2. The 2nd line tells us, that pv SawCalc1 reported a minor alarm. It is written in black, so it is currently valid.
-3. The 3rd line tells us about another outdated minor alarm, this time from pv SawCalc0.
-4. The 4th line makes sure we notice that the minor alarm of SawCalc0 already went away, there is currently no alarm state.
+1. The topmost line is red, meaning that from pv !SawCalc1 a major alarm was reported. But the font of its text is gray, so we know it is outdated.
+2. The 2nd line tells us, that pv !SawCalc1 reported a minor alarm. It is written in black, so it is currently valid.
+3. The 3rd line tells us about another outdated minor alarm, this time from pv !SawCalc0.
+4. The 4th line makes sure we notice that the minor alarm of !SawCalc0 already went away, there is currently no alarm state.
 
 If you don't want to be informed about outdated alarms, you may remove the checkmark for 'Outdated alarms' in the preference page for the alarm table. This way we would only have had two lines with the valid alarms / resp. removal of former alarm states.
 
