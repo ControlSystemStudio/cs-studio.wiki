@@ -60,7 +60,7 @@ The problem view shows warnings or errors which can be determined through syntac
 [[Image(SNL Problem View Error.png)]][[BR]]
 
 == Editing history ==
-Even though you are not connected to a source code repository, a limited amount of version management is available.[[BR]]
+Even though you are not connected to a source code repository, a limited amount of version management is available. Each time you save a file it is stored in the local history maintained by CSS. '''This is by no means a replacement for backup nor for a repository, just a hint for working in CSS.'''[[BR]]
 
 [[Image(SNL Editor Show History.png)]][[BR]]
 
@@ -72,7 +72,7 @@ Now you can review your changes:[[BR]]
 
 [[Image(SNL Editor Differ.png)]][[BR]]
 
-The actual amount of source code which is stored in the local history is a matter of preferences.
+'''The actual amount of source code which is stored in the local history is a matter of preferences.'''
 
 == Compilation (not yet available) ==
 Finally your source code will be ready to be compiled. However, this is currently not supported (for non-DESY versions).
