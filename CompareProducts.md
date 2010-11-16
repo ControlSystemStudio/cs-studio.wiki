@@ -49,7 +49,7 @@ This table lists the content of several such products which are available from C
 ||||'''[wiki:IcsIocMonitor ICS/IOC Monitor]'''||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||||'''[wiki:caSnooper]'''||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 
-||'''Configuration'''||'''[wiki:IOConfigI/O Configurator Tool]''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
+||'''Configuration'''||'''I/O-Configurator Tool''' [[BR]] ''DESY Profibus Config Tool'' ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
 ||||'''[wiki:DctPerspective DCT]''' [[BR]] ''DESY Database Creation Tool'' ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] ||
 
 
