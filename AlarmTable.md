@@ -109,7 +109,7 @@ The XML file for the alarm tree configuration is also used by the alarm table to
 
 [[Image(11_Start_Alarm_Table.png)]][[BR]]
 
-and watch the alarms for the set of pvs you defined in the XML file coming in. If you have not yet defined your own facility model, please do so as described in the previous section. Eventually the alarms will show up:
+and watch the alarms for the set of pvs you defined in the XML file coming in. If you have not yet defined your own facility model, please do so as described in the previous section. Eventually the alarms will show up. If a major alarm occurs, you will hear a beep. Switch off sound with the toggle button, if it annoys you. It will, but this is a matter of the large number of alarms and the kind of beep. It is possible to select a more pleasing sound in the preferences.
 
 [[Image(12_Tree_Table.png)]][[BR]]
 
