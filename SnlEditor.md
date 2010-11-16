@@ -7,7 +7,15 @@ The State Notation Language is a superset of the C language, used for programmin
 [[PageOutline(2-3, A brief introduction for using the SNL Development perspective follows, inline)]]
 
 == SNL Development Perspective ==
-Open the SNL Development perspective (resetting it if appropriate) so your display has a layout similar to this one:[[BR]]
+Open the SNL Development perspective. Press the button in the toolbar for selecting perspectives
+
+[[Image(00_SNL_Open_Perspective.png)]][[BR]]
+
+click {{{Other ...}}} and chose the SNL perspective
+
+[[Image(01_SNL_Select_Perspective.png)]][[BR]]
+
+If you already have worked with it, it may have a different layout. Reset it then, so your display has a layout similar to this one:[[BR]]
 
 [[Image(SNL Developer Perspective.png)]][[BR]]
 
