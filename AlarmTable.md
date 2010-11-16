@@ -1,8 +1,5 @@
-Under construction ...
-joerg.penning@desy.de
 
-
-= Alarm Tree and Alarm Tablee =
+= Alarm Tree and Alarm Table =
 '''Purpose: Watching alarms from an EPICS-based control system'''
 
 '''Prerequisites:''' This is not an introduction to EPICS but to the alarm-related views of the Control System Studio, therefore some experience with EPICS-based systems is necessary.[[BR]]
@@ -26,11 +23,13 @@ and enter the name of a process variable which must be reachable within your sub
 To make Island appear tidy, I minimzed the navigator view and the editor area. I also dragged the console view to the bottom of the probe view and changed the size of the whole css window to a reasonable size.
 
 How do you proceed if this does not work?
- * If you do not know how to resize and reorder views, you should read about this here ((...))
+ * If you do not know how to resize and reorder views, you find help in the help menu, see {{{Help>Help Contents>CSS Core>User Interface}}}
  * If you have no EPICS-based control system at hand you may want to use a test system (so called soft-ioc). Read the section ''Setting up a Soft-IOC'' to get you started.
  * If you want to have access to process variables from your facilities, we expect them not to be in your subnet. Thus they will not be reachable without a small amount of configuration. Read the section ''Configuring access to your EPICS-based system''.
 
 == Setting up a Soft-IOC ==
+
+''missing''
 
 == Configuring access to your EPICS-based system ==
 
