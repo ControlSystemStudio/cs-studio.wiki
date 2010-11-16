@@ -50,10 +50,75 @@ Now you should have access to your system and see the value of the pv updating.
 
 == Watching alarms with the alarm tree ==
 
-[[Image()]][[BR]]
-[[Image()]][[BR]]
-[[Image()]][[BR]]
+For the next sections it is desirable to find a pv which will change alarm state quite often, so we have something to watch for. If you are using the soft-ioc, the pvs SawCalc0 und SawCalc1 are good candidates for this.
+
+At first we are going to open the alarm tree view. The purpose of the alarm tree is to be able to define aggregates of process variables which belong together in a certain way. These aggregates are modeled by so-called component nodes in the alarm tree, reflecting the most important alarm state of the pvs in the aggregate.
+There are two main reasons for this:
+1. The operator wants to have a single point of inspection for a subsystem. He or she then collects the interesting pvs in a component node. Keep in mind that the notion of a subsystem may be varying between operators (one cares for the cooling, another one for the power supply).
+2. Certain pvs will give alarms even if the facility is well working. The operator may not be interested in each individual alarm, but for the current state of the facility only a subset of the pvs provide meaningful information. (As an example you might think of a starting engine whose rpm are below the alarm limit while starting. Actually, we know that. So for the time the engine is started, we just ignore the rpm control, i.e. we don't put it in the component node for the 'start control'.)
+
+What we actually do is building a model of the facility according to certain terms. The result may of course be stored. The island version uses a simple XML file as a store, a somewhat larger system may use ldap for this.
+
+When the Alarm Tree View starts, the default store simply shows an node called 'Example' and a prompt to enter a pv. The prompt is simply a leaf node modeling a process variable - also called a record - with a funny name (you won't have a pv called 'add your pv here', haven't you?). Lets try it, start the alarm tree:
+
+[[Image(06_Start_Alarm_Tree.png)]][[BR]]
+
+and rearrange the display:
+
+[[Image(07_Tree_Probe_Tidy.png)]][[BR]]
+
+Now you can create a record by entering the pv name in the dialog box
+
+[[Image(08_Tree_Create_Record.png)]][[BR]]
+
+and delete the funny prompt. You will see the tracking of the alarm states of your pv. Please create another record entry and watch the state of the Example node reflecting the most important alarm state of its children.
+
+[[Image(09_Explain_Component_Node.png)]][[BR]]
+
+But what do you actually see?
+1. SawCalc0 has currently no alarm (green dot)
+2. SawCalc0 had a major alarm right before (red shadow)
+3. SawCalc1 has currently a minor alarm (yellow dot)
+4. SawCalc1 also had a major alarm right before
+5. The component node shows the most important of its childrens alarms.
 
 == Saving the facility model ==
 
+Now you have crafted a valuable model of your system, so you want to store it. The non-LDAP solution is somewhat simple here. Probably you already noticed the Import / Export XML buttons in the toolbar of the Alarm Tree View. You may export any number of XML files and may reimport them as needed. Take care that any XML file contents, which shall be reimported side-by-side, starts at different root nodes. You cannot import an XML file with a root node that is already present in the Alarm Tree View.
+
+However, this is the usual way to work with XML files:
+1. Define your model with component nodes and records as leaf nodes.
+2. Export the data into an XML file.
+3. Set the path to your XML file in the preferences. This way your file serves as the store at startup and while reloading (there is another button for that in the toolbar).
+4. Now you can work on the same set of pvs with another display, the alarm table. This is explained in the next section.
+
+Here you define the path to the default model for the Alarm Tree View.
+
+[[Image(10_XML_Prefs.png)]][[BR]]
+
+Simply browse to your exported XML file. Notice that you must restart css after changing the preferences for the 'Source of PVs'.
+
 == Watching alarms with the alarm table ==
+
+The XML file for the alarm tree configuration is also used by the alarm table to find out which pvs it should watch. Start the Alarm Table View
+
+[[Image(11_Start_Alarm_Table.png)]][[BR]]
+
+and watch the alarms for the set of pvs you defined in the XML file coming in. If you have not yet defined your own facility model, please do so as described in the previous section. Eventually the alarms will show up:
+
+[[Image(12_Tree_Table.png)]][[BR]]
+
+Now this is pretty colorful, but what does it mean? We are looking at the Alarm Table View:
+1. The topmost line is red, meaning that from pv SawCalc1 a major alarm was reported. But the font of its text is gray, so we know it is outdated.
+2. The 2nd line tells us, that pv SawCalc1 reported a minor alarm. It is written in black, so it is currently valid.
+3. The 3rd line tells us about another outdated minor alarm, this time from pv SawCalc0.
+4. The 4th line makes sure we notice that the minor alarm of SawCalc0 already went away, there is currently no alarm state.
+
+If you don't want to be informed about outdated alarms, you may remove the checkmark for 'Outdated alarms' in the preference page for the alarm table. This way we would only have had two lines with the valid alarms / resp. removal of former alarm states.
+
+The data shown in the alarm table is collected right from the start of Island, it doesn't matter whether the Alarm Table View has been opened or not. This way you get all information possible, but you have to restart Island if you make changes to the preferences for the XML file. However, if you only modified the contents of the XML file with the Alarm Tree View and exported it, you are able to reload your changes using the Reload-Button in the Alarm Table View. Of course, the alarm table is only interested in the pvs you want to watch, not in the components you defined. These are only meaningful in the alarm tree.
+
+There is another view, the Log View, which simply records the alarm messages as they come in. The topmost message is the newest, the colors are the same as in the Alarm Table View. However, no sound is provided here.
+
+Now we are done with the introduction. You can close Island, if you later reopen it, you will find your views properly ordered as before.
+
