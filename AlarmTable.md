@@ -11,6 +11,8 @@ joerg.penning@desy.de
 
 == Right after the start of CSS ==
 
+[[Image(01_CSS_Default_Perspective.png)]][[BR]]
+
 == Setting up a Soft-IOC ==
 
 == Configuring access to your EPICS-based system ==
