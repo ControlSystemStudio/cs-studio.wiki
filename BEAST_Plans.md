@@ -48,36 +48,6 @@ Operators can otherwise treat propagated alarms like all alarms: Access guidance
 There is some kind of indication that shows the originating sub-setup, and the CSS alarm GUI can switch to use the secondary configuration, view/ack alarms in there, then switch back to the main configuration.
 
 
-==== Phone Dialer ====
-In addition, a phone dialer should be supported, triggered by un-acknowledged alarms.
-
-=== Implementation Ideas ===
-==== Identify a Setup ====
-A setup is basically identified by the 
- * RDB URL
- * JMS URL
- * Name of RDB configuration root element ("CUB")
- * JMS topics ("CUB_SERVER", "CUB_CLIENT", "CUB_TALK")
-
-Just one text identifier ("CUB") is actually configurable, it is used as the configuration root element and to construct the JMS topic names.
-
-All setups that collaborate must use the same RDB and JMS.
-That way, the CSS Alarm GUI can offer a list of identifiers and allow users to switch between them.
-The CSS preferences will define the __default___ identifier (e.g. "CUB").
-
-==== Alarm Server knows Hierarchy, Sends Full PV Path to 'GLOBAL' topic ====
-The Alarm Server knows the Root/Area/System/PV hierarchy (partially implemented). It sends updates with the full path to a PV.
-
-For alarm PVs that are configured to propagate, the alarm server sends updates not only to its own ..._SERVER topic, but also to a GLOBAL_SERVER topic.
-
-This GLOBAL topic can trigger a dialer or the new alarm GUI that watches ‘secondary’ alarm setups.
-
-The alarm server persists the fact that an alarm has been propagated in new PV table fields.
-The GUI uses these to initialize, then monitors the GLOBAL_SERVER topic for updates.
-It sends acknowledgements to the GLOBAL_CLIENT topic.
-
-The GUI fetches the description, path etc. of received updates from the RDB when updates arrive, it does not read the whole alarm database.
-
 == Alarm Message Viewer ==
 Right now there's a generic message history viewer.
 It allows to filter on messages of type 'ALARM', one can also filter on the 'NAME' which for alarm messages would be the PV name.
