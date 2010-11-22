@@ -31,17 +31,18 @@ They maybe at least 160 Plant Systems, but they would be grouped into about 15 a
 === Goal ===
 Each Control Room or Plant System has its own setup (Alarm configuration, Alarm Server, Annunciator, CSS GUIs). Most of the time they simply run in parallel without interaction.
 But the "main" control room is somewhat special, and there are times when alarms from some of the "sub" control rooms should show up in the main control room because the secondary control room is not manned all the time.
-Usually this will be connected to a delay: Only notify the main control room of a sub-system if that alarm has not been acknowledged after some time.
+Usually this will be connected to a delay: Only notify the main control room of a sub-system alarm if that alarm remains acknowledged for some time.
 
 ==== How to configure? ====
-In for example the “Cryo” setup, selected PVs can be configured to "propagate" after some time delay to the "main" display if they are not acknowledged in time.
+In for example the “Cryo” setup, selected Areas can be configured to "propagate" after some time delay to the "main" display if they are not acknowledged in time.
+Each individual alarm PV is propagated, but the configuration is done on Areas or Systems, not on individual PVs, because this allows better organization of which alarms should be propagated.
 
-The “Main” setup can be configured to either show or ignore alarms these propagated alarms.
+The “Main” setup can be configured to either show or ignore propagated alarms.
 
 ==== How should the "sub" alarms show up? ====
 The propagated alarms show up similar to normal alarms in an alarm table.
 
-Technically, it might be easier to display them in a designated alarm table for only propagated alarms, not in the normal alarm table GUI.
+Technically, it might at least in the first implementation be easier to display them in a designated alarm table for only propagated alarms, not in the normal alarm table GUI.
 
 Operators can otherwise treat propagated alarms like all alarms: Access guidance, acknowledge them.
 There is some kind of indication that shows the originating sub-setup, and the CSS alarm GUI can switch to use the secondary configuration, view/ack alarms in there, then switch back to the main configuration.
@@ -55,10 +56,10 @@ In addition, a phone dialer should be supported, triggered by un-acknowledged al
 A setup is basically identified by the 
  * RDB URL
  * JMS URL
- * Name of RDB configuration root element (“CUB”)
- * JMS topics (“CUB_SERVER”, “CUB_CLIENT”, “CUB_TALK”)
+ * Name of RDB configuration root element ("CUB")
+ * JMS topics ("CUB_SERVER", "CUB_CLIENT", "CUB_TALK")
 
-Just one text identifier (“CUB”) is actually configurable, it is used as the configuration root element and to construct the JMS topic names.
+Just one text identifier ("CUB") is actually configurable, it is used as the configuration root element and to construct the JMS topic names.
 
 All setups that collaborate must use the same RDB and JMS.
 That way, the CSS Alarm GUI can offer a list of identifiers and allow users to switch between them.
