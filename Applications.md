@@ -20,6 +20,7 @@ System integrators can select generic as well as site-specific Plug-ins
 and package the result as a product that appears homogeneous to the end user.
 
 See also:
+ * [wiki:EclipseAndCSS Eclipse and CSS] -- Explanation of terms
  * CompareProducts -- Compare the different distributions of CSS
  * Control System Studio, http://accelconf.web.cern.ch/AccelConf/ica07/PAPERS/MOPB03.PDF
  * Control System Studio Applications, http://accelconf.web.cern.ch/AccelConf/ica07/PAPERS/ROPB02.PDF
