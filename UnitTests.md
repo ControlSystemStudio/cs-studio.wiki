@@ -96,15 +96,19 @@ Any test class requiring these site specific properties can include the followin
         } catch ...
     }
 }}}
-Once started the test runs with these properties, making database connections, configuring specific search queries, and comparing specific return values.
+Once started the test runs with these properties, making database connections, configuring specific search queries, and comparing specific return values. And it does *not* need the bundle framework, a simple 'Run as JUnit' will work as well (without bundle framework, the current working dir is parsed for the test configuration files).
 The properties are just loaded once per bundle, even when this code snippet is put in many test classes of a bundle.
 
 It allows modular test configurations by automatically selecting the site-specific configuration file within the plugin.
-If you'd like to run the tests without the framework do so, you won't notice, the file is found via the current working dir from where you start your test and if you'd like to extract sensitive data, just reference your sensitive data file from your configuration file with e.g. include this line in xxxTestConfiguration.ini
+If you have sensitive data that you wouldn't like to put into your xxxTestConfiguration.ini, then you can simply do that:
+
+Include this line in xxxTestConfiguration.ini
 {{{
-sensitiveConfigFilePath=relative/path/to/desys/secret/file/xxx.ini
+sensitiveConfigFilePath=relative/path/to/your/secret/file/xxx.ini
 ...
 }}}
+and put passwords and secret connections in this xxx.ini. Finally, take care that you don't publish your xxx.ini by mistake. That wouldn't make much sense, would it?
+
 
 A simpler suggestion is in org.csstudio.apputil.test (SNS).
 
