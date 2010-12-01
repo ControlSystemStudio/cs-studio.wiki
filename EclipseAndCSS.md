@@ -20,7 +20,6 @@ with site-specific settings for access to network, database etc.
 You add a 'Welcome' screen that guides users through their initial steps, and the result is then a homogeneous application
 that your users can for example download from a web page.
 
-
 == Books, Online Sources ==
 
 When looking for Books on Eclipse, note that you probably don't need books on the
@@ -42,6 +41,7 @@ handling user permissions or sending information to a log book.
 For help, refer to
 
  * [wiki:CompareProducts List of most CSS plugins]
+ * [wiki:EclipseVsStandaloneTools Compare Eclipse/CSS with Standalone Control System Tools]
  * Java doc or JUnit tests in the source code that explain and demonstrate the functionality.
  * '@author' information in each source file if you want to contact the original implementor.
  * Documentation in the org.csstudio.startuphelper plugin for the suggested way to create a Product for your site.
