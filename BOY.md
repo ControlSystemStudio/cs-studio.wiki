@@ -34,6 +34,10 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Better looking Tab widget
+   * Allow icon on Tab
+   * Add a new context menu entry ''Change Tab Index''
+   * Fix some bugs related to undo/redo
  * Add a preference "Console Popup Level" to control when should the console popup.
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
