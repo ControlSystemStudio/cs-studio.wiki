@@ -34,6 +34,11 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Support orientation operation on all widgets
+   * Flip Horizontal
+   * Flip Vertical
+   * Rotate Right 90 degree
+   * Rotate Left 90 degree
  * Better looking Tab widget
    * Allow icon on Tab
    * Add a new context menu entry ''Change Tab Index''
