@@ -14,7 +14,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 {{{
 #!html
-<img width=200 src = "../../attachment/wiki/BOY/OPI_Editor_Perspective.png" />
+<img src="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/OPI_Editor_Perspective.png" />
 }}}
 
 
