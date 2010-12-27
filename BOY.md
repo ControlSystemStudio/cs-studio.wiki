@@ -16,14 +16,10 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 {{{
 #!html
-<img src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/OPI_Editor_Perspective.png" />
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/OPI_Editor_Perspective.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/OPI_Editor_Perspective.png" alt="Editing Environment"/></a>
+
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/Widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/Widgets.png" alt="Run Mode"/></a>
 }}}
-
-
-
-BOY has lots of widget available:
-
-[[Image(Widgets.png)]]
 
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application. There is instructions on how to install CSS.
