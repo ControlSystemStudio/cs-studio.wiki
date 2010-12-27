@@ -37,6 +37,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Add "OPI Probe" to CSS context menu, so the PV names will be passed to the probe OPI
  * Support orientation operation on all widgets
    * Flip Horizontal
    * Flip Vertical
@@ -46,11 +47,12 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
    * Allow icon on Tab
    * Add a new context menu entry ''Change Tab Index''
    * Fix some bugs related to undo/redo
- * Add a preference "Console Popup Level" to control when should the console popup.
- * Add "Numeric Format Pattern" property to XYGraph Axis, so that the numeric format on axis can be customized. 
+ * Add a preference "Console Popup Level" to control when should the console popup
+ * Add "Numeric Format Pattern" property to XYGraph Axis, so that the numeric format on axis can be customized
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
- * Fix an unexpected behavior in drawing polyline.
+ * Fix an unexpected behavior in drawing polyline
+ * Make "Show Macros" available to runtime
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] (11/12/2010) ===
 
 BOY Version 1.0.6
