@@ -12,7 +12,12 @@ The OPI Runtime can display the OPIs either in tabs or windows. It also provides
 
 BOY is developed based on Java and Eclipse with the pluggable feature, which means it can be intalled in any Eclipse RCP application by simply copy the BOY plugins file into the RCP application's plugins folder. It has been tested that BOY runs well on Windows, Unix and X OS platforms. 
 
-[[Image(OPI_Editor_Perspective.png)]]
+{{{
+#!html
+<img width=200 src = OPI_Editor_Perspective.png />
+}}}
+
+
 
 BOY has lots of widget available:
 
