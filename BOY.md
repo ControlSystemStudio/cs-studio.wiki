@@ -37,6 +37,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Add "Tree View" to Outline, which supports reordering and changing parent operations by Drag-and-Drop. It also supports other context menu actions such as copy, paste, delete, create group and so on
+ * Add "Grid Layout" widget. If a container or display contains such a widget, it will automatically layout widgets in grids 
  * Add "OPI Probe" to CSS context menu, so the PV names will be passed to the probe OPI
  * Support orientation operation on all widgets
    * Flip Horizontal
