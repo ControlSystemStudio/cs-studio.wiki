@@ -53,6 +53,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add "Numeric Format Pattern" property to XYGraph Axis, so that the numeric format on axis can be customized
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
+ * Allow to paste widgets to a selected container
  * Fix an unexpected behavior in drawing polyline
  * Make "Show Macros" available to runtime
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] (11/12/2010) ===
