@@ -50,7 +50,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
    * Add a new context menu entry ''Change Tab Index''
    * Fix some bugs related to undo/redo
  * Add a preference "Console Popup Level" to control when should the console popup
- * Add "Numeric Format Pattern" property to XYGraph Axis, so that the numeric format on axis can be customized
+ * Add "Scale Format" property to XYGraph Axis and other widgets with scale such as meter, gauge, knob, progress bar and so on, so that the numeric format on scale can be customized
+ * Add "Value Label Format" property to widgets with scale and value label, so that the numeric format of the value label can be customized.
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
  * Allow to paste widgets to a selected container
