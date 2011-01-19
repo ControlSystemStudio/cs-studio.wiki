@@ -49,6 +49,11 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
    * Allow icon on Tab
    * Add a new context menu entry ''Change Tab Index''
    * Fix some bugs related to undo/redo
+ * Add two option for execution a script: 
+   * Skip execution triggered by PVs' first connection
+   * Execute anyway even if some PVs are disconnected
+ * Show script input PVs' connectivity on border too
+ * Show PVs' disconnected information in tooltip
  * Add a preference "Console Popup Level" to control when should the console popup
  * Add "Scale Format" property to XYGraph Axis and other widgets with scale such as meter, gauge, knob, progress bar and so on, so that the numeric format on scale can be customized
  * Add "Value Label Format" property to widgets with scale and value label, so that the numeric format of the value label can be customized.
