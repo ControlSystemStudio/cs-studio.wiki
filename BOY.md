@@ -49,7 +49,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
    * Allow icon on Tab
    * Add a new context menu entry ''Change Tab Index''
    * Fix some bugs related to undo/redo
- * Add two option for execution a script: 
+ * Add two option for executing a script: 
    * Skip execution triggered by PVs' first connection
    * Execute anyway even if some PVs are disconnected
  * Show script input PVs' connectivity on border too
@@ -61,8 +61,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add Lock/Unlock Children context menu entry to grouping container.
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
  * Allow to paste widgets to a selected container
- * Fix an unexpected behavior in drawing polyline
+ * Fix an unexpected behavior in drawing straight polyline
  * Make "Show Macros" available to runtime
+ * Add Font property to most of widgets so border's font can be configured now
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] (11/12/2010) ===
 
 BOY Version 1.0.6
