@@ -1,10 +1,7 @@
-
-== Planning ==
-
+= Planning =
 Each site should put a list of items they want to get done. Item should be as specific as possible, and they can be grouped into category with a brief preamble. Each item should bear a MH (Must Have), SH (Should have) and NH (Nice to Have) to rate the relative degree of importance of the items to the site.
 
-=== BNL ===
-
+== BNL ==
 Modularization - increase the modularization of the platform, and minimize dependencies across plug-ins (especially for the site specific functionality.
  * (MH) Divide CSS Core from CSS Core Utils as previously discussed. Create a org.csstudio.core.feature (which contains _mininum_ set of plugins, to be identified and discussed) and a org.csstudio.core.utils.feature (which contains all the plugins that are part of core). Release versions of CSS will refer to release versions of these features.
  * (SH) Extract DAL from org.csstudio.platform
@@ -15,3 +12,34 @@ Standardize on features - review features to make them as much as possible usabl
 
 Use extension point to create menu contributions
  * (SH) Investigate how to use them and whether it's necessary to change everything at the same (can we have a period where menu contributions are specified in the old and new way?)
+
+
+== SNS ==
+=== Platform Modularization ===
+Create new set of org.csstudio.core plugins that are modular, independent, smaller, site agnostic,
+to eventually replace what's now in org.csstudio.platform:
+ * logging: Based on java.util.logging, because that's already there?
+ * java: Basic Java utilities for strings, files, ...
+ * ui: Utilities for SWT/JFace/Draw2D to create Dialogs, ...
+ * workspace: Workbench, workspace tools
+ * auth: Authentication/Authorization.
+ * cs data: Control system data types (PV name, time, alarm, values)
+ * remote control
+ * usage statistics
+ * DAL
+ * utility.pv
+ * PVManager
+
+Unclear if all sites can agree which modules are essential. Ideally, we don't have to. Only include what you want:
+ * (MH): Be able to remove unwanted components from the GUI
+ * (SH): Be able to really remove unwanted components from the product
+
+=== BEAST ===
+See [wiki:BEAST_Plans]
+ * (MH) Better communication between separate setups
+ * (MH) Dialer
+ * (NH) phone system
+ 
+=== BOY ===
+ * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)   
+
