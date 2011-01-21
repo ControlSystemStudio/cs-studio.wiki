@@ -12,6 +12,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users cs-studio-users] -- User mailing list archive
 
 == Developer Documentation ==
+ * [wiki:Roadmap] -- Discussion and planning for future releases
  * [wiki:HowToContribute How to contribute] -- How do you submit bug reports, patches and new plug-ins.
  * [wiki:EclipseAndCSS Eclipse and CSS] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
  * SourceRepository -- Where to get the sources
