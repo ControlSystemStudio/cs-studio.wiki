@@ -31,8 +31,11 @@ to eventually replace what's now in org.csstudio.platform:
  * PVManager
 
 Unclear if all sites can agree which modules are essential. Ideally, we don't have to. Only include what you want:
- * (MH): Be able to remove unwanted components from the GUI
- * (SH): Be able to really remove unwanted components from the product
+ * (MH) Be able to remove unwanted components from the GUI
+ * (SH) Be able to really remove unwanted components from the product
+
+=== Live Data Interface ===
+ * (SH) Transition from utility.pv to PVManager? What about data types? Right now, util.PV and archivereader are very convenient because they use the same data types. 
 
 === BEAST ===
 See [wiki:BEAST_Plans]
