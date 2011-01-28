@@ -13,6 +13,8 @@ Standardize on features - review features to make them as much as possible usabl
 Use extension point to create menu contributions
  * (SH) Investigate how to use them and whether it's necessary to change everything at the same (can we have a period where menu contributions are specified in the old and new way?)
 
+PVManager
+ * (MH) UI to list currently installed data source and select the default
 
 == SNS ==
 === Platform Modularization ===
