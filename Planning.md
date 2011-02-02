@@ -15,6 +15,17 @@ Use extension point to create menu contributions
 
 PVManager
  * (MH) UI to list currently installed data source and select the default
+ * (NH) Interface to write data (right now, limited to monitors)
+ * (SH) Long-term stability tests (have PVManager run for days connecting/disconnecting PV and make sure that no memory or resources are leaked)
+
+Displays and Widgets
+ * (SH) Display that can display a multiple waveform (including data composed of two waveforms, data + displacement), with linear/cubic interpolation
+ * (SH) Widget to compare waveforms of setpoints and readbacks
+ * (NH) 3D waterfall plot
+ * (SH) UI to change the color scheme of waterfall plot
+ * (MH) Better integration of waterfall plot (Widget in BOY, object contributions)
+ * (MH) Waterfall plot: vertical axis should be time
+ * (MH) Waterfall plot: change in display parameter should not trigger reconnection (and lose the cached data)
 
 == SNS ==
 === Platform Modularization ===
