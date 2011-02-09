@@ -60,7 +60,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Lock/Unlock Children context menu entry to grouping container.
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
- * If children is locked, scale children's size correspondingly when grouping container's size changed.
+ * If children are locked, scale children's size correspondingly when grouping container's size changed.
  * Allow to paste widgets to a selected container
  * Fix an unexpected behavior in drawing straight polyline
  * Make "Show Macros" available to runtime
