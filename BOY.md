@@ -22,7 +22,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 }}}
 
 == Download ==
-BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/index.html together with the whole CSS application. There is instructions on how to install CSS.
+BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be simplest version to get BOY work for you. There are instructions on how to install CSS on different platforms: http://ics-web.sns.ornl.gov/css/index.html
 
 == Documents ==
 === Online Help ===
@@ -60,6 +60,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
  * Add Lock/Unlock Children context menu entry to grouping container.
  * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
+ * If children is locked, scale children's size correspondingly when grouping container's size changed.
  * Allow to paste widgets to a selected container
  * Fix an unexpected behavior in drawing straight polyline
  * Make "Show Macros" available to runtime
