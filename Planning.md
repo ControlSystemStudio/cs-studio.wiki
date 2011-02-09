@@ -68,5 +68,19 @@ See [wiki:BEAST_Plans]
  * (NH) phone system
  
 === BOY ===
- * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)   
+ * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)  
+
+== DESY == 
+
+=== Infrastructure / Platform ===
+ * (MH) Remove unwanted GUI components: Move 'Statistic View' in new plugin, Remove 'Authorize IDs' menu entry (Done)
+ * (SH) Make platform independent from DAL (Most likely solved by modularization of core components)
+ * (SH) Remote Management: Adjust remote management plugins for new ECF 3.4 version. Remote update via P2 should also be possible.
+ * (NH) Move test code in fragments that the CSS product holds only production code.
+
+=== BOY / SDS ===
+ * (NH) Common widget library
+
+=== Build ===
+ * (SH) Run JUnit and Plugin tests in headless build. (Buckminster?) 
 
