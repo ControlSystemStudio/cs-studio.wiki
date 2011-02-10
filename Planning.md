@@ -4,6 +4,7 @@ Each site should put a list of items they want to get done. Item should be as sp
 == BNL ==
 
 Infrastructure
+ * (MH) Stable mercurial branch
  * (MH) Script to create a page that extract the maintainer for each plug-in and publish it to the web page
  * (MH) Review main page so that it formats properly (currently main part may go below side menu)
 
