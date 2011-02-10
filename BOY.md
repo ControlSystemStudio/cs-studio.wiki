@@ -38,7 +38,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 === Next BOY Version ===
  * Support opening OPI files from command line. For example:
-   {{{css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2"}}}
+{{{
+css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "<path_to_opi2>/file2.opi"
+}}}
    If there is already a CSS instance running, it will open the OPIs in the running CSS. The option {{{--launcher.openFile}}} is not necessary if following lines were added to css.ini: 
 {{{
 --launcher.defaultAction 
