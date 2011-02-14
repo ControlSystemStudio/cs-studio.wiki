@@ -87,5 +87,5 @@ See [wiki:BEAST_Plans]
  * (NH) Migrate from Hudson to Jenkins
 
 === PUSH ROUTINE ===
- * (MH) Establish pre-commit hook aborting push on failed tests and increased CS and FB warnings.
+ * (MH) Establish pre-push hook aborting push on failed tests and increased CS and FB warnings.
 
