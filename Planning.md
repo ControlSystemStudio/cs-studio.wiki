@@ -83,5 +83,9 @@ See [wiki:BEAST_Plans]
  * (NH) Common widget library
 
 === Build ===
- * (SH) Run JUnit and Plugin tests in headless build. (Buckminster?) 
+ * (MH) Run JUnit and Plugin tests in headless build. (Buckminster?) 
+ * (NH) Migrate from Hudson to Jenkins
+
+=== PUSH ROUTINE ===
+ * (MH) Establish pre-commit hook aborting push on failed tests and increased CS and FB warnings.
 
