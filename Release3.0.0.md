@@ -5,8 +5,27 @@
 
 = Release 3.0.0 (Alluring Albatross) =
 
- *
+The planned release date is for 5/31/2001. (Still need to decide if we want a feature freeze and a beta cycle).
 
+The main theme will be core modularization, splitting the platform plugin into independent chunks.
+
+== Plugins ==
+
+
+
+ * org.csstudio.core.feature.
+ * (Gabriele) Create org.csstudio.core.util.feature.
+ * Create org.csstudio.logging, responsible for configuring the logs.
+ * Create org.csstudio.java, basic java utilities for strings, files, ...
+ * Create org.csstudio.csdata, common data structures
+ * Create org.csstudio.ui, utilities for SWT/JFace/Draw2d
+ * Create org.csstudio.csdata.ui, widgets and ui element that deal with csdata structures
+ * Create org.csstudio.auth, Authentication/Authorization
+ * Create org.csstudio.remote, remote control as separate plug-in
+ * Create org.csstudio.statistics as separate plug-in
+ * Create org.csstudio.platform.dal as separate plug-in
+ * Prepare utility.pv for inclusion in core
+ * (Gabriele) Prepare PVManager for inclusion in core
 
 == Motions ==
 
@@ -40,9 +59,9 @@ Motion 11.5: org.csstudio.csdata.ui for ui elements that depend on the data stru
 
 Motion 12:  workspace: Workbench, workspace tools. Accepted
 
-Motion 13:  org.csstudio.platform.auth: Authentication/Authorization. Accepted
+Motion 13:  org.csstudio.auth: Authentication/Authorization. Accepted
 
-Motion 14:  org.csstudio.platform.csdata: Control system data types (PV name, time, alarm, values). Accepted
+Motion 14:  org.csstudio.csdata: Control system data types (PV name, time, alarm, values). Accepted
 
 Motion 15:  remote control as separate plug-in. Accepted
 
