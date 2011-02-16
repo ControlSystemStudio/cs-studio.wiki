@@ -1,8 +1,7 @@
-
 == Roadmap ==
 
 === Future releases ===
- * [wiki:ReleaseX] - Planning for neXt Release
+ * [wiki:Release3.0.0]
 
 === Discussion ===
 
