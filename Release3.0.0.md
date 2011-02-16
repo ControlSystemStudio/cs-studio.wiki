@@ -11,21 +11,22 @@ The main theme will be core modularization, splitting the platform plugin into i
 
 == Plugins ==
 
+This is the list of proposed plugins for core. The Maintainer is the person responsible for making a plan for the release, organize the different contributions and will be the one that decides when the plugin is ready for release (no new features from that point, stable enough). Reviewer should be some other person that validates the plugin (it works for him too, the API is not useless and not intelligible). Contributors are people that believe have elements to be included in that plug-in, want to take care of some aspect or simply want to "help" (up to the maintainer to do the coordination).
 
-
- * org.csstudio.core.feature.
- * (Gabriele) Create org.csstudio.core.util.feature.
- * Create org.csstudio.logging, responsible for configuring the logs.
- * Create org.csstudio.java, basic java utilities for strings, files, ...
- * Create org.csstudio.csdata, common data structures
- * Create org.csstudio.ui, utilities for SWT/JFace/Draw2d
- * Create org.csstudio.csdata.ui, widgets and ui element that deal with csdata structures
- * Create org.csstudio.auth, Authentication/Authorization
- * Create org.csstudio.remote, remote control as separate plug-in
- * Create org.csstudio.statistics as separate plug-in
- * Create org.csstudio.platform.dal as separate plug-in
- * Prepare utility.pv for inclusion in core
- * (Gabriele) Prepare PVManager for inclusion in core
+||Plugin name||Info||Maintainer||Reviewer(s)|| Contributors ||
+||org.csstudio.core.feature||Keep track of core plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
+||org.csstudio.core.util.feature||Keep track of core-util plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
+||org.csstudio.logging||responsible for configuring the logs||Kay?|| Gabriele || ||
+||org.csstudio.java||responsible for configuring the logs|| ?|| Gabriele? || Gabriele ||
+||org.csstudio.csdata||common data structuress|| ?|| ? || ? ||
+||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| ?|| ? || Gabriele ||
+||org.csstudio.csdata.ui||widgets and ui element that deal with csdata structures|| ?|| ? || ? ||
+||org.csstudio.auth||Authentication/Authorization|| ?|| ? || ? ||
+||org.csstudio.remote||remote control as separate plug-in|| ?|| ? || ? ||
+||org.csstudio.statistics ||statistics as separate plug-in|| ?|| ? || ? ||
+||org.csstudio.dal||dal as separate plug-in|| ?|| ? || ? ||
+||org.csstudio.utility.pv||utility.pv for inclusion in core|| Kay || ? || ? ||
+||org.csstudio.utility.pvmanager||utility.pv for inclusion in core|| Gabriele || Kay? || ? ||
 
 == Motions ==
 
