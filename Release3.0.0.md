@@ -17,16 +17,16 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.core.feature||Keep track of core plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
 ||org.csstudio.core.util.feature||Keep track of core-util plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
 ||org.csstudio.logging||responsible for configuring the logs||Kay?|| Gabriele || ||
-||org.csstudio.java||responsible for configuring the logs|| ?|| Gabriele? || Gabriele ||
-||org.csstudio.csdata||common data structuress|| ?|| ? || ? ||
+||org.csstudio.java||Basic Java utilities for strings, files, etc.|| ?|| Gabriele?, Bastian || Gabriele, Bastian ||
+||org.csstudio.csdata||common data structuress|| ?|| Bastian? || ? ||
 ||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| ?|| ? || Gabriele ||
 ||org.csstudio.csdata.ui||widgets and ui element that deal with csdata structures|| ?|| ? || ? ||
 ||org.csstudio.auth||Authentication/Authorization|| ?|| ? || ? ||
 ||org.csstudio.remote||remote control as separate plug-in|| ?|| ? || ? ||
 ||org.csstudio.statistics ||statistics as separate plug-in|| ?|| ? || ? ||
-||org.csstudio.dal||dal as separate plug-in|| ?|| ? || ? ||
+||org.csstudio.dal||dal as separate plug-in|| ?|| Joerg?, Bastian || ? ||
 ||org.csstudio.utility.pv||utility.pv for inclusion in core|| Kay || ? || ? ||
-||org.csstudio.utility.pvmanager||utility.pv for inclusion in core|| Gabriele || Kay? || ? ||
+||org.csstudio.utility.pvmanager||utility.pv for inclusion in core|| Gabriele || Kay? || Bastian ||
 
 == Motions ==
 
