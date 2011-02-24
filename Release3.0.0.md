@@ -16,7 +16,7 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||Plugin name||Info||Maintainer||Reviewer(s)|| Contributors ||
 ||org.csstudio.core.feature||Keep track of core plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
 ||org.csstudio.core.util.feature||Keep track of core-util plugins||Release manager (Gabriele for 3.0.0)|| One for each site || ||
-||org.csstudio.logging||responsible for configuring the logs||Kay?|| Gabriele || ||
+||org.csstudio.logging||responsible for configuring the logs||Kay - in progress || Gabriele || ||
 ||org.csstudio.java||Basic Java utilities for strings, files, etc.|| ?|| Gabriele?, Bastian || Gabriele, Bastian ||
 ||org.csstudio.csdata||common data structuress|| ?|| Bastian? || ? ||
 ||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| ?|| ? || Gabriele ||
