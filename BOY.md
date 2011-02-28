@@ -37,6 +37,13 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+
+ * Fix a bug that string value cannot be written to local PV from text input widget.
+
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.2] (2/28/2010) ===
+
+BOY Version 1.1.0
+
  * Support opening OPI files from command line. For example:
 {{{
 css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "<path_to_opi2>/file2.opi"
