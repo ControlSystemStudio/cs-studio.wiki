@@ -40,7 +40,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
  * Fix a bug that string value cannot be written to local PV from text input widget.
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.2] (2/28/2010) ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
 
 BOY Version 1.1.0
 
