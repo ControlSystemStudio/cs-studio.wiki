@@ -53,6 +53,7 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "
 --launcher.defaultAction 
 openFile
 }}}
+  Note: For Linux GTK, ":" is not allowed in macros.
  * Add "Tree View" to Outline, which supports reordering and changing parent operations by Drag-and-Drop. It also supports other context menu actions such as copy, paste, delete, create group and so on
  * Add "Grid Layout" widget. If a container or display contains such a widget, it will automatically layout widgets in grids 
  * Add "OPI Probe" to CSS context menu, so the PV names will be passed to the probe OPI
