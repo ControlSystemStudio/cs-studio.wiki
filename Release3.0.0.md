@@ -22,9 +22,9 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| || ?|| ? || Gabriele ||
 ||org.csstudio.csdata.ui||widgets and ui element that deal with csdata structures||  ||?|| ? || ? ||
 ||org.csstudio.auth||Authentication/Authorization||  ||?|| ? || ? ||
-||org.csstudio.remote||remote control as separate plug-in||  ||?|| ? || ? ||
-||org.csstudio.statistics ||statistics as separate plug-in||  ||?|| ? || ? ||
-||org.csstudio.dal||dal as separate plug-in||  ||?|| Joerg?, Bastian || ? ||
+||org.csstudio.remote||remote control as separate plug-in||  || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
+||org.csstudio.statistics ||statistics as separate plug-in||  || Jan || ? || ? ||
+||org.csstudio.dal||dal as separate plug-in||  || Jan || Joerg || Joerg, Cosylab ||
 ||org.csstudio.utility.pv||utility.pv for inclusion in core||  ||Kay || ? || ? ||
 ||org.csstudio.utility.pvmanager||utility.pv for inclusion in core||  ||Gabriele || Kay? || Bastian ||
 
