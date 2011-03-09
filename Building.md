@@ -23,11 +23,11 @@ for example sns_css_src_2.2.0.zip from the SNS web page, and you want to build t
   * Select root directory: That workspace.
   * By default all the plugins on the disk will be selected. Press Finish.
   * It may take some time for Eclipse to compile all the sources. There should be no errors, i.e. in the package explorer there should be no red marks on any plugin.
- 1. In org.csstudio.archive.engine, open the !ArchiveEngine.product file.
+ 1. Pick one of the products, for example org.cs.studio.basic.epics.product/CSS.product. Or in org.csstudio.archive.engine, open the !ArchiveEngine.product file.
  1. In the "Overview" tab, press "Synchronize", "Launch an Eclipse Application" or "Debug ..." to run the product from within the IDE. It should start.
- 1. The archive engine will actually exit with an error message because it requires more command-line arguments. You could go into Run/Run Configurations.. and supply the required command-line arguments to run/debug the product from within the IDE, but the main point here is that the product should start. There should be no errors regarding missing plugins or compilation problems.
- 1. To export the product: Press the "Eclipse Product export wizard" link in the !ArchiveEngine.product Overview tab.
-  * Root directory: !ArchiveEngine
+ 1. The CSS product should start up. If you try to start the archive engine product, it will actually exit with an error message because it requires more command-line arguments. You could go into Run/Run Configurations.. and supply the required command-line arguments to run/debug the product from within the IDE, but the main point here is that the product should start. There should be no errors regarding missing plugins or compilation problems.
+ 1. To export the product: Press the "Eclipse Product export wizard" link in the *.product Overview tab.
+  * Root directory: !ArchiveEngine or !CSS
   * Directory: /tmp
   * Generate metadata repository: Uncheck(!) that option!
   * Finish.
