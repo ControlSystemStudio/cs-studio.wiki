@@ -25,7 +25,7 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.remote||remote control as separate plug-in||  || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
 ||org.csstudio.statistics ||statistics as separate plug-in||  || Jan || ? || ? ||
 ||org.csstudio.dal||dal as separate plug-in||  || Jan || Joerg || Joerg, Cosylab ||
-||org.csstudio.utility.pv||utility.pv for inclusion in core|| Depends on platform for IProcessVariable ||Kay || ? || ? ||
+||org.csstudio.utility.pv||utility.pv for inclusion in core|| Remaining dependencies: org.csstudio.data, libs.epics ||Kay || ? || ? ||
 ||org.csstudio.utility.pvmanager||utility.pv for inclusion in core||  ||Gabriele || Kay? || Bastian ||
 
 == Motions ==
