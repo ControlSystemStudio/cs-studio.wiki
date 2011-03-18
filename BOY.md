@@ -26,6 +26,11 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be simplest version to get BOY work for you. There are instructions on how to install CSS on different platforms: http://ics-web.sns.ornl.gov/css/index.html
 
 == Documents ==
+
+=== Video Tutorials ===
+ * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup]
+ * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts]
+
 === Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
@@ -35,10 +40,10 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * [https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291 Operator Interface Editor and Runtime – BOY ]
  * [https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291 Writing widgets for BOY]
 
-=== Video Tutorials ===
- * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup]
- * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts]
 
+
+== BOY on Google Group ==
+* [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification! Join BOY Group!]
 
 == Updates ==
 
