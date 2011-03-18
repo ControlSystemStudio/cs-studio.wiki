@@ -35,6 +35,10 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * [https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291 Operator Interface Editor and Runtime – BOY ]
  * [https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291 Writing widgets for BOY]
 
+=== Video Demos ===
+ * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup]
+
+
 == Updates ==
 
 === Next BOY Version ===
