@@ -43,7 +43,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 
 == BOY on Google Group ==
-* [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification! Join BOY Group!]
+* [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification? Join BOY Group!]
 
 == Updates ==
 
