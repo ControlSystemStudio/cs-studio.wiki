@@ -37,10 +37,10 @@ Open CSS help via Help->Help Contents. BOY online help is under CSS Applications
 You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/67d9d72bab0c/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
-=== Presentations ===
+=== Presentations & Paper===
  * [https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291 Operator Interface Editor and Runtime – BOY ]
  * [https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291 Writing widgets for BOY]
-
+ * [http://www.c-ad.bnl.gov/pac2011/proceedings/papers/weobn3.pdf BOY paper on PAC11]
 
 
 == BOY on Google Group ==
@@ -49,8 +49,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
-
- * Fix a bug that string value cannot be written to local PV from text input widget.
+ * Allow user to change the default properties value of widgets by using schema OPI
+ * Fix a bug that string value cannot be written to local PV from text input widget
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
 
