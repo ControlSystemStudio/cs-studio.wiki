@@ -66,7 +66,16 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "
 --launcher.defaultAction 
 openFile
 }}}
-  Note: For Linux GTK, ":" is not allowed in macros.
+  Note1: For Linux GTK, ":" is not allowed in macros.[[BR]]
+  Note2: To make this command line work for Linux machine, you may need to add this line to your css.ini which is under your CSS directory:
+{{{
+-vm /path to/libjvm.so 
+}}} 
+   You may able to find the path to libjvm.so by using command {{{locate libjvm.so}}}
+   See https://bugs.eclipse.org/bugs/show_bug.cgi?id=331122
+
+
+
  * Add "Tree View" to Outline, which supports reordering and changing parent operations by Drag-and-Drop. It also supports other context menu actions such as copy, paste, delete, create group and so on
  * Add "Grid Layout" widget. If a container or display contains such a widget, it will automatically layout widgets in grids 
  * Add "OPI Probe" to CSS context menu, so the PV names will be passed to the probe OPI
