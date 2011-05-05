@@ -19,14 +19,15 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.logging||responsible for configuring the log||Works for SNS products ||Kay || Gabriele || ||
 ||org.csstudio.java||Basic Java utilities for strings, files, etc.|| ||?|| Gabriele?, Bastian || Gabriele, Bastian ||
 ||org.csstudio.data||common data structures|| Kay starts w/ IValue for util.pv  ||?|| Bastian? || ? ||
-||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| || ?|| ? || Gabriele ||
+||org.csstudio.ui||utilities for SWT/JFace/Draw2d|| Groundwork done || Gabriele || ? || ? ||
+||org.csstudio.csdata||Common data objects for pvs and devices|| Strawman proposal || Kay/Gabriele || ? || ? ||
 ||org.csstudio.csdata.ui||widgets and ui element that deal with csdata structures||  ||?|| ? || ? ||
 ||org.csstudio.auth||Authentication/Authorization||  ||?|| ? || ? ||
 ||org.csstudio.remote||remote control as separate plug-in||  || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
 ||org.csstudio.statistics ||statistics as separate plug-in||  || Jan || ? || ? ||
 ||org.csstudio.dal||dal as separate plug-in||  || Jan || Joerg || Joerg, Cosylab ||
 ||org.csstudio.utility.pv||utility.pv for inclusion in core|| Remaining dependencies: org.csstudio.data, libs.epics ||Kay || ? || ? ||
-||org.csstudio.utility.pvmanager||utility.pv for inclusion in core||  ||Gabriele || Kay? || Bastian ||
+||org.csstudio.utility.pvmanager||pvmanager for inclusion in core|| Done ||Gabriele || Kay? || Bastian ||
 
 == Motions ==
 
