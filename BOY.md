@@ -50,8 +50,15 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Support Python/Jython Script in BOY
+ * Finished BOY online help system which includes the help document for every widget. Updated BOY Examples
  * Allow user to change the default properties value of widgets by using schema OPI
+ * Change {{{widgetController}}} to {{{widget}}}, {{{pvArray}}} to {{{pvs}}}. Add {{{display}}} object to script
+ * Add script method {{{display.getWidget(name)}}} to search a widget by name
+ * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions.
+ * Re-organized BOY Preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
+ 
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
 
