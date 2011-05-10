@@ -44,7 +44,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * [http://www.c-ad.bnl.gov/pac2011/proceedings/papers/weobn3.pdf BOY paper on PAC11]
 
 
-== Join BOY Mail List ==
+== Mailing list ==
  * [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification? Join BOY Group!]
 
 == Updates ==
