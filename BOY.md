@@ -44,8 +44,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * [http://www.c-ad.bnl.gov/pac2011/proceedings/papers/weobn3.pdf BOY paper on PAC11]
 
 
-== BOY on Google Group ==
-* [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification? Join BOY Group!]
+== Join BOY Mail List ==
+ * [http://groups.google.com/group/css-boy?hl=en Have questions? Want to get update notification? Join BOY Group!]
 
 == Updates ==
 
@@ -56,6 +56,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Change {{{widgetController}}} to {{{widget}}}, {{{pvArray}}} to {{{pvs}}}. Add {{{display}}} object to script
  * Add script method {{{display.getWidget(name)}}} to search a widget by name
  * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions.
+ * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen.
  * Re-organized BOY Preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
  
