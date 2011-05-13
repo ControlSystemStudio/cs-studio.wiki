@@ -55,8 +55,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Allow user to change the default properties value of widgets by using schema OPI
  * Change {{{widgetController}}} to {{{widget}}}, {{{pvArray}}} to {{{pvs}}}. Add {{{display}}} object to script
  * Add script method {{{display.getWidget(name)}}} to search a widget by name
- * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions.
- * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen.
+ * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions
+ * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen
+ * Loading URL file in background job so that CSS will not hangup if a URL resource is not available
  * Re-organized BOY Preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
  
