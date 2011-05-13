@@ -20,7 +20,7 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.csdata            || Common data objects for pvs and devices                || Done                              || Kay/Gabriele || ? || ? ||
 ||org.csstudio.csdata.ui         || widgets and ui element that deal with csdata structures||                                   || ?|| ? || ? ||
 ||org.csstudio.dal               || dal as separate plug-in                                ||                                   || Jan || Joerg || Joerg, Cosylab ||
-||org.csstudio.data              || common data structures                                 || Kay starts w/ IValue for util.pv  || ?|| Bastian? || ? ||
+||org.csstudio.data              || common data structures                                 || Done                              || ?|| Bastian? || ? ||
 ||org.csstudio.java              || Basic Java utilities for strings, files, etc.          ||                                   || ?|| Gabriele?, Bastian || Gabriele, Bastian ||
 ||org.csstudio.logging           || responsible for configuring the log                    || Done                              || Kay || Gabriele || ||
 ||org.csstudio.ui.menu           || Defines menus and popup menus using extensions         || Done                              || Gabriele || ? || ? ||
