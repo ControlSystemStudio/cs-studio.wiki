@@ -13,22 +13,25 @@ The main theme will be core modularization, splitting the platform plugin into i
 
 This is the list of proposed plugins for core. The Maintainer is the person responsible for making a plan for the release, organize the different contributions and will be the one that decides when the plugin is ready for release (no new features from that point, stable enough). Reviewer should be some other person that validates the plugin (it works for him too, the API is not useless and not intelligible). Contributors are people that believe have elements to be included in that plug-in, want to take care of some aspect or simply want to "help" (up to the maintainer to do the coordination).
 
-||Plugin name                    ||Info                                                   ||Status||Maintainer||Reviewer(s)|| Contributors ||
-||org.csstudio.core.feature      ||Keep track of core plugins                             || Done ||Release manager (Gabriele for 3.0.0)|| One for each site || ||
-||org.csstudio.core.util.feature ||Keep track of core-util plugins                        || Done ||Release manager (Gabriele for 3.0.0)|| One for each site || ||
-||org.csstudio.logging           ||responsible for configuring the log                    || Done ||Kay || Gabriele || ||
-||org.csstudio.java              ||Basic Java utilities for strings, files, etc.          ||                                   ||?|| Gabriele?, Bastian || Gabriele, Bastian ||
-||org.csstudio.data              ||common data structures                                 || Kay starts w/ IValue for util.pv  ||?|| Bastian? || ? ||
-||org.csstudio.ui                ||utilities for SWT/JFace/Draw2d                         || Groundwork done                   || Gabriele || ? || ? ||
-||org.csstudio.csdata            ||Common data objects for pvs and devices                || Strawman proposal                 || Kay/Gabriele || ? || ? ||
-||org.csstudio.csdata.ui         ||widgets and ui element that deal with csdata structures||                                   ||?|| ? || ? ||
-||org.csstudio.auth              ||Authentication/Authorization                           || Done                              || Jan || ? || ? ||
-||org.csstudio.remote            ||remote control as separate plug-in                     ||                                   || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
-||org.csstudio.statistics        ||statistics as separate plug-in                         || Dropped from 3.0.0                || Jan || ? || ? ||
-||org.csstudio.dal               ||dal as separate plug-in                                ||                                   || Jan || Joerg || Joerg, Cosylab ||
-||org.csstudio.utility.pv        ||utility.pv for inclusion in core                       || Remaining dependencies: org.csstudio.data, libs.epics ||Kay || ? || ? ||
-||org.csstudio.utility.pvmanager ||pvmanager for inclusion in core                        || Done                              ||Gabriele || Kay? || Bastian ||
-||org.csstudio.workspace         ||rename the plugin                                      || Done (needs review in 3.1.0)      || || || ||
+||Plugin name                    || Info                                                   || Status                            || Maintainer||Reviewer(s)|| Contributors ||
+||org.csstudio.core.feature      || Keep track of core plugins                             || Done                              || Release manager (Gabriele for 3.0.0)|| One for each site || ||
+||org.csstudio.core.util.feature || Keep track of core-util plugins                        || Done                              || Release manager (Gabriele for 3.0.0)|| One for each site || ||
+||org.csstudio.auth              || Authentication/Authorization                           || Done                              || Jan || ? || ? ||
+||org.csstudio.csdata            || Common data objects for pvs and devices                || Done                              || Kay/Gabriele || ? || ? ||
+||org.csstudio.csdata.ui         || widgets and ui element that deal with csdata structures||                                   || ?|| ? || ? ||
+||org.csstudio.dal               || dal as separate plug-in                                ||                                   || Jan || Joerg || Joerg, Cosylab ||
+||org.csstudio.data              || common data structures                                 || Kay starts w/ IValue for util.pv  || ?|| Bastian? || ? ||
+||org.csstudio.java              || Basic Java utilities for strings, files, etc.          ||                                   || ?|| Gabriele?, Bastian || Gabriele, Bastian ||
+||org.csstudio.logging           || responsible for configuring the log                    || Done                              || Kay || Gabriele || ||
+||org.csstudio.ui.menu           || Defines menus and popup menus using extensions         || Done                              || Gabriele || ? || ? ||
+||org.csstudio.ui.util           || utilities for SWT/JFace/Draw2d                         || Groundwork done                   || Gabriele || ? || ? ||
+||org.csstudio.remote            || remote control as separate plug-in                     ||                                   || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
+||org.csstudio.statistics        || statistics as separate plug-in                         || Dropped from 3.0.0                || Jan || ? || ? ||
+||org.csstudio.startup           || Remove dependency to platform                          || Done (needs review in 3.1.0)      || Kay || ? || ? ||
+||org.csstudio.utility.pv        || utility.pv for inclusion in core                       || Done                              || Kay || ? || ? ||
+||org.csstudio.utility.pvmanager || pvmanager for inclusion in core                        || Done                              || Gabriele || Kay? || Bastian ||
+||org.csstudio.workspace         || rename the plugin                                      || Done (needs review in 3.1.0)      || || || ||
+
 == Motions ==
 
 Motion 1: release date 5/31/2011. ''Accepted''
