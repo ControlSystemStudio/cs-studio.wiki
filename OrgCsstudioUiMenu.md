@@ -7,7 +7,6 @@ This plugin register the proper extensions to create the CSS Menu.
 == CSS Main Menu ==
 
 Menu structure:
-
 {{{
 CSS (id: css)
  - Display (id: display)
@@ -21,4 +20,26 @@ CSS (id: css)
  - Trends (id: trends)
  - Test (id: test)
  - Other (id: other)
+}}}
+
+This adds a command to the display submenu in the plugin.xml:
+{{{
+<plugin>
+   ...
+   <extension
+         point="org.eclipse.ui.menus">
+      ...
+      <menuContribution
+            allPopups="false"
+            locationURI="menu:display">
+         <command
+               commandId="org.csstudio.display.waterfall.OpenView"
+               icon="icons/water.png"
+               style="push">
+         </command>
+      </menuContribution>
+      ...
+   </extension>
+   ...
+</plugin>
 }}}
