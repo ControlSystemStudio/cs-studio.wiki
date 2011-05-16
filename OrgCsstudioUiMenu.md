@@ -43,3 +43,4 @@ This adds a command to the display submenu in the plugin.xml:
    ...
 </plugin>
 }}}
+To get more examples, you can look at other CSS application plugins.
