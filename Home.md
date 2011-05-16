@@ -29,7 +29,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * JavaMessageServer -- Optional for logging, required for alarm handling
  * MessageLog -- Persistent message log in relational database
  * [wiki:AuthAndAuth Authentication and Authorization]
- * [wiki:UiMenu org.csstudio.ui.menu] -- Defines the main CSS menu and popup
+ * [wiki:OrgCsstudioUiMenu org.csstudio.ui.menu] -- Defines the main CSS menu and popup
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core cs-studio-core] -- Developer mailing list archive
  
 == Collaborator Sites ==
