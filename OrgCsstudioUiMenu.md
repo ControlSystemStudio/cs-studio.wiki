@@ -1,10 +1,10 @@
-== org.csstudio.ui.menu ==
+= org.csstudio.ui.menu =
 
 This plugin register the proper extensions to create the CSS Menu.
 
 [[Image(CSSMenu.png)]]
 
-=== CSS Main Menu ===
+== CSS Main Menu ==
 
 Menu structure:
 
