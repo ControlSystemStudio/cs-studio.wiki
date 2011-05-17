@@ -233,6 +233,12 @@ Instead, browse to the desired location in the Mercurial clone directory tree, f
 This page also describes adding projects (plugins) to a Mercurial repository:
 http://ekkescorner.wordpress.com/blog-series/git-mercurial/workflow-create-multi-project-repositories-hg/
 
+=== Set proxy for ssh on Windows ===
+ * Start putty.exe, set host name as blank, port as 0, Session name (saved session) as cs-studio
+ * Go to proxy page to set your proxy. Then go back to session page to save this session.
+ * Edit mercurial.ini and add '''-load cs-studio''' to the end of '''ssh=plink.exe ...'''
+
+
 === Admin Info ===
 See
  * https://sourceforge.net/apps/trac/sourceforge/wiki/Shell%20service
