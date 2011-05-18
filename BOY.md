@@ -51,6 +51,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 === Next BOY Version ===
  * Support Python/Jython Script in BOY
+ * Allow to open an OPI in view which can be detached as a standalone window
  * Finished BOY online help system which includes the help document for every widget. Updated BOY Examples
  * Allow user to change the default properties value of widgets by using schema OPI
  * Change {{{widgetController}}} to {{{widget}}}, {{{pvArray}}} to {{{pvs}}}. Add {{{display}}} object to script
