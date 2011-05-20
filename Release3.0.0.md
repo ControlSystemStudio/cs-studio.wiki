@@ -19,13 +19,13 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.auth              || Authentication/Authorization                           || Done                              || Jan || ? || ? ||
 ||org.csstudio.csdata            || Common data objects for pvs and devices                || Done                              || Kay/Gabriele || ? || ? ||
 ||org.csstudio.csdata.ui         || widgets and ui element that deal with csdata structures||                                   || ?|| ? || ? ||
-||org.csstudio.dal               || dal as separate plug-in                                ||                                   || Jan || Joerg || Joerg, Cosylab ||
+||org.csstudio.dal               || dal as separate plug-in                                || Dropped from 3.0.0                || Jan || Joerg || Joerg, Cosylab ||
 ||org.csstudio.data              || common data structures                                 || Done                              || ?|| Bastian? || ? ||
-||org.csstudio.java              || Basic Java utilities for strings, files, etc.          ||                                   || ?|| Gabriele?, Bastian || Gabriele, Bastian ||
+||org.csstudio.java              || Basic Java utilities for strings, files, etc.          || Groundwork done                   || ?|| Gabriele?, Bastian || Gabriele, Bastian ||
 ||org.csstudio.logging           || responsible for configuring the log                    || Done                              || Kay || Gabriele || ||
 ||org.csstudio.ui.menu           || Defines menus and popup menus using extensions         || Done                              || Gabriele || ? || ? ||
 ||org.csstudio.ui.util           || utilities for SWT/JFace/Draw2d                         || Groundwork done                   || Gabriele || ? || ? ||
-||org.csstudio.remote            || remote control as separate plug-in                     ||                                   || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
+||org.csstudio.remote            || remote control as separate plug-in                     || Done                              || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
 ||org.csstudio.statistics        || statistics as separate plug-in                         || Dropped from 3.0.0                || Jan || ? || ? ||
 ||org.csstudio.startup           || Remove dependency to platform                          || Done (needs review in 3.1.0)      || Kay || ? || ? ||
 ||org.csstudio.utility.pv        || utility.pv for inclusion in core                       || Done                              || Kay || ? || ? ||
