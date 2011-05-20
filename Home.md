@@ -16,7 +16,8 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * [wiki:HowToContribute How to contribute] -- How do you submit bug reports, patches and new plug-ins.
  * [wiki:EclipseAndCSS Eclipse and CSS] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
  * SourceRepository -- Where to get the sources
- * [https://www.ohloh.net/p/cs-studio Ohloh Stats]
+ * [https://www.ohloh.net/p/cs-studio Ohloh Stats] -- Source code statistics (note: 73% of all stats are made up)
+ * [http://cs-studio.sourceforge.net/plugins.html Plugins] -- List of CSS Plugins w/ maintainer, short description
  * [wiki:DevelopmentGuidlines] -- Discussion on the Development procedures
  * [wiki:MercurialMigration] -- Discussion on the migration of the repository from CVS to hg
  * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
