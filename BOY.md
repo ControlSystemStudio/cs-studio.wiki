@@ -61,7 +61,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Loading URL file in background job so that CSS will not hangup if a URL resource is not available
  * Re-organized BOY Preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
- 
+ * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
 
@@ -76,7 +76,7 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "
 --launcher.defaultAction 
 openFile
 }}}
-  Note1: For Linux GTK, ":" is not allowed in macros.[[BR]]
+  Note1: For Linux GTK, ":" is not allowed in macros. Instead using '''[\58]'''.[[BR]]
   Note2: To make this command line work for Linux machine, you may need to add this line to your css.ini which is under your CSS directory:
 {{{
 -vm /path to/libjvm.so 
