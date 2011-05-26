@@ -34,7 +34,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 === Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/67d9d72bab0c/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
+You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/56727d55dcf2/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
@@ -59,6 +59,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions
  * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen
  * Loading URL file in background job so that CSS will not hangup if a URL resource is not available
+ * Add {{{Wrap Words}}} property to Text Update widget
+ * Add {{{Multi-line Input}}} property to Text Input widget
  * Re-organized BOY Preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
  * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line
