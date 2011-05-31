@@ -5,9 +5,9 @@
 
 = Release 3.0.0 (Alluring Albatross) =
 
-The planned release date is for 5/31/2001. (Still need to decide if we want a feature freeze and a beta cycle).
+Was released on 5/31/2001 as planned.
 
-The main theme will be core modularization, splitting the platform plugin into independent chunks.
+The main theme is modularization, splitting the platform plugin into independent chunks.
 
 == Plugins ==
 
