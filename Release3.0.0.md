@@ -32,6 +32,18 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.utility.pvmanager || pvmanager for inclusion in core                        || Done                              || Gabriele || Kay? || Bastian ||
 ||org.csstudio.workspace         || rename the plugin                                      || Done (needs review in 3.1.0)      || || || ||
 
+== Postponed / TODO ==
+
+ * look for commonalities in startuphelpers from BNL/SNS
+ * org.csstudio.dal
+ * org.csstudio.statistics
+ * org.csstudio.openfile - REVIEW (probably need a full featured extension point for using commandline arguments)
+ * org.csstudio.workspace – REVIEW (this was taken as it was and renamed. At the very least, the package name should be consistent)
+ * org.csstudio.csdata.clipboard – REVIEW (can we have a generic clipboard action that leverages the work done for D’n’D?)
+ * org.csstudio.ui.util – if needed, review and consolidate
+ * org.csstudio.java – if needed, review and consolidate
+
+
 == Motions ==
 
 Motion 1: release date 5/31/2011. ''Accepted''
