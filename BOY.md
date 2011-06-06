@@ -61,6 +61,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions
  * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen
  * Loading URL file in background job so that CSS will not hangup if a URL resource is not available
+ * Add {{{Show Scrollbar}}} property to Label and Text Update widget
  * Add {{{Wrap Words}}} property to Text Update widget
  * Add {{{Multi-line Input}}} property to Text Input widget
  * Re-organized BOY Preference to three pages.
