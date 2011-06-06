@@ -50,9 +50,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
- * Support Python/Jython Script in BOY
+ * Support Python Script
  * Allow to open an OPI in view which can be detached as a standalone window
- * Finished BOY online help system which includes the help document for every widget. Press F1 to invoke context help for a widget. Updated BOY Examples
+ * Finish BOY online help which includes the help document for every widget. Press F1 to invoke context help for a widget. Update BOY Examples
  * Allow user to change the default properties value of widgets by using schema OPI
  * Change {{{widgetController}}} to {{{widget}}}, {{{pvArray}}} to {{{pvs}}}. Add {{{display}}} object to script
  * Add script method {{{display.getWidget(name)}}} to search a widget by name
@@ -60,13 +60,17 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add {{{FileUtil}}} class to help read/write XML/text file from script
  * Support {{{widget}}} and {{{display}}} objects in scripts executed from Actions
  * Add global hot key F8 to enter/exit compact mode, F11 to enter/exit full screen
- * Loading URL file in background job so that CSS will not hangup if a URL resource is not available
  * Add {{{Show Scrollbar}}} property to Label and Text Update widget
  * Add {{{Wrap Words}}} property to Text Update widget
  * Add {{{Multi-line Input}}} property to Text Input widget
- * Re-organized BOY Preference to three pages.
+ * Make loading URL file as a background job so that CSS will not hangup if a URL resource is not available
+ * Re-organize BOY preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
- * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line
+ * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line. For example:
+{{{
+css --launcher.openFile "<path_to_opi>/file1.opi macro1=A[\58]B, macro2=value2" "<path_to_opi2>/file2.opi"
+}}}
+  In above example, the value of macro1 is {{{A:B}}}.
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
 
