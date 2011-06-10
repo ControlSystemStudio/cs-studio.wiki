@@ -50,6 +50,12 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Fix a bug that the context help link for some widgets doesn't work
+
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
+
+BOY Version 1.2.0
+
  * Support Python Script
  * Allow to open an OPI in view which can be detached as a standalone window
  * Finish BOY online help which includes the help document for every widget. Press F1 to invoke context help for a widget. Update BOY Examples
