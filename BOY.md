@@ -71,6 +71,7 @@ BOY Version 1.2.0
  * Add {{{Multi-line Input}}} property to Text Input widget
  * Make loading URL file as a background job so that CSS will not hangup if a URL resource is not available
  * Re-organize BOY preference to three pages.
+ * Add an option to script execution: {{{Do not execute the script if error was detected}}}. By default, the script is allowed to execute again even error was detected
  * Fix a bug that string value cannot be written to local PV from text input widget
  * Fix a bug that some widget do not redraw itself when {{{enabled}}} properties changed
  * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line. For example:
