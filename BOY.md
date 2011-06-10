@@ -72,6 +72,7 @@ BOY Version 1.2.0
  * Make loading URL file as a background job so that CSS will not hangup if a URL resource is not available
  * Re-organize BOY preference to three pages.
  * Fix a bug that string value cannot be written to local PV from text input widget
+ * Fix a bug that some widget do not redraw itself when {{{enabled}}} properties changed
  * Allow embedding {{{[\ascii-code]}}} in macros when inputting macros from command line. For example:
 {{{
 css --launcher.openFile "<path_to_opi>/file1.opi macro1=A[\58]B, macro2=value2" "<path_to_opi2>/file2.opi"
