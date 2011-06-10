@@ -50,7 +50,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
- * Fix a bug that the context help link for some widgets doesn't work
+ * Fix a bug that the context help link for some widgets do not work
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
 
