@@ -50,6 +50,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Add two system predefined macros
+   * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display. 
+   * $(DNAME): The name of a display.
  * Fix a bug that the context help link for some widgets do not work
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
