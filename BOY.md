@@ -97,7 +97,7 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "
 openFile
 }}}
   Note1: For Linux GTK, ":" is not allowed in macros. Instead using {{{[\58]}}}.[[BR]]
-  Note2: To make this command line work for Linux machine, you may need to add this line to your css.ini which is under your CSS directory:
+  Note2: To make this command line work for Linux machine, you may need to add this line to your css.ini which is under your CSS directory (this line should be added before {{{-vmargs}}}):
 {{{
 -vm /path to/libjvm.so 
 }}} 
