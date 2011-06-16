@@ -27,7 +27,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 
 == Documents ==
 
-=== Video Tutorials ===
+=== Video Tutorials on YouTube===
  * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup]
  * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts]
 
