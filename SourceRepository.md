@@ -2,7 +2,7 @@
 
 [[PageOutline]]
 
-== CVS Repository ==
+== Previous CVS Repository ==
 Originally, the CSS sources were in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
 
 == Mercurial Repository ==
@@ -28,6 +28,9 @@ Download it from
 http://mercurial.selenic.com/
 which also offers nice introductions.
 
+Windows users can download the TortoiseHg version of Mercurial which includes the "hg.exe"
+command-line tool but also GUI tools that integrate with the Windows file explorer.  
+
 The Mercurial command-line tools is similar but in many aspects easier to use than the CVS command-line tool
 because it automatically handles subdirectories. 
 
@@ -39,10 +42,13 @@ one of them being to verify your SSH access: read on.
  * http://hgbook.red-bean.com/read/ - is a free online book which serves as an exhaustive guide for mercurial.
 
 === SSH Access to Mercurial on Source Forge ===
-All the examples in here are for Linux or OS X. On Windows, use PLINK.EXE or PUTTY.EXE instead of ssh, or see
-http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows. Make sure that there is no default settings in putty, that will make the plink won't work! Add -ssh option in mercurial.ini so that plink.exe will use SSH protocol.
+Linux and OS X already include SSH support.
+On Windows, install Putty to use PLINK.EXE instead of ssh.
 
-Your computer needs to be able to connect to the repository server with ssh, which you can try as follows:
+For details, see http://www.codza.com/mercurial-with-ssh-setup-on-windows for info on the Putty setup for Windows. Make sure that there is no default setting in putty, that will cause plink to fail! Add -ssh option in mercurial.ini so that plink.exe will use SSH protocol.
+
+Your computer needs to be able to connect to the repository server with ssh, which you can try as follows
+on Linux and OS X. On Windows, use plink.exe:
 {{{
 ssh YOUR_ACCOUNT_NAME@cs-studio.hg.sourceforge.net
 The authenticity of host 'cs-studio.hg.sourceforge.net (216.34.181.121)' can't be established.
@@ -75,13 +81,24 @@ You cannot execute anything here.
 Connection to cs-studio.hg.sourceforge.net closed.
 }}}
 
-Next, (for Linux or Mac) configure ssh to automatically use this key when connecting to the project by adding the following to your ~/.ssh/config file (create file if necessary):
+For Windows, use plink.exe instead of ssh.
+
+Next, configure ssh to automatically use this key when connecting to the project.
+On Linux and OS X, add the following to your ~/.ssh/config file (create file if necessary):
 {{{
 Host cs-studio.hg.sourceforge.net
   PreferredAuthentications publickey
   IdentityFile /path/to/my/id_dsa_sourceforge
   User YOUR_SF_ACCOUNT_NAME
 }}}
+
+On Windows, add this to a file mercurial.ini in your home directory:
+{{{
+[ui]
+ssh="c:\Program Files\TortoiseHg\plink.exe" -i c:/css/priv.ppk -ssh
+}}}
+You can use TortoisePlink.exe that is included in TortoiseHg, or the plink.exe that comes with the basic Putty package.
+
 You should now be able to connect to the sourceforge server with a simple ssh command:
 {{{
 ssh cs-studio.hg.sourceforge.net
@@ -93,13 +110,6 @@ Connection to cs-studio.hg.sourceforge.net closed.
 or with a simple hg command line:
 {{{
 hg clone ssh://cs-studio.hg.sourceforge.net/hgroot/...
-}}}
-
-Finally, you might have to edit your mercurial.ini (on Windows) file to include something like this so that it uses the key:
-
-On Windows:
-{{{
-ssh = plink.exe -i "/path/to/my/sf_key.ppk" -ssh
 }}}
 
 In the end, you should be able to clone a repository from the command line using an SSH connection as shown above ("hg clone ssh://.....")
