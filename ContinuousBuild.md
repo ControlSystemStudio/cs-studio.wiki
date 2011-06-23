@@ -5,7 +5,7 @@ The purpose of the continuous build is to have deployable artifacts (products an
 
 === Continuous build server ===
 
-Right now, we are re-using the Hudson server set up for IRMIS at [http://irmis-dev.bnl.gov/hudson]. A job is setup to build the nsls2 product at every change within the repository. Other jobs can be setup for each different product. The final tarball are archived and published by Hudson.
+Right now, we are re-using the Hudson server set up for IRMIS at [https://irmis-dev.bnl.gov/jenkins]. A job is setup to build the nsls2 product at every change within the repository. Other jobs can be setup for each different product. The final tarball are archived and published by Hudson.
 
 === Update site ===
 
