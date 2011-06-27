@@ -69,7 +69,9 @@ plugin for details on the format of the intro file content.
 Assuming you have a plugin {{{org.csstudio.XXX}}}
 and you want to provide intro content, there are two options
 for the location of that content:
-  * Within the same plugin org.csstudio.XXX.  * In a separate plugin org.csstudio.XXX.intro.
+  * Within the same plugin org.csstudio.XXX.
+  * In a separate plugin org.csstudio.XXX.intro.
+
 
 Using the same plugin is the easiest option.
 All users of the plugin will get the intro content.
