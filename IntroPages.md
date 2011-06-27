@@ -25,7 +25,9 @@ Fundamentally, an RCP product can provide arbitrary
 introduction page content via the {{{org.eclipse.ui.intro}}}
 extension point. Refer to the online help for details.
 
-CSS products, however, should use the Universal Intro mechanism.
+CSS products, however, should use the 
+"Universal Intro"
+ mechanism.
 Instead of defining the complete introduction page content within your
 product, it allows other CSS plugins to also contribute intro page content.
 There is no need to update a custom, product-specific intro when
@@ -41,6 +43,66 @@ of your product:
        introId="org.eclipse.ui.intro.universal"
        productId="org.csstudio.....your-product.....product"/>
 </extension>
+
+}}}
+
+
+You can influence the behavior of the Universal Intro plugin
+to some extend via preference settings added to your product's
+{{{plugin_customization.ini}}} file, for example
+like this:
+
+{{{
+# Select sections of intro page
+org.eclipse.ui.intro.universal/INTRO_ROOT_PAGES=overview,\
+     firststeps,whatsnew
+
+# Select scheme
+org.eclipse.ui.intro/INTRO_THEME=org.eclipse.ui.intro.universal.slate
+# Configure placement of sections
+org.eclipse.ui.intro.universal/INTRO_DATA=product:intro_data.xml
+
+}}}
+
+
+The {{{intro_data.xml}}} file mentioned in these settings
+can look like this:
+
+
+{{{
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- This file controls the initial placement of
+     Welcome (intro) page items.
+     File can be generated via the Welcome page preference panel.
+     
+     Items that are not listed in here will show in a
+     default place on their page.
+     Items listen in <hidden></hidden> sections will be, well,
+     hidden.
+  -->
+<extensions>
+ <page id="overview">
+  <group path="page-content/top-left">
+   <extension id="org.csstudio.myproduct.product.overview"
+              importance="high"/>
+  </group>
+ </page>
+ <page id="whatsnew">
+  <group path="page-content/top-left">
+    <extension id="org.csstudio.sns.product.whatsnew"
+               importance="high"/>
+  </group>
+ </page>
+ <page id="firststeps">
+  <group path="page-content/top-left">
+    <extension id="org.csstudio.trends.databrowser"
+               importance="medium"/>
+  </group>
+  <group path="page-content/top-right">
+    <extension id="org.csstudio.opibuilder" importance="medium"/>
+  </group>
+ </page>
+</extensions>
 
 }}}
 
