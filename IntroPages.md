@@ -47,6 +47,31 @@ of your product:
 }}}
 
 
+Your product's {{{plugin.xml}}} file should already
+contain an entry for the {{{org.eclipse.core.runtime.products}}}
+extension point.
+You need to add the following elements to configure the main page
+of the universal intro:
+
+{{{
+<extension point="org.eclipse.core.runtime.products">
+  id="product"
+  <product application="...." name="...">
+    <property name="aboutImage" value="..."/>
+    <!-- Append intro properties: -->
+    <property name="introBrandingImageText"
+       value="My Version of CSS"/>
+    <property name="introBrandingImage"
+       value="product:icons/css64.png"/>
+    <property name="introTitle"
+       value="Welcome to Control System Studio (CSS) for this site!">
+    </property>
+  </product>
+</extension>
+
+}}}
+
+
 You can influence the behavior of the Universal Intro plugin
 to some extend via preference settings added to your product's
 {{{plugin_customization.ini}}} file, for example
