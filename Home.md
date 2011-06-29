@@ -29,6 +29,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * HierarchicalPreferences -- How to customize CSS for your site
  * JavaMessageServer -- Optional for logging, required for alarm handling
  * MessageLog -- Persistent message log in relational database
+ * Localization -- How to add translations into other languages
  * [wiki:AuthAndAuth Authentication and Authorization]
  * [wiki:OrgCsstudioUiMenu org.csstudio.ui.menu] -- Defines the main CSS menu and popup
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core cs-studio-core] -- Developer mailing list archive
