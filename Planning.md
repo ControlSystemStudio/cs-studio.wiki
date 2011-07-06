@@ -6,7 +6,6 @@ Each site should put a list of items they want to get done. Item should be as sp
 Infrastructure
  * (MH) Review main page so that it formats properly (currently main part may go below side menu)
  * (SH) Better way to handle external library dependency
- * (MH) Upgrade built to 3.6.2
  * (NH) Investigate maven based build
 
 Standardize on features - review features to make them as much as possible usable out of the box by a product developer and by a user with a generic Eclipse RCP platform.
