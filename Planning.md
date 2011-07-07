@@ -17,7 +17,8 @@ CSS Build.
  * (NH) source gathering directly from mercurial repository.
 
 PVManager
- * (NH) Interface to write data (right now, limited to monitors)
+ * (MH) Interface to write data (right now, limited to monitors)
+ * (SH) Debug plugin to see the status of data source connections
 
 Displays and Widgets
  * (SH) Display that can display a multiple waveform (including data composed of two waveforms, data + displacement), with linear/cubic interpolation
