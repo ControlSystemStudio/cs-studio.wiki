@@ -27,27 +27,21 @@ Displays and Widgets
  * (MH) Better integration of waterfall plot (Widget in BOY, object contributions)
 
 == SNS ==
-=== Platform Modularization ===
-Create new set of org.csstudio.core plugins that are modular, independent, smaller, site agnostic,
-to eventually replace what's now in org.csstudio.platform:
- * logging: Based on java.util.logging, because that's already there?
- * java: Basic Java utilities for strings, files, ...
- * ui: Utilities for SWT/JFace/Draw2D to create Dialogs, ...
- * workspace: Workbench, workspace tools
- * auth: Authentication/Authorization.
- * cs data: Control system data types (PV name, time, alarm, values)
- * remote control
- * usage statistics
- * DAL
- * utility.pv
- * PVManager
+=== Product Modularization ===
+The SNS, BNL and KEK products are very similar.
+For the KEK product, the code that is common with SNS (and 99% BNL)
+was copied into 
+org.csstudio.utility.product
 
-Unclear if all sites can agree which modules are essential. Ideally, we don't have to. Only include what you want:
- * (MH) Be able to remove unwanted components from the GUI
- * (SH) Be able to really remove unwanted components from the product
+Can that be shared between KEK, SNS, BNL, others?
+If not, what's missing?
 
 === Live Data Interface ===
  * (SH) Transition from utility.pv to PVManager? What about data types? Right now, util.PV and archivereader are very convenient because they use the same data types. 
+Is it useful, possible, easy to convert existing code to PVManager?
+
+=== BOY ===
+ * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)  
 
 === BEAST ===
 See [wiki:BEAST_Plans]
@@ -55,8 +49,6 @@ See [wiki:BEAST_Plans]
  * (MH) Dialer
  * (NH) phone system
  
-=== BOY ===
- * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)  
 
 == DESY == 
 
