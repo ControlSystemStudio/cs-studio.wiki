@@ -2,7 +2,7 @@
 
 === Past releases ===
  * [wiki:Release3.0.0]
- * [wiki:Release3.0.0 Plugins]
+ * [wiki:Release3.0.0Plugins]
 
 === Future releases ===
 
