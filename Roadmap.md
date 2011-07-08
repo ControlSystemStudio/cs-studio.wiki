@@ -1,7 +1,10 @@
 == Roadmap ==
 
-=== Future releases ===
+=== Past releases ===
  * [wiki:Release3.0.0]
+ * [wiki:Release3.0.0 Plugins]
+
+=== Future releases ===
 
 === Discussion ===
 
