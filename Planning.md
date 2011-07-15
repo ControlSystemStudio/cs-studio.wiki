@@ -61,7 +61,7 @@ See [wiki:BEAST_Plans]
  * (NH) Move test code in fragments that the CSS product holds only production code.
 
 === Remote Update/Management ===
- * (MH) Update and test remote management and remote update with target plarform Eclipse 3.7.
+ * (MH) Update and test remote management and remote update with target platform Eclipse 3.7.
  * (NH) Create new GUI for remote management in CSS and remove CSS dependencies from remoteRCP.
 
 === Archive ===
