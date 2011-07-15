@@ -57,7 +57,10 @@ See [wiki:BEAST_Plans]
 === Infrastructure / Platform ===
  * (SH) Update target plarform to Eclipse 3.7. Because we are working on the next DESY CSS release we would like to stay with target platform Eclipse 3.6 until 8/2011.
  * (SH) Rename and refactor DAL plugins for CSS core.
- * (SH) Remote Management: Adjust remote management plugins for new ECF 3.4 version. Remote update via P2 should also be possible.
+ * (SH) Check org.csstudio.utility.product to use it also for DESY product. (SNS Topic 'Product Modularization')
+ * (NH) Move test code in fragments that the CSS product holds only production code.
+
+=== Remote Update/Management ===
  * (NH) Move test code in fragments that the CSS product holds only production code.
 
 === BOY / SDS ===
