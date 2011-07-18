@@ -51,6 +51,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 === Next BOY Version ===
  * Support Unicode in OPI, such as Chinese, Japanese...
+ * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge.
  * Add two system predefined macros
    * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display. 
    * $(DNAME): The name of a display.
