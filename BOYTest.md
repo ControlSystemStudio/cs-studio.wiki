@@ -125,10 +125,36 @@ The SCAN rate is defined outside for different OPIs.
 
 }}}
 
-=== Test Case 7: 2 OPIs based on test case 5 ===
+=== Test Case 7: 30 OPIs, each has 100 text updates @10Hz ===
+ * OPI: 30 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 15 tabs on each window; Tabs are overlapped.
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: 18%
+ * Memory: 214M
+
+
+=== Test Case 8: 2 OPIs based on test case 5 ===
  * OPI: 2OPIs with widgets as in test case 5; Two CSS windows in separate monitors;
  * Start up: 3 seconds
  * Actual GUI update: 2Hz
  * Operation Responsiveness: 1 second delay
  * CPU: 28%
  * Memory: 213M
+
+=== Test Case 9: 200 labels with Rules ===
+ * OPI: 200 labels with same blinking rules (See the blinking rule example in BOY Examples->5_3_Rules_Script.opi). 
+ * Start up: 1 seconds
+ * Actual GUI update: no delay
+ * Operation Responsiveness: no delay
+ * CPU: 7%(blinking at fast); 4%(blinking at slow)
+ * Memory: 190M
+
+=== Test Case 10: 50 Ellipses with Scripts ===
+ * OPI: 50 Ellipses with same scripts to animate them (See the script example in BOY Examples->5_3_Rules_Script.opi). .
+ * Start up: 1 seconds
+ * Actual GUI update: no delay
+ * Operation Responsiveness: no delay
+ * CPU: 3%
+ * Memory: 143M
+
