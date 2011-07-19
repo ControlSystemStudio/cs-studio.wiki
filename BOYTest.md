@@ -22,7 +22,7 @@ All tests were executed on two PCs:
 
 
 == Test Setup ==
-A soft IOC on a different machine executed this type of EPICS database:
+A soft IOC on PC 2 executed this type of EPICS database:
 
 {{{
 record(ai, "pv$(X)1")
@@ -68,14 +68,24 @@ record(calc, "pv$(X)1:calcExample")
 
 The SCAN rate is defined outside for different OPIs.
 
-== Test Cases ==
-=== Test Case 1: 100 text updates @10Hz ===
- * OPI: 100 Text Update with different PVs updated at 10 hz with alarm
+== Performance Test ==
+
+=== Test Case 1: 100 text updates @10Hz === 
+OPI: 100 Text Update with different PVs updated at 10 hz with alarm
+==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
  * Operation Responsiveness: no delay
  * CPU: 4%
  * Memory: 129M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: 4%
+ * Memory: 129M
+
+
 
 === Test Case 2: 400 text updates @10Hz ===
  * 
