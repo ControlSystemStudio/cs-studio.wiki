@@ -10,7 +10,7 @@ All tests were executed on a single PC.
  * CSS: SNS CSS 3.0.0 (BOY version: 3.0.0)
 
 == Test Setup ==
-A soft IOC executed this type of EPICS database:
+A soft IOC on a different machine executed this type of EPICS database:
 
 {{{
 record(ai, "pv$(X)1")
@@ -158,3 +158,5 @@ The SCAN rate is defined outside for different OPIs.
  * CPU: 3%
  * Memory: 143M
 
+== Summary ==
+BOY is able to 
