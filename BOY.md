@@ -50,6 +50,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
+ * Support view OPI in Web Browser, hence in your smart phone! 
  * Support Unicode in OPI, such as Chinese, Japanese...
  * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge.
  * Add two system predefined macros
