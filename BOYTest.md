@@ -2,12 +2,24 @@
 [[PageOutline(2-3)]]
 
 == Test Infrastructure ==
-All tests were executed on a single PC.
+All tests were executed on two PCs:
+
+=== PC 1 ===
  * DELL Precision T3400
  * CPU: Intel Core2 Quad CPU Q6700 2.66GHz 
+ * Memory: 4GB
  * OS: Windows Vista 32 bit
  * Java: JDK 1.6.0_26
  * CSS: SNS CSS 3.0.0 (BOY version: 3.0.0)
+
+=== PC 2 ===
+ * DELL Precision workstation T3500
+ * CPU: Intel Xeon 4 core CPU W3520  2.66GHz 
+ * Memory: 4GB
+ * OS: Linux 2.6.18 (Red Hat 4.1.2 with KDE)
+ * Java: JDK 1.6.0_26
+ * CSS: SNS CSS 3.0.0 (BOY version: 3.0.0)
+
 
 == Test Setup ==
 A soft IOC on a different machine executed this type of EPICS database:
