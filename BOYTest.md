@@ -96,7 +96,8 @@ The SCAN rate is defined outside for different OPIs.
 
 {{{
 #!html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/MultiWidgetsTest.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/MultiWidgetsTest.gif" alt="BOY Test Screenshot" /></a>
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/MultiWidgetsTest.gif">
+<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/MultiWidgetsTest.gif" alt="BOY Test Screenshot" /></a>
 
 }}}
 
