@@ -58,34 +58,44 @@ The SCAN rate is defined outside for different OPIs.
 
 == Performance ==
 === Test Case 1: 100 text updates @10Hz ===
-OPI: 100 Text Update with different PVs updated at 10 hz with alarm
-Start up: no delay
-Actual GUI update: 10Hz
-CPU: 4%
-Memory: 129M
+ * OPI: 100 Text Update with different PVs updated at 10 hz with alarm
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * CPU: 4%
+ * Memory: 129M
 
 === Test Case 2: 400 text updates @10Hz ===
+{{{
 OPI: 400 Text Update with different PVs updated at 10 hz with alarm
 Start up: no delay
 Actual GUI update: 10Hz
 CPU: 14%
 Memory: 120M
-
+}}}
 === Test Case 3: 1000 text updates @10Hz ===
+{{{
 OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
 Start up: no delay
 Actual GUI update: 10Hz
 CPU: 28%
 Memory: 132M
+}}}
+
+=== Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs and 100 graphics widgets @10Hz ===
+OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
+Start up: 1 second
+Actual GUI update: 7Hz
+CPU: 28%
+Memory: 158M
 
 
-=== Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs @10Hz ===
-OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
-Start up: 2 seconds
-Actual GUI update: 10Hz
-CPU: 26%
-Memory: 151M
+=== Test Case 5: Add 10 XY Graph to Test case 4 ===
+OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
 
+Start up: 1 second
+Actual GUI update: 7Hz
+CPU: 28%
+Memory: 158M
 
 
 
