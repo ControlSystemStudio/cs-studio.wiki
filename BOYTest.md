@@ -94,4 +94,9 @@ The SCAN rate is defined outside for different OPIs.
  * CPU: 28%
  * Memory: 166M
 
+{{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/MultiWidgetsTest.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/MultiWidgetsTest.gif" alt="BOY Test Screenshot" /></a>
+
+}}}
 
