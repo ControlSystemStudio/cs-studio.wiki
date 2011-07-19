@@ -56,11 +56,12 @@ record(calc, "pv$(X)1:calcExample")
 
 The SCAN rate is defined outside for different OPIs.
 
-== Performance ==
+== Test Cases ==
 === Test Case 1: 100 text updates @10Hz ===
  * OPI: 100 Text Update with different PVs updated at 10 hz with alarm
  * Start up: no delay
  * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
  * CPU: 4%
  * Memory: 129M
 
@@ -108,3 +109,26 @@ The SCAN rate is defined outside for different OPIs.
 
 }}}
 
+
+=== Test Case 6: 10 OPIs, each has 100 text updates @10Hz ===
+ * OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 5 tabs on each window; Tabs are arranged to not overlapped.
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: 22%
+ * Memory: 168M
+
+{{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/10OPIs.gif">
+<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/10OPIs.gif" alt="BOY Test Screenshot" /></a>
+
+}}}
+
+=== Test Case 7: 2 OPIs based on test case 5 ===
+ * OPI: 2OPIs with widgets as in test case 5; Two CSS windows in separate monitors;
+ * Start up: 3 seconds
+ * Actual GUI update: 2Hz
+ * Operation Responsiveness: 1 second delay
+ * CPU: 28%
+ * Memory: 213M
