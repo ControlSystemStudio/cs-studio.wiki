@@ -79,6 +79,13 @@ The SCAN rate is defined outside for different OPIs.
  * CPU: 28%
  * Memory: 132M
 
+{{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/1000TextUpdates.gif">
+<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/1000TextUpdates.gif" alt="BOY Test Screenshot" /></a>
+
+}}}
+
 
 === Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs and 100 graphics widgets @10Hz ===
  * OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
