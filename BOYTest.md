@@ -82,25 +82,39 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
  * Start up: no delay
  * Actual GUI update: 10Hz
  * Operation Responsiveness: no delay
- * CPU: 4%
- * Memory: 129M
+ * CPU: java: 12%, xorg: 2%
+ * Memory: 50M
 
 
 
 === Test Case 2: 400 text updates @10Hz ===
- * 
- * OPI: 400 Text Update with different PVs updated at 10 hz with alarm
+  OPI: 400 Text Update with different PVs updated at 10 hz with alarm
+==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
  * CPU: 14%
  * Memory: 120M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 60%, xorg: 8%
+ * Memory: 70M
 
 === Test Case 3: 1000 text updates @10Hz ===
- * OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
+ OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
+==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
  * CPU: 28%
  * Memory: 132M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 99%, xorg: 14%
+ * Memory: 85M
+
 
 {{{
 #!html
@@ -111,18 +125,36 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 
 
 === Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs and 100 graphics widgets @10Hz ===
- * OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
+ OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
+==== Test Results on PC 1 ====
  * Start up: 1 second
  * Actual GUI update: 7Hz
+ * Operation Responsiveness: no delay
  * CPU: 28%
  * Memory: 158M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 78%, xorg: 62%
+ * Memory: 120M
 
-=== Test Case 5: Add 10 XY Graph to Test case 4 ===
- * OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
+=== Test Case 5: Add 10 XY Graphs to Test case 4 ===
+  OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
+==== Test Results on PC 1 ====
  * Start up: 2 second
  * Actual GUI update: 3Hz
+ * Operation Responsiveness: 0.5s delay
  * CPU: 28%
  * Memory: 166M
+==== Test Results on PC 2 ====
+ * Start up: 1 second
+ * Actual GUI update: 5Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 60%, xorg: 70%
+ * Memory: 120M
+
+
 
 {{{
 #!html
@@ -133,12 +165,19 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 
 
 === Test Case 6: 10 OPIs, each has 100 text updates @10Hz ===
- * OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 5 tabs on each window; Tabs are arranged to not overlapped.
+ OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 5 tabs on each window; Tabs are arranged to not overlapped.
+==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
  * Operation Responsiveness: no delay
  * CPU: 22%
  * Memory: 168M
+==== Test Results on PC 2 ====
+ * Start up: 1 second
+ * Actual GUI update: 5Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 60%, xorg: 70%
+ * Memory: 120M
 
 {{{
 #!html
