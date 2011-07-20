@@ -1,4 +1,4 @@
-= WebOPI (BOY on Web)=
+= WebOPI (BOY on Web) =
 [[PageOutline(2-3)]]
 
 == Introduction ==
