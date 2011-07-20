@@ -268,4 +268,4 @@ OPI: Two CSS windows; Each has 5 OPIs; Each OPI has 4 XY Graphs and  a Intensity
 == Summary ==
 On a modern PC, BOY is able to satisfy most cases of usage in real world. OPI is responsive even with large amount of widgets updated at fast rate. At SNS, some OPIs has been continually running for several months, in which cases no memory leak and crash was reported.
 
-ha
+
