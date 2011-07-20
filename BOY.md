@@ -22,6 +22,10 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 }}}
 
+== News ==
+ * [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi BOY goes to Web!]
+
+
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be simplest version to get BOY work for you. There are instructions on how to install CSS on different platforms: http://ics-web.sns.ornl.gov/css/index.html
 
@@ -52,7 +56,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
- * Support view OPI in Web Browser, hence in your smart phone! 
+ * Support view OPI in Web Browser, hence in your smart phone! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * Support Unicode in OPI, such as Chinese, Japanese...
  * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge.
  * Add two system predefined macros
