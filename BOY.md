@@ -36,6 +36,8 @@ Open CSS help via Help->Help Contents. BOY online help is under CSS Applications
 
 You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.0/raw-file/f7f01ac1d1b4/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 
+[https://sourceforge.net/apps/trac/cs-studio/wiki/BOYTest BOY Performance Test Report]
+
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
 === Presentations & Paper ===
