@@ -88,7 +88,7 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 
 
 === Test Case 2: 400 text updates @10Hz ===
-  OPI: 400 Text Update with different PVs updated at 10 hz with alarm
+OPI: 400 Text Update with different PVs updated at 10 hz with alarm
 ==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
@@ -102,7 +102,7 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
  * Memory: 70M
 
 === Test Case 3: 1000 text updates @10Hz ===
- OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
+OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
 ==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
@@ -125,7 +125,7 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 
 
 === Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs and 100 graphics widgets @10Hz ===
- OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
+OPI: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs with different PVs overlapped on 100 graphics widgets updated at 10 hz with alarm
 ==== Test Results on PC 1 ====
  * Start up: 1 second
  * Actual GUI update: 7Hz
@@ -140,7 +140,7 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
  * Memory: 120M
 
 === Test Case 5: Add 10 XY Graphs to Test case 4 ===
-  OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
+OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
 ==== Test Results on PC 1 ====
  * Start up: 2 second
  * Actual GUI update: 3Hz
@@ -165,7 +165,7 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 
 
 === Test Case 6: 10 OPIs, each has 100 text updates @10Hz ===
- OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 5 tabs on each window; Tabs are arranged to not overlapped.
+OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 5 tabs on each window; Tabs are arranged to not overlapped.
 ==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
@@ -173,10 +173,10 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
  * CPU: 22%
  * Memory: 168M
 ==== Test Results on PC 2 ====
- * Start up: 1 second
- * Actual GUI update: 5Hz
+ * Start up: no delay
+ * Actual GUI update: 10Hz
  * Operation Responsiveness: no delay
- * CPU: java: 60%, xorg: 70%
+ * CPU: java: 90%, xorg: 17%
  * Memory: 120M
 
 {{{
@@ -187,37 +187,67 @@ OPI: 100 Text Update with different PVs updated at 10 hz with alarm
 }}}
 
 === Test Case 7: 30 OPIs, each has 100 text updates @10Hz ===
- * OPI: 30 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 15 tabs on each window; Tabs are overlapped.
+OPI: 30 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 15 tabs on each window; Tabs are overlapped.
+==== Test Results on PC 1 ====
  * Start up: no delay
  * Actual GUI update: 10Hz
  * Operation Responsiveness: no delay
  * CPU: 18%
  * Memory: 214M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 10Hz
+ * Operation Responsiveness: no delay
+ * CPU: java: 80%, xorg: 6%
+ * Memory: 213M
 
 
 === Test Case 8: 2 OPIs based on test case 5 ===
- * OPI: 2OPIs with widgets as in test case 5; Two CSS windows in separate monitors;
+OPI: 2OPIs with widgets as in test case 5; Two CSS windows in separate monitors;
+==== Test Results on PC 1 ====
  * Start up: 3 seconds
  * Actual GUI update: 2Hz
  * Operation Responsiveness: 1 second delay
  * CPU: 28%
  * Memory: 213M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: 2Hz
+ * Operation Responsiveness: 1 second delay
+ * CPU: java: 60%, xorg: 66%
+ * Memory: 200M
 
 === Test Case 9: 200 labels with Rules ===
- * OPI: 200 labels with same blinking rules (See the blinking rule example in BOY Examples->5_3_Rules_Script.opi). 
+OPI: 200 labels with same blinking rules (See the blinking rule example in BOY Examples->5_3_Rules_Script.opi). Fast: 10Hz. Slow: 2Hz
+==== Test Results on PC 1 ====
  * Start up: 1 seconds
- * Actual GUI update: no delay
+ * Actual GUI update: 3hz(fast);2hz(slow)
  * Operation Responsiveness: no delay
  * CPU: 7%(blinking at fast); 4%(blinking at slow)
  * Memory: 190M
+==== Test Results on PC 2 ====
+ * Start up: 1 seconds
+ * Actual GUI update: 3hz(fast);2hz(slow)
+ * Operation Responsiveness: no delay
+ * CPU: java: 15%, xorg: 3%(blinking at fast); java:8%, xorg: 1%(blinking at slow)
+ * Memory: 92M
+
 
 === Test Case 10: 50 Ellipses with Scripts ===
- * OPI: 50 Ellipses with same scripts to animate them (See the script example in BOY Examples->5_3_Rules_Script.opi). .
- * Start up: 1 seconds
+OPI: 50 Ellipses with same scripts to animate them (See the script example in BOY Examples->5_3_Rules_Script.opi). .
+==== Test Results on PC 1 ====
+ * Start up: 0.5 seconds
  * Actual GUI update: no delay
  * Operation Responsiveness: no delay
  * CPU: 3%
  * Memory: 143M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: no delay
+ * Operation Responsiveness: no delay
+ * CPU: java: 5%, xorg: 4%
+ * Memory: 131M
+
 
 == Summary ==
 BOY is able to 
