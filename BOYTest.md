@@ -19,6 +19,7 @@ All tests were executed on two PCs:
  * OS: Linux 2.6.18 (Red Hat 4.1.2 with KDE)
  * Java: JDK 1.6.0_26
  * CSS: SNS CSS 3.0.0 (BOY version: 3.0.0)
+'''note:''' The CPU usage on PC2 is not an average CPU usage. Since this PC has 4 cores, 100% of CPU usage only means that one core is fully used.
 
 
 == Test Setup ==
@@ -66,7 +67,7 @@ record(calc, "pv$(X)1:calcExample")
 }
 }}}
 
-The SCAN rate is defined outside for different OPIs.
+The SCAN rate is 0.1 second.
 
 == Performance Test ==
 
@@ -248,6 +249,23 @@ OPI: 50 Ellipses with same scripts to animate them (See the script example in BO
  * CPU: java: 5%, xorg: 4%
  * Memory: 131M
 
+=== Test Case 11: 10 OPIs with Intensity Graph ===
+OPI: Two CSS windows; Each has 5 OPIs; Each OPI has 4 XY Graphs and  a Intensity Graph with a waveform PV which contains 80000 points of data updated at 1Hz.
+==== Test Results on PC 1 ====
+ * Start up: 0.5 seconds
+ * Actual GUI update: no delay
+ * Operation Responsiveness: no delay
+ * CPU: 10%
+ * Memory: 184M
+==== Test Results on PC 2 ====
+ * Start up: no delay
+ * Actual GUI update: no delay
+ * Operation Responsiveness: no delay
+ * CPU: java: 30%, xorg: 6%
+ * Memory: 152M
+
 
 == Summary ==
-BOY is able to 
+On a modern PC, BOY is able to satisfy most cases of usage in real world. OPI is responsive even with large amount of widgets updated at fast rate. At SNS, some OPIs has been continually running for several months, in which cases no memory leak and crash was reported.
+
+ha
