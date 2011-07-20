@@ -24,6 +24,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 == News ==
  * [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi BOY goes to Web!]
+
 {{{
 #!html
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif"><img height=250 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif" alt="OPI in Chrome" /></a>
@@ -99,87 +100,4 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=A[\58]B, macro2=value2" 
 }}}
   In above example, the value of macro1 is {{{A:B}}}.
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
-
-BOY Version 1.1.0
-
- * Support opening OPI files from command line. For example:
-{{{
-css --launcher.openFile "<path_to_opi>/file1.opi macro1=value1, macro2=value2" "<path_to_opi2>/file2.opi"
-}}}
-   If there is already a CSS instance running, it will open the OPIs in the running CSS. The option {{{--launcher.openFile}}} is not necessary if following lines were added to css.ini: 
-{{{
---launcher.defaultAction 
-openFile
-}}}
-  Note1: For Linux GTK, ":" is not allowed in macros. Instead using {{{[\58]}}}.[[BR]]
-  Note2: To make this command line work for Linux machine, you may need to add this line to your css.ini which is under your CSS directory (this line should be added before {{{-vmargs}}}):
-{{{
--vm /path to/libjvm.so 
-}}} 
-   You may able to find the path to libjvm.so by using command {{{locate libjvm.so}}}
-   See https://bugs.eclipse.org/bugs/show_bug.cgi?id=331122
-
-
-
- * Add "Tree View" to Outline, which supports reordering and changing parent operations by Drag-and-Drop. It also supports other context menu actions such as copy, paste, delete, create group and so on
- * Add "Grid Layout" widget. If a container or display contains such a widget, it will automatically layout widgets in grids 
- * Add "OPI Probe" to CSS context menu, so the PV names will be passed to the probe OPI
- * Support orientation operation on all widgets
-   * Flip Horizontal
-   * Flip Vertical
-   * Rotate Right 90 degree
-   * Rotate Left 90 degree
- * Better looking Tab widget
-   * Allow icon on Tab
-   * Add a new context menu entry ''Change Tab Index''
-   * Fix some bugs related to undo/redo
- * Add two option for executing a script: 
-   * Skip execution triggered by PVs' first connection
-   * Execute anyway even if some PVs are disconnected
- * Show script input PVs' connectivity on border too
- * Show PVs' disconnected information in tooltip
- * Add a preference "Console Popup Level" to control when should the console popup
- * Add "Scale Format" property to XYGraph Axis and other widgets with scale such as meter, gauge, knob, progress bar and so on, so that the numeric format on scale can be customized
- * Add "Value Label Format" property to widgets with scale and value label, so that the numeric format of the value label can be customized.
- * Add two properties to Display: "Auto Zoom to Fit All" and "Show Close Button".	
- * Add Lock/Unlock Children context menu entry to grouping container.
- * Add Import BOY Example wizard, so user will be able to import BOY Examples from File->Import...
- * If children are locked, scale children's size correspondingly when grouping container's size changed.
- * Allow to paste widgets to a selected container
- * Fix an unexpected behavior in drawing straight polyline
- * Make "Show Macros" available to runtime
- * Add Font property to most of widgets so border's font can be configured now
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.4.0] (11/12/2010) ===
-
-BOY Version 1.0.6
- * Add three context menu entries for openning related display as in web browser: Open, Open in New Tab and Open in New Window.
- * Remove the wrapping capability from TextUpdate to improve its performance greatly.
- * Improve the performance of cloning widgets.
- * Use Display.asyncExec() in GUI Thread with flood control to get a more smooth GUI update.
- * Memory usage optimization on Intensity Graph
- * Handle NAN alarm limits
- * Add Description to every widget action
- * Add Virtual Linac Example
- * Allow changing pv_value property in Rules. This will allow rules to output a calculation result to a PV widget.
- * Remove Drag&Drop capability in Runtime because it would cause unintended change on running OPI.
- * Fix a bug that scaled widgets' max property cannot be negative number.
- * Fix a bug on Polyline which will cause high CPU usage.
- * Fix a bug on Text Update format property which will cause no response on OPI.
- * Fix a bug that wav file cannot be played on linux-x64.
- 
-=== [http://ics-web.sns.ornl.gov/css/index.html SNS CSS Version 2.0.2] ===
-
-BOY Version 1.0.4
-
- * Add Rules support.
- * Support runtime properties configuration.
- * Make PV property runtime changeable.
- * Add a new widget '''ByteMonitor'''. (by John Hammonds at APS)           
- * Add Macro name validating before exiting macro dialog.
- * Support `SystemDefault` font name in fonts macro file
- * Support online reload of font and color file without restarting CSS.
- * Make run button and Ctrl+G always work even the OPI editor is not active.
- * Add Exponential and HEX format to Spinner.
- * Add Maximum and Minimum to TextInput so that the input numeric value can be forced in range.*
- * Add `Visible property` to XYGraph axes so it is possible now to make axis invisible.
+=== [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Updates Updates in previous versions] ===
