@@ -1,4 +1,4 @@
-= BOY Updates=
+= BOY Updates =
 
 === Next BOY Version ===
  * Support view OPI in Web Browser, hence in your smart phone! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
