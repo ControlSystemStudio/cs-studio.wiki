@@ -15,7 +15,7 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 }}}
 
 == Things not supported ==
-Here is the list of things that are not supported in WebOPI, please avoid use this functions in your OPI if you want to deploy it on web.
+Here is the list of things that are not supported in WebOPI, please avoid to use these functions in your OPI if you want to deploy it on web.
  * No ramp on Gauge, Meter and Knob
   * Reason: Arc is filled in chord in RAP 
  * Does't support dash line
