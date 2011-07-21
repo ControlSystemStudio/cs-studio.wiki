@@ -13,3 +13,16 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif" alt="Intensity Graph in Chrome" /></a>
 
 }}}
+
+== Things not supported ==
+
+ * No ramp on Gauge, Meter and Knob
+  * Reason: Arc is filled in chord in RAP 
+ * Does't support dash line
+ * Doesn't support Pattern (3D effect)
+ * The fill level property of  Ellipse, Polygon don't work.
+ * Tooltip is not supported
+ * Animation GIF is not well supported
+ * No Console
+ * No File Dialog.
+ * Can only play wave file from an URL.
