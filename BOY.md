@@ -64,12 +64,17 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
- * Support view OPI in Web Browser, hence in your smart phone! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
+ * 
+{{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">Support view OPI in Web Browser, including mobile device!</a>
+}}}
  * Support Unicode in OPI, such as Chinese, Japanese...
- * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge.
+ * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge. 
  * Add two system predefined macros
    * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display. 
    * $(DNAME): The name of a display.
+ * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
  * Fix a bug that the context help link for some widgets do not work
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
