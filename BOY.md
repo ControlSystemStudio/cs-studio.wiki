@@ -23,7 +23,10 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 }}}
 
 == News ==
- * [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi BOY goes to Web!]
+ * {{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">BOY goes to web and mobile!</a>
+}}}
 
 {{{
 #!html
@@ -64,11 +67,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Updates ==
 
 === Next BOY Version ===
- * 
-{{{
-#!html
-<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">Support view OPI in Web Browser, including mobile device!</a>
-}}}
+ * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
+
  * Support Unicode in OPI, such as Chinese, Japanese...
  * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge. 
  * Add two system predefined macros
