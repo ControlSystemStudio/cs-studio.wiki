@@ -16,6 +16,8 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 
 == Things not supported ==
 Here is the list of things that are not supported in WebOPI, please avoid to use these functions in your OPI if you want to deploy it on web.
+ * Doesn't support ESC key. Press ESC key will stop client side update. So you cannot cancel editing in text input widget.
+  * This is a bug of RAP, see http://www.eclipse.org/forums/index.php/mv/msg/33802/109693/#msg_109693
  * No ramp on Gauge, Meter and Knob
   * Reason: Arc is filled in chord in RAP 
  * Does't support dash line
