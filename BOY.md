@@ -27,7 +27,11 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 {{{
 #!html
 <a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">BOY goes to web and mobile!</a>
-<br>
+}}}
+
+
+{{{
+#!html
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif"><img height=250 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif" alt="OPI in Chrome" /></a>
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif"><img height=250 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif" alt="Intensity Graph in Chrome" /></a>
