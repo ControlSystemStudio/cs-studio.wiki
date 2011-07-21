@@ -38,6 +38,8 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 }}}
 
+ * [https://sourceforge.net/apps/trac/cs-studio/wiki/BOYTest BOY Performance Test Report]
+
 
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be simplest version to get BOY work for you. There are instructions on how to install CSS on different platforms: http://ics-web.sns.ornl.gov/css/index.html
@@ -52,8 +54,6 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
 You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.0/raw-file/f7f01ac1d1b4/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
-
-[https://sourceforge.net/apps/trac/cs-studio/wiki/BOYTest BOY Performance Test Report]
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
