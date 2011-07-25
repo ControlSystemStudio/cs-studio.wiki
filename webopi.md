@@ -13,3 +13,8 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_IntensityGraph.gif" alt="Intensity Graph in Chrome" /></a>
 
 }}}
+
+
+== Online Help ==
+
+[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/d218948e2a5c/applications/plugins/org.csstudio.webopi/html/WebOPI.html WebOPI User Manual]
