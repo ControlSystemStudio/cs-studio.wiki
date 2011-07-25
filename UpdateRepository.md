@@ -72,29 +72,30 @@ the update repositories need to be site-specific.
 The only practical way to create products is a "headless build", but in a headless build the launchers for Linux and OS X are for the time being not marked as executable
 (https://bugs.eclipse.org/bugs/show_bug.cgi?id=282260).
 
-=== Whole-product update ===
-We currently create products that list all the desired features in their *.product file.
-That way, the features are an integral part of the product and they cannot be updated without updating the whole product.
+=== Whole-product update, Feature Patch ===
+A side effect of the headless build and a P2-managed product is that it is no longer possible to simply replace plugins in a product with new versions. If you replace a plugin JAR file with a different version, even if the names exactly match, P2 will recognize the change because of checksums and refuse to load the modified plugin.
 
-When for example the Data Browser feature changes, it would be nice to only export this latest feature to the repository so that users can fetch an update.
-This, however, does currently not work since the product already included the Data Browser.
-There will be an error message "Only one of the following can be installed at once", declaring a conflict between the Data Browser plugin that's part of the product and the one from the intended update.
+In the spirit of maintaining a well defined product with known content, this makes sense. Occasionally, however, it is a big nuisance because quick updates to small bugs are no longer possible via basic plugin updates. Instead, one would normally create a new product by incrementing all version numbers, performing a complete headless build, then publishing the new product and update site.
 
-So we have to
- * Update the version number of the product
- * Export the whole product to the update repository
+A feature patch can be used to update only part of a product while maintaining full configuration control.
+Assume our current product contains a plugin {{{org.csstudio.trends.databrowser2}}} with version number {{{3.0.1}}}
+that we intend to replace with a newer version {{{3.0.2}}} without updating the whole prodcut.
 
-The problem is also described here:
-http://aniefer.blogspot.com/2009/07/composing-and-updating-custom-eclipse.html
+We need to determine which feature provides that plugin in the product-to-update, and we need to determine its exact version, including a possible date/time qualifier. If you do not know which feature provided the original plugin, search the files in the features subdirectory of the installed product. Assume we find that the plugin was provided as part of the feature
 
-A more general solution is this:
- 1. Headless build of the very basic product
- 1. Headless build of all the possible features
- 1. Use P2 command-line tools to install desired features into the product
- 1. ZIP the result for users to download
+{{{
+org.csstudio.trends.databrowser2.feature_3.0.1.20110715
+}}}
 
-Since the features would then be just like features that the user has installed via P2, they're no longer required components of the product, each feature can be updated separately via P2.
-Instead of performing these steps in a script, they can also be performed as part of the headless build via customAssembly.xml, see aniefer blog post.
+Create a new Feature Patch project in the Eclipse IDE:
+ 1. As a project name you can for example use “databrowser3.0.1.patch”.
+ 1. In the “Properties of feature being patched” section of the project wizard enter the “Feature ID” of the original feature, i.e {{{org.csstudio.trends.databrowser2.feature}}}.
+ 1. Under “Feature Version” be sure to enter the correct version that you intend to update, i.e. {{{3.0.1.20110715}}}.
+ 1. Add the plugins that should be updated with the patch, i.e. {{{org.csstudio.trends.databrowser2}}}. The feature that we are patching might contain many more plugins, but in the patch we only include what we want to add or replace. Assert that the version numbers plugin that you want to reaplace are updated from their installed version.
+
+You can now export the feature patch, using an archive file like {{{databrowser3.0.1.patch.zip}}} as the target, and then use that ZIP file to install the patch into your product via the menu item Help, Install New Software... by adding the ZIP file to the available software sites.
+
+As a result, the original org.csstudio.trends.databrowser2 plugin is replaced with the new one, while P2 remains fully aware of what version of which plugin was installed from where.
 
 
 === Use of dropins, direct plugin manipulations ===
