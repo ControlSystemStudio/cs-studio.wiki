@@ -72,10 +72,13 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * Support Unicode in OPI, such as Chinese, Japanese...
  * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge. 
+ * Add {{{Rotation Angle}}} property to text update and text input widget, so its text can be rotated to arbitrary angle
  * Add two system predefined macros
    * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display. 
    * $(DNAME): The name of a display.
  * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
+ * Support using macros in file path property
+ * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
  * Fix a bug that the context help link for some widgets do not work
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
