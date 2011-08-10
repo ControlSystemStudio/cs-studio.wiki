@@ -26,7 +26,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
  * 
 {{{
 #!html
-<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">BOY goes to web and mobile!</a>
+<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">BOY goes web and mobile!</a>
 }}}
 
 
@@ -71,15 +71,19 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === Next BOY Version ===
  * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * Support Unicode in OPI, such as Chinese, Japanese...
- * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge. 
+ * Support minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge
  * Add {{{Rotation Angle}}} property to text update and text input widget, so its text can be rotated to arbitrary angle
  * Add two system predefined macros
-   * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display. 
-   * $(DNAME): The name of a display.
+   * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display
+   * $(DNAME): The name of a display
  * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
  * Support using macros in file path property
  * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
+ * Add a new option {{{Detached}}} to {{{Open OPI in View}}} action so the OPI will be opened in a detached view directly
+ * An OPI view will automatically resize to the OPI size when it is detached
+ * Add "Auto" time format for XYGraph Axis, so its time format will be automatically calculated from its range
  * Fix a bug that the context help link for some widgets do not work
+ * Fix a bug related to the {{{crop}}} property of Image widget
 
 === [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
 
