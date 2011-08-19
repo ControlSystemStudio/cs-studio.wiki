@@ -32,5 +32,11 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 
 == Motions ==
 
-Motion 1: release date ?.
+Motion 1: Release date is ?.
+
+Motion 2: Release name is ?
+
+Motion 3: Update CSS target platform to Eclipse 3.7
+
+
 
