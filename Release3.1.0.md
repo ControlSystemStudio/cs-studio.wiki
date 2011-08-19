@@ -1,8 +1,3 @@
-{{{
-#!html
-<img src="http://missexpatria.files.wordpress.com/2010/10/albatross-l-stare.jpg" style="float: right;" />
-}}}
-
 = Release 3.1.0 (?) =
 
 The main theme is 
