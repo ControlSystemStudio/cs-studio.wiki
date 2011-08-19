@@ -38,5 +38,11 @@ Motion 2: Release name is ?
 
 Motion 3: Update CSS target platform to Eclipse 3.7
 
+Motion 4: Create a single "Epics 3 support" feature that enables epics for all data providers (DAL, utility.pv, PVManager). Given the multiple providers, that the user should not be aware of which ones each application uses, and the limitation of the eclipse plug-in system, we propose that the features install all plugins for all data providers, even if not installed. At runtime, the unused plugins would not be activated. 
 
+Motion 5: Incorporation of unit testing into the headless build process
+
+Motion 6: PVManager Interface to write data (right now, limited to monitors)
+
+Motion 7: Debug plugin for PVManager to see the status of data source connections. 
 
