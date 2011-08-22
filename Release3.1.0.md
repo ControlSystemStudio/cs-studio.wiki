@@ -43,3 +43,12 @@ Motion 7: PVManager Interface to write data (right now, limited to monitors)
 
 Motion 8: Debug plugin for PVManager to see the status of data source connections. 
 
+Motion 9: org.csstudio.statistics as separate plug-in.
+
+Motion 10: Refactoring/Renaming of dal plug-in.
+
+Motion 11: Update and test remote management and remote update with target platform Eclipse 3.7.
+
+Motion 12: Create new GUI for remote management in CSS and remove CSS dependencies from remoteRCP. 
+
+
