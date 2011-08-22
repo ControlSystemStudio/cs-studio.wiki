@@ -9,10 +9,21 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||Plugin name                    || Info                                                   || Status                            || Maintainer||Reviewer(s)|| Contributors ||
 ||org.csstudio.core.feature      || Keep track of core plugins                             ||                                   || Release manager (Jan for 3.1.0)|| One for each site || ||
 ||org.csstudio.core.util.feature || Keep track of core-util plugins                        ||                                   || Release manager (Jan for 3.1.0)|| One for each site || ||
-||org.csstudio.dal               || dal as separate plug-in                                ||                                   || Jan || Joerg || Joerg ||
-||org.csstudio.remote            || remote control update                                  ||                                   || Jan || Joerg, Eugen || Joerg, Eugen, Jan ||
-||org.csstudio.statistics        || statistics as separate plug-in                         ||                                   || Jan || Helge || ? ||
-
+||org.csstudio.auth              ||                                                        ||                               ||  || ? || ? ||
+||org.csstudio.csdata            ||                 ||                               ||  || ? || ? ||
+||org.csstudio.csdata.ui         || ||                                   || ?|| ? || ? ||
+||org.csstudio.dal               ||                                 ||                 ||  ||  ||  ||
+||org.csstudio.data              ||                                  ||                               || ?||  || ? ||
+||org.csstudio.java              ||           ||                  || ?||  ||  ||
+||org.csstudio.logging           ||                 ||                               ||  ||  || ||
+||org.csstudio.ui.menu           ||          ||                              ||  || ? || ? ||
+||org.csstudio.ui.util           ||                         ||                   ||  || ? || ? ||
+||org.csstudio.remote            ||                    ||                               || ||  ||  ||
+||org.csstudio.statistics        ||                          ||                 || || ? || ? ||
+||org.csstudio.startup           ||                           ||       || || ? || ? ||
+||org.csstudio.utility.pv        ||                       || || || ? || ? ||
+||org.csstudio.utility.pvmanager ||                         || ||  || || ||
+||org.csstudio.workspace         ||                                     ||       || || || ||
 == Motions ==
 
 Motion 1: Release date is ?.
