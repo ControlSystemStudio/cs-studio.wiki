@@ -33,7 +33,6 @@ excluding non-CSS plugins like org.eclipse, org.apache, ...
 ||org.csstudio.ams.monitor||DESY|| || || ||
 ||org.csstudio.apputil||DESY||KEK||NSLS2||SNS||
 ||org.csstudio.apputil.ui||DESY||KEK||NSLS2||SNS||
-||org.csstudio.archive|| || ||NSLS2|| ||
 ||org.csstudio.archive.config|| ||KEK|| ||SNS||
 ||org.csstudio.archive.config.rdb|| ||KEK|| ||SNS||
 ||org.csstudio.archive.engine|| ||KEK|| ||SNS||
