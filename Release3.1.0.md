@@ -1,6 +1,5 @@
 = Release 3.1.0 (?) =
 
-The main theme is 
 
 == Plugins ==
 
@@ -26,7 +25,7 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.workspace         ||                 ||                               ||  ||   ||   ||
 == Motions ==
 
-Motion 1: Release date is ?.
+Motion 1: Release date is 1/31/2012 (Feature freeze 12/31/2011)
 
 Motion 2: Release name is ?
 
