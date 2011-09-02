@@ -23,38 +23,31 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 #!html
 <h3>Compatible with...</h3>
     <p>
-      WebOPI runs out of the box in all common web browsers.
-      No browser add-ons are required.
+      WebOPI runs out of the box in all common web browsers. No browser add-ons are required.
     </p>
-    
-      <table border="0" style="margin-left:auto;margin-right:auto;">
+  
+    <div>
+      <table border="0" style="margin-left:0px;margin-right:auto;">
         <tr>
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/firefox.png" alt="Firefox 2+" style="padding: 0 10px" /></td>
-
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/ie.png" alt="Internet Explorer 6+" style="padding: 0 10px" /></td>
-
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/safari.png" alt="Safari 3+" style="padding: 0 10px" /></td>
-
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/chrome.png" alt="Chrome 3+" style="padding: 0 10px" /></td>
-
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/opera.png" alt="Opera 9+" style="padding: 0 10px" /></td>
-
         </tr>
-
         <tr>
           <td style="text-align: center">Firefox 2+</td>
-
           <td style="text-align: center">IE 6+</td>
-
           <td style="text-align: center">Safari 3+</td>
-
           <td style="text-align: center">Chrome 3+</td>
-
           <td style="text-align: center">Opera 9+</td>
-
         </tr>
-
       </table>
+   </div>
+  <p>
+     On mobile device, it supports Andriod, iPhone, iPod, iPad. On Andriod, Opera 9+ or Firefox 2+ browser is required.
+  </p>
+
 
 
 }}}
