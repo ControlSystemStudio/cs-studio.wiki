@@ -15,15 +15,13 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 }}}
 
 == Demo ==
- * [http://ics-web.sns.ornl.gov/webopi/ WebOPI Workbench]
- * [http://ics-web.sns.ornl.gov/webopi/m WebOPI Mobile Demo]
- * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI Simple]
- * [http://ics-web.sns.ornl.gov/webopi/ms WebOPI Mobile Simple]
+ * [http://ics-web.sns.ornl.gov/webopi/ WebOPI Workbench]: Shows all BOY Examples.
+ * [http://ics-web.sns.ornl.gov/webopi/m WebOPI Mobile Demo]: Mobile version of BOY Examples.
+ * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI Simple]: BOY Examples without toolbar.
+ * [http://ics-web.sns.ornl.gov/webopi/ms WebOPI Mobile Simple]: Mobile version of BOY Examples without toolbar.
 
- 
-
-
+== Download == 
+Coming soon...
 
 == Online Help ==
-
 [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/d218948e2a5c/applications/plugins/org.csstudio.webopi/html/WebOPI.html WebOPI User Manual]
