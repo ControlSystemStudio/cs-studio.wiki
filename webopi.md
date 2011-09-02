@@ -26,7 +26,7 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
       WebOPI runs out of the box in all common web browsers.
       No browser add-ons are required.
     </p>
-    <div style="text-align:left;">
+    
       <table border="0" style="margin-left:auto;margin-right:auto;">
         <tr>
           <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/firefox.png" alt="Firefox 2+" style="padding: 0 10px" /></td>
@@ -56,7 +56,6 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 
       </table>
 
-    </div>
 
 }}}
 
