@@ -14,6 +14,15 @@ WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to 
 
 }}}
 
+== Demo ==
+ * [http://ics-web.sns.ornl.gov/webopi/ WebOPI Workbench]
+ * [http://ics-web.sns.ornl.gov/webopi/m WebOPI Mobile Demo]
+ * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI Simple]
+ * [http://ics-web.sns.ornl.gov/webopi/ms WebOPI Mobile Simple]
+
+ 
+
+
 
 == Online Help ==
 
