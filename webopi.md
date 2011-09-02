@@ -25,3 +25,6 @@ Coming soon...
 
 == Online Help ==
 [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/d218948e2a5c/applications/plugins/org.csstudio.webopi/html/WebOPI.html WebOPI User Manual]
+
+== Mailing list ==
+ * Have questions? Want to get update notification? Join [http://groups.google.com/group/css-boy?hl=en  BOY Group]!
