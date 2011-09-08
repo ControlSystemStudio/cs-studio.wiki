@@ -5,7 +5,7 @@
 
 The dreams to bring your control system to web browser come true!
 
-WebOPI aims to provide web access to Operator Interfaces (OPI) that were created in [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY CSS BOY], the Best OPI, Yet. With WebOPI, people can seamlessly visit their OPIs from anywhere in the world at any time via a web-browser-equipped device such as a PC, laptop, tablet or smart phone. The WebOPI is built upon the Eclipse Rich Ajax Platform (RAP), which allows single sourcing between RCP and RAP. Most of the BOY widget code was reused for the WebOPI. OPIs displayed in a web browser look very similar to the original BOY OPIs. Most BOY OPI functions are supported in WebOPI, including Macros, Rules, JavaScript and Python script. Without any additional work, you can easily deploy OPIs created in BOY on a Tomcat Web server by copying them to a pre-configured directory.
+WebOPI aims to provide web access to Operator Interfaces (OPI) that were created in [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY CSS BOY], the Best OPI, Yet. With WebOPI, people can seamlessly visit their OPIs from anywhere in the world at any time via a web-browser-equipped device such as a PC, laptop, tablet or smart phone. The WebOPI is built upon the Eclipse Rich Ajax Platform (RAP), which allows single sourcing between RCP and RAP. Most of the BOY widget code was reused for the WebOPI. OPIs displayed in a web browser look very similar to the original BOY OPIs. Most of BOY OPI functions are supported in WebOPI, including the support of Macros, Rules, JavaScript and Python script. Without any additional work, you can easily deploy OPIs created in BOY on a Tomcat Web server by copying them to a pre-configured directory.
 
 {{{
 #!html
