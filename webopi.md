@@ -2,17 +2,16 @@
 [[PageOutline(2-3)]]
 
 == Introduction ==
-The dream to run [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY BOY OPI] in web browser becomes true! Most BOY OPI functions are supported, including Java script and Python script support! Without any particular change, you can easily publish OPIs created in BOY on a Tomcat Web server. WebOPI can also run on your mobile device such as iPhone.
 
-WebOPI uses [http://www.eclipse.org/rap/ RAP] technology behind, which helps to single source the code of BOY and WebOPI. The data communication and script execution are executed on server side. The web browser only does the graphics rendering. 
+The dreams to bring your control system to web browser come true!
+
+WebOPI aims to provide web access to Operator Interfaces (OPI) that were created in [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY CSS BOY], the Best OPI, Yet. With WebOPI, people can seamlessly visit their OPIs from anywhere in the world at any time via a web-browser-equipped device such as a PC, laptop, tablet or smart phone. The WebOPI is built upon the Eclipse Rich Ajax Platform (RAP), which allows single sourcing between RCP and RAP. Most of the BOY widget code was reused for the WebOPI. OPIs displayed in a web browser look very similar to the original BOY OPIs. Most BOY OPI functions are supported in WebOPI, including Macros, Rules, JavaScript and Python script. Without any additional work, you can easily deploy OPIs created in BOY on a Tomcat Web server by copying them to a pre-configured directory.
 
 {{{
 #!html
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif" alt="OPI in Chrome" /></a>
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG" alt="Intensity Graph in Chrome" /></a>
-
-
 
 }}}
 
