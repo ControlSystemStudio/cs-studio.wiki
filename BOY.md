@@ -85,7 +85,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === Next BOY Version ===
  * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * Support Unicode in OPI, such as Chinese, Japanese...
- * Keep border style in alarm status if the border style is one of the line styles, such dash, dot, dash dot and so on. So now you are able to have a dash alarm border.
+ * Keep border style in alarm status if the border style is one of the line styles, such as dash, dot, dash dot and so on. So now you are able to have a dash alarm border.
  * Allow minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge
  * Add {{{Rotation Angle}}} property to text update and text input widget, so its text can be rotated to arbitrary angle
  * Add two system predefined macros
