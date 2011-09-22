@@ -100,7 +100,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Fix a bug that the context help link for some widgets do not work
  * Fix a bug related to the {{{crop}}} property of Image widget
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2011) ===
 
 BOY Version 1.2.0
 
