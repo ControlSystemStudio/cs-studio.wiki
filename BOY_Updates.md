@@ -9,7 +9,7 @@
    * $(DNAME): The name of a display.
  * Fix a bug that the context help link for some widgets do not work
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2010) ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 3.0.0] (6/9/2011) ===
 
 BOY Version 1.2.0
 
@@ -37,7 +37,7 @@ css --launcher.openFile "<path_to_opi>/file1.opi macro1=A[\58]B, macro2=value2" 
 }}}
   In above example, the value of macro1 is {{{A:B}}}.
 
-=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2010) ===
+=== [http://ics-web.sns.ornl.gov/css/products.html SNS CSS Version 2.5.1] (2/18/2011) ===
 
 BOY Version 1.1.0
 
