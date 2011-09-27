@@ -20,20 +20,6 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/Widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/Widgets.png" alt="Run Mode" /></a>
 
-<script type="text/javascript">
-
-  var _gaq = _gaq || [];
-  _gaq.push(['_setAccount', 'UA-13250727-3']);
-  _gaq.push(['_trackPageview']);
-
-  (function() {
-    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-  })();
-
-</script>
-
 }}}
 
 == News ==
@@ -85,6 +71,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === Next BOY Version ===
  * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * Support Unicode in OPI, such as Chinese, Japanese...
+ * Add a new option {{{Detached}}} to {{{Open OPI in View}}} action so the OPI will be opened in a detached view directly
+ * Add an option "Hook all actions to mouse click event" to actions dialog
  * Keep border style in alarm status if the border style is one of the line styles, such as dash, dot, dash dot and so on. So now you are able to have a dash alarm border.
  * Allow minimum value higher than maximum value on scaled widgets, such as XYGraph, bar graph, gauge
  * Add {{{Rotation Angle}}} property to text update and text input widget, so its text can be rotated to arbitrary angle
@@ -94,7 +82,6 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
  * Support using macros in file path property
  * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
- * Add a new option {{{Detached}}} to {{{Open OPI in View}}} action so the OPI will be opened in a detached view directly
  * An OPI view will automatically resize to the OPI size when it is detached
  * Add "Auto" time format for XYGraph Axis, so its time format will be automatically calculated from its range
  * Fix a bug that the context help link for some widgets do not work
