@@ -88,6 +88,9 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
  * An OPI view will automatically resize to the OPI size when it is detached
  * Add "Auto" time format for XYGraph Axis, so its time format will be automatically calculated from its range
+ * Add "Boolean Label Position" property to boolean widgets such as boolean switch, image boolean button
+ * Show disabled graphic figures such as polyline, rectangle in gray
+ * Allow applying the Display properties value from schema file
  * Fix a bug that the context help link for some widgets do not work
  * Fix a bug related to the {{{crop}}} property of Image widget
 
