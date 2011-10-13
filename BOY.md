@@ -20,6 +20,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/Widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/Widgets.png" alt="Run Mode" /></a>
 
+<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots">See more screenshots</a>
 }}}
 
 == News ==
