@@ -46,9 +46,10 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 
 == Documents ==
 
-=== Video Tutorials ===
- * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup]
- * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts]
+=== Tutorials ===
+ * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup - Video on YouTube]
+ * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts - Video on YouTube]
+ * {http://ics-web.sns.ornl.gov/kasemir/CSS/Training/ CSS Training at CEA]
 
 === Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
