@@ -88,6 +88,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
    * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display
    * $(DNAME): The name of a display
  * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
+ * Add a method to widget: widget.getMacroValue(macroName)
  * Support using macros in file path property
  * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
  * An OPI view will automatically resize to the OPI size when it is detached
