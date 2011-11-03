@@ -16,6 +16,7 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 }}}
 
 == Demo ==
+ * [http://ics-web.sns.ornl.gov/webopi/w?opi=vlinac/start.opi Virtual Linac]: A Virtual Linac on Web!
  * [http://ics-web.sns.ornl.gov/webopi/ WebOPI Workbench]: Shows all BOY Examples.
  * [http://ics-web.sns.ornl.gov/webopi/m WebOPI Mobile Demo]: Mobile version of BOY Examples.
  * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI Simple]: BOY Examples without toolbar.
