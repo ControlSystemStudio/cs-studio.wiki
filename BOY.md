@@ -49,7 +49,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 
 {{{
 #!html
-If you are using CSS BOY, please simply send an email to <a href="mailto:chenxihui1981@gmail.com">Xihui Chen</a> to give a support to BOY!
+If you are using CSS BOY, please simply send an email to <a href="mailto:chenxihui1981@gmail.com">Xihui Chen</a> to give your support to BOY!
 }}}
 
 == Documents ==
