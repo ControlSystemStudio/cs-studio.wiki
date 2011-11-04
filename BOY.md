@@ -45,7 +45,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be simplest version to get BOY work for you. There are instructions on how to install CSS on different platforms: http://ics-web.sns.ornl.gov/css/index.html
 
-== Let me know ==
+== Support BOY ==
 
 {{{
 #!html
