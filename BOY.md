@@ -55,6 +55,11 @@ If you are using CSS BOY, please simply send an email to <a href="mailto:chenxih
 == Documents ==
 
 === Tutorials ===
+{{{
+#!html
+<iframe width="420" height="315" src="http://www.youtube.com/embed/tuYr2x1fkaM" frameborder="0" allowfullscreen></iframe>
+}}}
+
  * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup - Video on YouTube]
  * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts - Video on YouTube]
  * [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/ CSS Training at CEA]
