@@ -85,6 +85,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add a new option {{{Detached}}} to {{{Open OPI in View}}} action so the OPI will be opened in a detached view directly
  * Add an option "Hook all actions to mouse click event" to actions dialog
  * Add a new widget {{{Image Boolean Indicator}}} for displaying on/off value by images
+ * Change the text input behavior with TextInput and Spinner widget, please read BOY manual for details
  * Add version check to OPI file. If it is opening an opi file created from newer version of BOY, a warning dialog will popup
  * Allow customized widget hooking its own online help with BOY help system
  * Keep border style in alarm status if the border style is one of the line styles, such as dash, dot, dash dot and so on. So now you are able to have a dash alarm border.
