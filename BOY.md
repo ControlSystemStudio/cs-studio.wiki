@@ -80,6 +80,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 === Next BOY Version ===
  * Support view OPI in Web Browser, including mobile device! See [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi WebOPI]
  * OPI editor is separated to a fragment {{{org.csstudio.opibuilder.editor}}}, which allows to include only OPI runtime in your CSS
+ * Support connection lines between widgets
  * Allow embedding script text as part of opi file
  * Support Unicode in OPI, such as Chinese, Japanese...
  * Add a new option {{{Detached}}} to {{{Open OPI in View}}} action so the OPI will be opened in a detached view directly
