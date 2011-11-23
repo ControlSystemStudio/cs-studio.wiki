@@ -97,8 +97,10 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Add two system predefined macros
    * $(DID): The unique ID of a display. It can help to create an unique local PV name dedicated to a display
    * $(DNAME): The name of a display
- * Add three methods to ScriptUtil: executeEclipseCommand(id), compactMode() and fullScreen()
+ * Add GUIUtil in ScriptUtil
+ * Add a methods to ScriptUtil: executeEclipseCommand(id)
  * Add a method to widget: widget.getMacroValue(macroName)
+ * Add example and document about how to call custom Java code from BOY script
  * Support using macros in file path property
  * Add a new option {{{Open in new Window}}} to {{{Open OPI}}} action
  * An OPI view will automatically resize to the OPI size when it is detached
