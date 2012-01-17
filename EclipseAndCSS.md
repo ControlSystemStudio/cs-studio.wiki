@@ -46,6 +46,11 @@ For help, refer to
  * '@author' information in each source file if you want to contact the original implementor.
  * Documentation in the org.csstudio.startuphelper plugin for the suggested way to create a Product for your site.
 
+This CSS 'Guide' steps through installing CSS with an Alarm and Archive system (as used by SNS),
+starting from fetching the source code, importing it into Eclipse and so on:
+
+ * http://cs-studio.sourceforge.net/docbook/ -
+
 These slides from the Spring 2010 EPICS Collaboration Meeting hosted by ITER at Aix-en-Provence, France show
  1. Basic test-driven Java development in the Eclipse IDE,
  1. Bundling of code into Plug-ins, creating a simplistic IOC where the Eclipse Registry provides the "glue" between APIs for Records and Links and the actual implementations
@@ -54,3 +59,6 @@ These slides from the Spring 2010 EPICS Collaboration Meeting hosted by ITER at 
  * https://ics-web.sns.ornl.gov/css/EPICS2010Intro/EclipseCSSDevIntro1.pdf - Slides
  * https://ics-web.sns.ornl.gov/css/EPICS2010Intro/nioc.zip - Source code used in the slides
  * https://ics-web.sns.ornl.gov/css/EPICS2010Intro/sns_css_src_2.0.1.zip - CSS source snapshot used in the 3rd part of the slides
+
+More CSS Training slides:
+ * https://ics-web.sns.ornl.gov/kasemir/CSS/Training/
