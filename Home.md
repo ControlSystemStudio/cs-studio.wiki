@@ -31,6 +31,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * MessageLog -- Persistent message log in relational database
  * [wiki:Localization] -- How to add translations into other languages
  * [wiki:AuthAndAuth Authentication and Authorization]
+ * http://cs-studio.sourceforge.net/docbook/ - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
  * [wiki:OrgCsstudioUiMenu org.csstudio.ui.menu] -- Defines the main CSS menu and popup
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core cs-studio-core] -- Developer mailing list archive
  
