@@ -59,7 +59,7 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 [http://ics-web.sns.ornl.gov/css/updates/apps/WebOPI3.1.0.zip WebOPI 3.1.0]
 
 == Online Help ==
-[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/9cce5b446972/applications/plugins/org.csstudio.webopi/html/WebOPI.html WebOPI User Manual]
+[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/e22bb3b1180f/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
 
 == Mailing list ==
  * Have questions? Want to get update notification? Join [http://groups.google.com/group/css-boy?hl=en  BOY Group]!
