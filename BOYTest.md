@@ -265,7 +265,20 @@ OPI: Two CSS windows; Each has 5 OPIs; Each OPI has 4 XY Graphs and  a Intensity
  * Memory: 152M
 
 
+== Am example in real world ==
+In real world, we have an OPI runs 24X7 in [http://neutrons.ornl.gov/facilities/SNS/ SNS] central control room as the big overview screen. 
+It has been running for more than a year and no crash was reported.
+In this OPI, the size of the Beam Image at Foil (on left) waveform is 76800. There are two waveforms on center XY Graph. Both of waveforms have 105000 points.
+The size of the Beam Image at Target (on right) waveform is 80000. All of these waveforms updates at a rate around 1Hz.
+ 
+{{{
+#!html
+<a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY_Screenshots/SNS_CCR.png">
+<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY_Screenshots/SNS_CCR.png" alt="SNS CCR Screen" /></a>
+
+}}}
+
+
 == Summary ==
 On a modern PC, BOY is able to satisfy most cases of usage in real world. OPI is responsive even with large amount of widgets updated at fast rate. At SNS, some OPIs has been continually running for several months, in which cases no memory leak and crash was reported.
-
 
