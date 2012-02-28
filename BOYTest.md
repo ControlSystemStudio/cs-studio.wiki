@@ -1,4 +1,4 @@
-= BOY Performance Test Report =
+= [http://sourceforge.net/apps/trac/cs-studio/wiki/BOY BOY] Performance Test Report =
 [[PageOutline(2-3)]]
 
 == Test Infrastructure ==
