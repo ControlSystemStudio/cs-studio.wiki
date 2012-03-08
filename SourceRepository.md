@@ -183,6 +183,11 @@ You can either
  a. Select all plugins. That way you see all there is to see, which can be a lot.
  a. Select only the plugins that you need.
 
+This stage is somewhat painful. Whatever you select, Eclipse will be busy for a while because it compiles everything that you selected, and at the same time the mercurial plugin tries to initialize some data for each imported plugin.
+Your IDE may actually run out of memory, or appear hung and the best solution may to kill it and open again.
+You may want to increment the amount of memory that the IDE uses: Look for the eclipse.ini file, section "-XX:MaxPermSize=256m" and "-Xmx512m" and increment those numbers.
+
+If you only import the plugins that you actually need, this can be a little easier, but then there's the question of how to determine what you actually need.
 To know what you need, you can look into the clone's {{{products}}} directory. For example, {{{products/NSLS2}}} has files plugins.list and features.list that tell you what's needed for the NSLS2 product.
 The SNS product has similar {{{*.list}}} files.
 
