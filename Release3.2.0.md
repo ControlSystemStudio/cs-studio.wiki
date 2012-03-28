@@ -1,0 +1,21 @@
+= Release 3.2 =
+
+Please list items of interest and vote with the name of your site,
+either up +, down - or neutral 0.
+
+By the time of the EPICS meeting at SLAC, 23-27 April 2012,
+we hope to collect the list of items so we can discuss it
+there and establish a timeline.
+
+== Features, Additions, Bugfixes, ... ==
+
+... in no particular order ...
+
+ * Develop timeline for changing repository from Mercurial to GIT
+  * + (SNS)
+
+ * Update Logbook API to support BNL/FRIB OLog and maybe other types of logbook
+  * + (SNS)
+
+ * Further simplification/unification of CSS GUI Product: One product for all sites, where initial dialog (login, workspace, ...), setting of "is local network", site-specific welcome, ... can all be customized without requiring a site-specific product.
+  * 0 (SNS)
