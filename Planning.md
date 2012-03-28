@@ -28,30 +28,6 @@ Displays and Widgets
  * (SH) UI to change the color scheme of waterfall plot
  * (MH) Better integration of waterfall plot (Widget in BOY, object contributions)
 
-== SNS ==
-=== Product Modularization ===
-The SNS, BNL and KEK products are very similar.
-For the KEK product, the code that is common with SNS (and 99% BNL)
-was copied into 
-org.csstudio.utility.product
-
-Can that be shared between KEK, SNS, BNL, others?
-If not, what's missing?
-
-=== Live Data Interface ===
- * (SH) Transition from utility.pv to PVManager? What about data types? Right now, util.PV and archivereader are very convenient because they use the same data types. 
-Is it useful, possible, easy to convert existing code to PVManager?
-
-=== BOY ===
- * (SH) Web viewer for display files (RAP, possibly limited to read-only PV access)  
-
-=== BEAST ===
-See [wiki:BEAST_Plans]
- * (MH) Better communication between separate setups
- * (MH) Dialer
- * (NH) phone system
- 
-
 == DESY == 
 
 === Infrastructure / Platform ===
