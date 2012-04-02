@@ -11,8 +11,8 @@ If you see OutOfMemory error, please increase the maximum memory for CSS. You ca
 or
  * add -Xmx1024m to css.ini after -vmargs
 
-If above ways don't work or you see java.lang.OutOfMemoryError: PermGen space, try adding this after -vmargs:
+If above ways don't work or you see {{{ java.lang.OutOfMemoryError: PermGen space}}}, try adding this right after -vmargs:
 
-{{{ -vmargs -XX:PermSize=64M -XX:MaxPermSize 
+{{{ -XX:PermSize=64M -XX:MaxPermSize }}}
 
 See [http://wiki.eclipse.org/FAQ_How_do_I_increase_the_permgen_size_available_to_Eclipse%3F How do I increase the permgen size available to Eclipse]
