@@ -281,8 +281,3 @@ The size of the Beam Image at Target (on right) waveform is 80000. So it is 3668
 
 == Summary ==
 On a modern PC, BOY is able to satisfy most cases of usage in real world. OPI is responsive even with large amount of widgets updated at fast rate. At SNS, some OPIs has been continually running for several months, in which cases no memory leak and crash was reported.
-
-== FAQ ==
-
-=== How to fix OutOfMemory problem? ===
-See [http://wiki.eclipse.org/FAQ_How_do_I_increase_the_permgen_size_available_to_Eclipse%3F How do I increase the permgen size available to Eclipse]
