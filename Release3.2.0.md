@@ -17,6 +17,9 @@ there and establish a timeline.
  * Update Logbook API to support BNL/FRIB OLog and maybe other types of logbook
   * + (SNS)
 
+ * Update platform.libs.epics with latest JCA/CAJ to support DBE_PROPERTY
+  * + (SNS)
+
  * Further simplification/unification of CSS GUI Product: One product for all sites, where initial dialog (login, workspace, ...), setting of "is local network", site-specific welcome, ... can all be customized without requiring a site-specific product.
   * 0 (SNS)
 
