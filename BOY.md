@@ -61,6 +61,8 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
+[https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_FAQ BOY FAQ]
+
 === Presentations & Paper ===
  * [https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291 Operator Interface Editor and Runtime – BOY ]
  * [https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291 Writing widgets for BOY]
