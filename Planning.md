@@ -43,3 +43,23 @@ Displays and Widgets
 
 === Build ===
  * (MH) Run JUnit and Plugin tests in headless build. 
+
+
+== KEK == 
+
+=== Platform ===
+
+ * (SH) Read waveform record based on FTVL field. (e.g. if FTVL is set to UCHAR, CSS reads the waveform as an array of signed char)
+
+=== BOY ===
+
+ * (NH) Copy & paste of Input PVs in script dialog and rule dialog.
+ * (NH) Multiple handles in one slider. Each handle should be associated to one PV.
+
+=== Data Browser ===
+ 
+ * (SH) Improve the repainting performance. Repainting is sometimes deadly slow when the window size is changed, or when the window is moved. May need to utilize double buffering.
+
+=== Others ===
+ 
+ * (NH) Show video images.
