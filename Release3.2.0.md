@@ -12,13 +12,16 @@ there and establish a timeline.
 ... in no particular order ...
 
  * Develop timeline for changing repository from Mercurial to GIT
-  * + (SNS)
+  * + (SNS) +(NSLSII)
 
  * Update Logbook API to support BNL/FRIB OLog and maybe other types of logbook
-  * + (SNS)
+  * + (SNS) +(NSLSII)
 
- * Update platform.libs.epics with latest JCA/CAJ to support DBE_PROPERTY
-  * + (SNS)
+ * Update platform.libs.epics with latest JCA/CAJ to support DBE_PROPERTY, patch for copying large arrays.
+  * + (SNS) +(NSLSII)
+
+ * Move PopupMenuUtil to core
+  * + (NSLSII)
 
  * Further simplification/unification of CSS GUI Product: One product for all sites, where initial dialog (login, workspace, ...), setting of "is local network", site-specific welcome, ... can all be customized without requiring a site-specific product.
   * 0 (SNS)
