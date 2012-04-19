@@ -31,4 +31,7 @@ there and establish a timeline.
  
  * Use Eclipse 4(.2) for development. Not necessarily to adopt e4 technology, but to assert that CSS will build and run based on the 4.2 IDE and runtime with 3.x compatibility layer.
   * + (SNS)
+
+ * Extend {{{-shared_link}}} command-line option so that it allows specifying the /project/folder, plus allow multiple values separated by ',': {{{-shared_link /path/to/shared/displays=/CSS/SharedDisplays,/path/to/shared/plots=/OtherProject/SharedPlots}}}. No change when used without the {{{..=/Project/Folder}}}, basically defaulting to {{{...=/CSS/Share}}}.
+  * + (SNS) +(KEK)
  
