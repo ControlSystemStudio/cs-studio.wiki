@@ -26,4 +26,9 @@ there and establish a timeline.
  * Further simplification/unification of CSS GUI Product: One product for all sites, where initial dialog (login, workspace, ...), setting of "is local network", site-specific welcome, ... can all be customized without requiring a site-specific product.
   * 0 (SNS)
 
+ * Move 'compact mode' and 'full screen' as currently provided by BOY to separate plugin (o.c.ui.util?) and bind it to "Window" menu so that toolbar etc. can be hidden from CSS in general, not just from BOY displays.
+  * + (SNS)
+ 
  * Use Eclipse 4(.2) for development. Not necessarily to adopt e4 technology, but to assert that CSS will build and run based on the 4.2 IDE and runtime with 3.x compatibility layer.
+  * + (SNS)
+ 
