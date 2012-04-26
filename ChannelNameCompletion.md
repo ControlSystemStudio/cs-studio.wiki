@@ -1,6 +1,6 @@
 = Channel Name Completion =
 
-Whereever channel (PV) names need to be entered, it would be nice if CSS could offer assistance.
+Whenever channel (PV) names need to be entered, it would be nice if CSS could offer assistance.
 Similar to google search box that lists possible values.
 
 == Which Names to show? ==
@@ -14,3 +14,4 @@ so that site-specific list of channels could be used.
 There can be many channel names.
 
 When typing "D", should something say "212231 matching PV names?" until more detail is typed?
+That way, the list may not be reduced to a useful size until most of the PV name has already been entered anyway.
