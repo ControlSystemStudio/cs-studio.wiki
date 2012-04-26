@@ -1,4 +1,4 @@
-= CSS Product =
+= CSS Products =
 
 A 'Product' combines
  * the plugins that you want to use
@@ -14,7 +14,7 @@ It is described in  http://cs-studio.sourceforge.net/docbook/
 It is still a somewhat complicated process.
 
 
-== Use P2 to assemble product =
+== Use P2 to assemble product ==
 
 An idea for the future would be to create a site-specific product with a script
 that conceptually looks like this:
