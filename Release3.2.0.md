@@ -1,4 +1,7 @@
-= Release 3.2 =
+= Release 3.2: Cute C... =
+
+ * Cute Coot?
+ * Cute Caribou?
 
 Based on planning meeting during EPICS @ SLAC, 23-27 April 2012,
 release 3.2 is planned for 2012-Sept-30.
