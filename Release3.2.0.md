@@ -14,7 +14,7 @@ release 3.2 is planned for 2012-Sept-30.
 
  * User Wiki - Create section of Wiki more inviting to end users, facilitating collection of ideas. (Gabriele: Check permissions; Kay)
 
- * Feature Build - Build many smaller features instead of just whole products. Put features into P2 repo. (Gabriele; Kunal)
+ * Feature Build - Build many smaller features instead of just whole [wiki:Products]. Put features into P2 repo. (Gabriele; Kunal)
 
  * Eclipse 4.2 - Try to use Eclipse 4.2 to build CSS with compat layer. (Kay)
 
@@ -36,9 +36,6 @@ release 3.2 is planned for 2012-Sept-30.
 
  * Move PopupMenuUtil to core
   * + (NSLSII)
-
- * Further simplification/unification of CSS GUI Product: One product for all sites, where initial dialog (login, workspace, ...), setting of "is local network", site-specific welcome, ... can all be customized without requiring a site-specific product.
-  * 0 (SNS)
 
  * Move 'compact mode' and 'full screen' as currently provided by BOY to separate plugin (o.c.ui.util?) and bind it to "Window" menu so that toolbar etc. can be hidden from CSS in general, not just from BOY displays.
   * + (SNS)
