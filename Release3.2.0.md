@@ -16,6 +16,8 @@ release 3.2 is planned for 2012-Sept-30.
 
  * Feature Build - Build many smaller features instead of just whole [wiki:Products]. Put features into P2 repo. (Gabriele; Kunal)
 
+ * Extract 3rd party code from repository - Investigate 'Orbit' (Xihui)
+
  * Eclipse 4.2 - Try to use Eclipse 4.2 to build CSS with compat layer. (Kay)
 
 == Core ==
