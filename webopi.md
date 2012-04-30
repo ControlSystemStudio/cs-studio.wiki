@@ -16,6 +16,8 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 }}}
 
 == Demo ==
+ * [http://ics-web.sns.ornl.gov/webopi/ WebOPI]: BOY Examples with toolbar.
+ * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI]: BOY Examples without toolbar.
  * [http://ics-web.sns.ornl.gov/webopi/ms WebOPI Mobile Simple]: Mobile version of BOY Examples without toolbar.
 
 {{{
