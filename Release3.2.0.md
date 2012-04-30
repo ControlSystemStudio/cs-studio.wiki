@@ -34,7 +34,7 @@ release 3.2 is planned for 2012-Sept-30.
  
 == More Ideas, Longer Term Goals ==
 
- * PV Name Completion - What could that look like? How to avoid 30-second-wait, then "There are 1.3 million channels"?
+ * ChannelNameCompletion - What could that look like? How to avoid 30-second-wait, then "There are 1.3 million channels"? 
 
  * Move PopupMenuUtil to core
   * + (NSLSII)
