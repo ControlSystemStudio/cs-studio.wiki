@@ -21,6 +21,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * [http://cs-studio.sourceforge.net/plugins.html Plugins] -- List of CSS Plugins w/ maintainer, short description
  * [wiki:DevelopmentGuidlines] -- Discussion on the Development procedures
  * [wiki:MercurialMigration] -- Discussion on the migration of the repository from CVS to hg
+ * [wiki:Git] -- Discussion on the migration of the repository from hg to git, tools and usage
  * BuildSystem -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
  * UpdateRepository -- Support for online updates or additions to CSS
  * UnitTests -- Suggestions for automated tests
