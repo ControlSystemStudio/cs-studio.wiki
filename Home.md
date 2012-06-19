@@ -11,6 +11,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * [wiki:Workspaces Workspaces] -- Where to store files in CSS
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users cs-studio-users] -- User mailing list archive
  * [wiki:UserIdeas] -- Place for elaborating ideas for future versions of CSS
+ * [https://plus.google.com/101349549663920375487?prsrc=3 Google+] -- Google+ page for CSS news
 
 == Developer Documentation ==
  * [wiki:Roadmap] -- Discussion and planning for future releases
