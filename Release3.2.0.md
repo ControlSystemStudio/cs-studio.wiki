@@ -11,8 +11,15 @@ release 3.2 is planned for 2012-Sept-30.
  * GIT - Change repository from Mercurial to GIT. Initially, no rearrangement, just change repo to GIT because of better tooling in Eclipse. (Kunal)
 
  * Javadoc - Publish javadoc of 'core' sources. Maybe also of other selected sources. (Kay)
+  * Ant file {{{build/javadoc.xml}}} lists plugins and their packages
+  * Added several {{{package-info.java}}}    
+  * Published to http://cs-studio.sourceforge.net/javadoc/ by BNL Hudson
 
  * User Wiki - Create section of Wiki more inviting to end users, facilitating collection of ideas. (Gabriele: Check permissions; Kay)
+  * Wiki always started with "User Doc", now there's a "User Ideas" section
+  * Still, entry requirements (SourceForge account, ...) might be too high
+  * There is a user mailing list...
+  * .. and now a google+ page
 
  * Feature Build - Build many smaller features instead of just whole [wiki:Products]. Put features into P2 repo. (Gabriele; Kunal)
 
