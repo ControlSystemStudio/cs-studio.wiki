@@ -17,7 +17,7 @@ release 3.2 is planned for 2012-Sept-30.
 
  * User Wiki - Create section of Wiki more inviting to end users, facilitating collection of ideas. (Gabriele: Check permissions; Kay)
   * Wiki always started with "User Doc", now there's a "User Ideas" section
-  * Still, entry requirements (SourceForge account, ...) might be too high
+  * Still, entry requirements (!SourceForge account, ...) might be too high
   * There is a user mailing list...
   * .. and now a google+ page
 
