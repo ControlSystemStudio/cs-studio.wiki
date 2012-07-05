@@ -26,7 +26,7 @@ release 3.2 is planned for 2012-Sept-30.
  * Extract 3rd party code from repository - Investigate 'Orbit' (Xihui)
 
  * Eclipse 4.2 - Try to use Eclipse 4.2 to build CSS with compat layer. (Kay)
-  * Looks like there is no Eclipse 3.8??
+  * Eclipse 3.8 is very much hidden: http://download.eclipse.org/eclipse/downloads/eclipse3x.html . Push seems to be towards 4.2
   * Running under 4.2 with the "compatibility" layer mostly works, except for code that uses 'internal' packages (e.g. BOY code for full screen/compact mode that modifies window).
   * Mixing 3.x and 4.2 is currently not possible
    * It's not really supported - http://www.vogella.com/articles/Eclipse4CompatibilityLayer/article.html
