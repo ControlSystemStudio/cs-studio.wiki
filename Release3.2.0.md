@@ -17,18 +17,18 @@ release 3.2 is planned for 2012-Sept-30.
    * Almost all API is "provisional"
    * Can't re-load workspace with contributed parts: https://bugs.eclipse.org/bugs/show_bug.cgi?id=382184
    * No support for online help, preference pages, ... as in Eclipse 3.x
-  * + (NSLSII) + (SNS)
+  * + (NSLSII) + (SNS) + (DESY)
 
  * GIT - Change repository from Mercurial to GIT. Initially, no rearrangement, just change repo to GIT because of better tooling in Eclipse. (Kunal)
-  * + (NSLSII) + (SNS)
+  * + (NSLSII) + (SNS) + (DESY)
 
  * Move issue tracker from source forge 'trac' to github 'issues'
   * Source forge trac is being discontinued; no good mylyn integration; was only used for BOY bugs anyway
-  * + (NSLSII) + (SNS)
+  * + (NSLSII) + (SNS) + (DESY)
 
  * Move wiki from source forge 'trac' to github wiki
   * Source forge trac is being discontinued; no good mylyn integration; was only used for BOY bugs anyway
-  * + (NSLSII) + (SNS)
+  * + (NSLSII) + (SNS) + (DESY)
 
  * Javadoc - Publish javadoc of 'core' sources. Maybe also of other selected sources. (Kay)
   * Ant file {{{build/javadoc.xml}}} lists plugins and their packages
@@ -49,6 +49,7 @@ release 3.2 is planned for 2012-Sept-30.
 == Core ==
 
  * Core Cleanup - Remove what was unbundled and can be removed as soon as no longer references. (Jan)
+        (until end of August)
 
  * Update platform.libs.epics with latest JCA/CAJ to support DBE_PROPERTY, patch for copying large arrays. (Gabriele)
   * Done, no arguments.
