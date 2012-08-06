@@ -2,6 +2,7 @@
 
 There are various tools available to do perform the conversion from Mercurial to Git however fast-export seems to have the best reviews.
 The procedure is as follows
+
 1. git clone git://repo.or.cz/fast-export.git
 Download the fast-export tool
 
