@@ -18,7 +18,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 #!html
 <a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/OPI_Editor_Perspective.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/OPI_Editor_Perspective.png" alt="Editing Environment" /></a>
 
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/Widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/Widgets.png" alt="Run Mode" /></a>
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/Widgets.png"><img height=300 src="http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/tip/applications/plugins/org.csstudio.opibuilder/html/img/BetterBOYExamples.png" alt="Run Mode" /></a>
 <a href="https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots">See more screenshots</a>
 }}}
 
@@ -40,7 +40,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
  * [https://sourceforge.net/apps/trac/cs-studio/wiki/BOYTest BOY Performance Test Report]
 
-== [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/f282a422082e/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html See All Updates] ==
+== [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/tip/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html See All Updates] ==
 
 
 == Download ==
