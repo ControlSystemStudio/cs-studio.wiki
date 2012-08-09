@@ -23,6 +23,12 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 }}}
 
 == News ==
+ * Following us on 
+{{{
+#!html
+<a href="https://plus.google.com/101349549663920375487/posts"><img src="https://ssl.gstatic.com/images/icons/gplus-32.png"/></a>
+}}}
+
  * 
 {{{
 #!html
