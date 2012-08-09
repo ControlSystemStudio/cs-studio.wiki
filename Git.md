@@ -5,3 +5,5 @@ Git (/ɡɪt/) is a distributed revision control and source code management (SCM)
 [http://wiki.eclipse.org/EGit/User_Guide] -- An Eclipse tool for using Git.
 
 [wiki:GitMigrationProcedure] -- Steps for the migration from hg to mercurial
+
+[wiki:Git History Cleanup] -- fixing the commit messages
