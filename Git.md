@@ -6,4 +6,4 @@ Git (/ɡɪt/) is a distributed revision control and source code management (SCM)
 
 [wiki:GitMigrationProcedure] -- Steps for the migration from hg to mercurial
 
-[wiki:Git History Cleanup] -- fixing the commit messages
+[wiki:GitHistoryCleanup] -- fixing the commit messages
