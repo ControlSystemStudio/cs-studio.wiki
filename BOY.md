@@ -63,7 +63,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 === Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/f282a422082e/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
+You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/tip/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
@@ -78,7 +78,14 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 == Mailing list ==
  * Have questions? Want to get update notification? Join [http://groups.google.com/group/css-boy?hl=en  BOY Group]!
 
-== Share your story ==
+== Sites/Projects using BOY ==
+ * Spallation Neutron Source (SNS)
+ * ITER
+ * Advanced Photon Source (APS)
+ * National Synchrotron Light Source II (NSLSII)
+ * Australian Square Kilometre Array Pathfinder (ASKAP)
+ * China Spallation Neutron Source (CSNS)
+ * And more...
 
 {{{
 #!html
