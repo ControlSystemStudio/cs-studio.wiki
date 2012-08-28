@@ -30,11 +30,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 <a href="https://plus.google.com/101349549663920375487/posts"><img src="https://ssl.gstatic.com/images/icons/gplus-32.png"/></a>
 }}}
 
- * 
-{{{
-#!html
-<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/webopi" style="font-size:150%">BOY goes web and mobile!</a>
-}}}
+ * [https://sourceforge.net/apps/trac/cs-studio/wiki/webopi BOY goes web and mobile!]
 
 
 {{{
