@@ -79,12 +79,12 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
  * Have questions? Want to get update notification? Join [http://groups.google.com/group/css-boy?hl=en  BOY Group]!
 
 == Sites/Projects using BOY ==
- * Spallation Neutron Source (SNS)
- * International Thermonuclear Experimental Reactor (ITER)
- * Advanced Photon Source (APS)
- * National Synchrotron Light Source II (NSLSII)
- * Australian Square Kilometre Array Pathfinder (ASKAP)
- * China Spallation Neutron Source (CSNS)
+ * Spallation Neutron Source ([http://neutrons.ornl.gov/facilities/SNS/ SNS])
+ * International Thermonuclear Experimental Reactor ([http://www.iter.org/ ITER])
+ * Advanced Photon Source ([http://www.aps.anl.gov/ APS])
+ * National Synchrotron Light Source II ([http://www.bnl.gov/ps/nsls2/about-NSLS-II.asp NSLSII])
+ * Australian Square Kilometre Array Pathfinder ([http://www.atnf.csiro.au/projects/askap/index.html ASKAP])
+ * China Spallation Neutron Source ([http://csns.ihep.ac.cn/english/index.htm CSNS])
  * And more...
 
 {{{
