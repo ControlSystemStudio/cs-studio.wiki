@@ -80,7 +80,7 @@ You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-st
 
 == Sites/Projects using BOY ==
  * Spallation Neutron Source (SNS)
- * ITER
+ * International Thermonuclear Experimental Reactor (ITER)
  * Advanced Photon Source (APS)
  * National Synchrotron Light Source II (NSLSII)
  * Australian Square Kilometre Array Pathfinder (ASKAP)
