@@ -55,10 +55,10 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 
 
 == Download == 
-[http://ics-web.sns.ornl.gov/css/updates/apps/WebOPI3.1.0.zip WebOPI 3.1.0]
+[http://ics-web.sns.ornl.gov/css/updates/apps/WebOPI3.1.2.zip WebOPI 3.1.2]
 
 == Documents ==
-[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/e22bb3b1180f/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
+[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/tip/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
 
 [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WebOPI_2012_EpicsMeeting.ppt Presentation at EPICS meeting 2012]
 [http://www.solidlineproducts.com/ ipad 2 keyboard]
