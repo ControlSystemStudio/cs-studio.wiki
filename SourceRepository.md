@@ -2,10 +2,14 @@
 
 [[PageOutline]]
 
+Since 2012, Sept. 7 the CSS sources are on github:
+ * https://github.com/ControlSystemStudio/cs-studio - Browse sources
+ * {{{git clone https://github.com/ControlSystemStudio/cs-studio.git}}} - Get copy of sources
+
 == Previous CVS Repository ==
 Originally, the CSS sources were in a CVS repository at DESY, see http://css.desy.de, "Developer's Corner", "Get User Account at DESY".
 
-== Mercurial Repository ==
+== Previous Mercurial Repository ==
 In July 2010, most CSS sources moved to a Mercurial repository on Source Forge.
 Use this URL to browse the Mercurial repositories:
 http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/
