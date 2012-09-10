@@ -16,7 +16,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 
 {{{
 #!html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/BOY_Editor.PNG"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/BOY_Editor.png" alt="Editing Environment" /></a>
+<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/BOY_Editor.PNG"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/BOY_Editor.PNG" alt="Editing Environment" /></a>
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/widgets.png" alt="Run Mode" /></a>
 <a href="https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots">See more screenshots</a>
