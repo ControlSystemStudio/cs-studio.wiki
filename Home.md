@@ -36,6 +36,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * [wiki:Products] -- How to create site-specific products
  * [wiki:AuthAndAuth Authentication and Authorization]
  * http://cs-studio.sourceforge.net/docbook/ - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
+  * https://ics-web.sns.ornl.gov/kasemir/CSS/Training - contains snapshot of the book if source forge link is blocked
  * [wiki:OrgCsstudioUiMenu org.csstudio.ui.menu] -- Defines the main CSS menu and popup
  * [http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core cs-studio-core] -- Developer mailing list archive
  
