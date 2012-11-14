@@ -1,9 +1,12 @@
 = Release 3.2: Cute Caribou =
 
 Based on planning meeting during EPICS @ SLAC, 23-27 April 2012,
-release 3.2 is planned for 2012-Sept-30.
+release 3.2 was planned for 2012-Sept-30, but other than the move to GIT
+we are slipping both the pvManager adoption and the ELog API update.
 
 == Overall Changes ==
+ * GIT - Change repository from Mercurial to GIT. Initially, no rearrangement, just change repo to GIT because of better tooling in Eclipse. (Kunal)
+  * '''Done'''
 
  * Try to use Eclipse 4.2 to build CSS with compat layer. (Kay)
   * Eclipse 4.2 is the current release, the only one where integrators can download a ".. for RCP..." package
@@ -18,9 +21,7 @@ release 3.2 is planned for 2012-Sept-30.
    * Can't re-load workspace with contributed parts: https://bugs.eclipse.org/bugs/show_bug.cgi?id=382184
    * No support for online help, preference pages, ... as in Eclipse 3.x
   * + (NSLSII) + (SNS) + (DESY)
-
- * GIT - Change repository from Mercurial to GIT. Initially, no rearrangement, just change repo to GIT because of better tooling in Eclipse. (Kunal)
-  * + (NSLSII) + (SNS) + (DESY)
+  * '''Ongoing:''' After adjusting dependencies to Eclipse plugins most runs but BOY code needs to be adapted.
 
  * Move issue tracker from source forge 'trac' to github 'issues'
   * Source forge trac is being discontinued; no good mylyn integration; was only used for BOY bugs anyway
@@ -34,7 +35,7 @@ release 3.2 is planned for 2012-Sept-30.
   * Ant file {{{build/javadoc.xml}}} lists plugins and their packages
   * Added several {{{package-info.java}}}    
   * Published to http://cs-studio.sourceforge.net/javadoc/ by BNL Hudson
-  * Done, no arguments.
+  * '''Done'''
 
  * User Wiki - Create section of Wiki more inviting to end users, facilitating collection of ideas. (Gabriele: Check permissions; Kay)
   * Wiki always started with "User Doc", now there's a "User Ideas" section
@@ -52,15 +53,15 @@ release 3.2 is planned for 2012-Sept-30.
         (until end of August)
 
  * Update platform.libs.epics with latest JCA/CAJ to support DBE_PROPERTY, patch for copying large arrays. (Gabriele)
-  * Done, no arguments.
+  * '''Done'''
 
 == Utils, Apps ==
 
  * Update Logbook API to support BNL/FRIB OLog (tags, ...). Add API for reading entries. Turn OLog viewer into generic Logbook viewer. (SNS; NSLSII)
-  * Ongoing.
+  * '''Ongoing'''
 
  * Extend {{{-shared_link}}} command-line option so that it allows specifying the /project/folder, plus allow multiple values separated by ',': {{{-shared_link /path/to/shared/displays=/CSS/SharedDisplays,/path/to/shared/plots=/OtherProject/SharedPlots}}}. No change when used without the {{{..=/Project/Folder}}}, basically defaulting to {{{...=/CSS/Share}}}. (SNS; KEK)
-   * Done, no arguments.
+   * '''Done'''
 
 == More Ideas, Longer Term Goals ==
 
