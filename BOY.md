@@ -23,7 +23,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 }}}
 
 == News ==
- * [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/tip/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html What's new]
+ * [http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/SNS/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html What's new]
  * Following us on 
 {{{
 #!html
