@@ -23,7 +23,7 @@ BOY is developed based on Java and Eclipse with the pluggable feature, which mea
 }}}
 
 == News ==
- * [http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/SNS/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html What's new]
+ * [http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html What's new]
  * Following us on 
 {{{
 #!html
@@ -58,7 +58,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 === Online Help ===
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio-3.1/raw-file/tip/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
+You can also read it from here: [http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/Contents.html BOY User Manual]
 
 [https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29 Help in Wiki]
 
