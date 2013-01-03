@@ -44,8 +44,10 @@ we are slipping both the pvManager adoption and the ELog API update.
   * .. and now a google+ page
 
  * Feature Build - Build many smaller features instead of just whole [wiki:Products]. Put features into P2 repo. (Gabriele; Kunal)
+  * '''Dropped from 3.2'''
 
  * Extract 3rd party code from repository - Investigate 'Orbit' (Xihui)
+  * '''Dropped from 3.2'''
 
 == Core ==
 
