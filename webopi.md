@@ -30,11 +30,11 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
     <div>
       <table border="0" style="margin-left:0px;margin-right:auto;">
         <tr>
-          <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/firefox.png" alt="Firefox 2+" style="padding: 0 10px" /></td>
-          <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/ie.png" alt="Internet Explorer 6+" style="padding: 0 10px" /></td>
-          <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/safari.png" alt="Safari 3+" style="padding: 0 10px" /></td>
-          <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/chrome.png" alt="Chrome 3+" style="padding: 0 10px" /></td>
-          <td style="text-align: center"><img src="http://www.eclipse.org/rap/images/about/opera.png" alt="Opera 9+" style="padding: 0 10px" /></td>
+          <td style="text-align: center"><img src="http://people.mozilla.com/~faaborg/files/shiretoko/firefoxIcon/firefox-128.png" alt="Firefox 2+" style="width: 100px" /></td>
+          <td style="text-align: center"><img src="http://upload.wikimedia.org/wikipedia/en/1/10/Internet_Explorer_7_Logo.png" alt="Internet Explorer 6+" style="width: 100px" /></td>
+          <td style="text-align: center"><img src="http://upload.wikimedia.org/wikipedia/en/6/61/Apple_Safari.png" alt="Safari 3+" style="width: 100px" /></td>
+          <td style="text-align: center"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Google_Chrome_icon_%282011%29.svg/200px-Google_Chrome_icon_%282011%29.svg.png" alt="Chrome 3+" style="width: 100px" /></td>
+          <td style="text-align: center"><img src="http://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Opera_O.svg/200px-Opera_O.svg.png" alt="Opera 9+" style="width: 100px" /></td>
         </tr>
         <tr>
           <td style="text-align: center">Firefox 2+</td>
@@ -55,10 +55,10 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 
 
 == Download == 
-[http://ics-web.sns.ornl.gov/css/updates/apps/WebOPI3.1.2.zip WebOPI 3.1.2]
+[http://ics-web.sns.ornl.gov/css/products.html WebOPI]
 
 == Documents ==
-[http://cs-studio.hg.sourceforge.net/hgweb/cs-studio/cs-studio/raw-file/tip/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
+[http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
 
 [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WebOPI_2012_EpicsMeeting.ppt Presentation at EPICS meeting 2012]
 
