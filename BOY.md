@@ -4,7 +4,7 @@
 == Introduction ==
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a graphical user interface which can display or write control system live data graphically.
 
-With BOY, one can develop an OPI visually in few minutes and start to run it immediately. On one hand, it has the simple idea to connect and read/write a Process Variable(PV, the data source): specify a PV name for the widget and then the widget will be automatically bound to the PV. On the other hand, each widget can attach rules or scripts(JavaScript or Jython) to it, in which one can configure to change widget properties dynamically or implement complicated algorithms.
+With BOY, one can develop an OPI visually in few minutes and start to run it immediately. On one hand, it has the simple idea to connect and read/write a Process Variable(PV, the data source): specify a PV name for the widget and then the widget will be automatically bound to the PV. On the other hand, each widget can attach rules or scripts(JavaScript or Jython), from which one can configure to change widget properties dynamically or implement complicated algorithms.
 
 The OPI Editor in BOY is a WYSIWYG (What You See Is What You Get) editor. It has most of the modern editing features which facilitate the OPI editing greatly, such as copy, paste, undo, redo, arrange multiple widgets, snap to grid or other widgets(geometry), ruler, guide, zoom in/out, change order, create group and so on.
 
