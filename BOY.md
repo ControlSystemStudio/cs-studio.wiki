@@ -10,7 +10,7 @@ The OPI Editor in BOY is a WYSIWYG (What You See Is What You Get) editor. It has
 
 The OPI Runtime can display the OPIs either in tabs, windows or views. It also provides navigation function as in a modern web browser, by which one can easily navigate OPIs forward or backward.
 
-The data communication layer is a separate layer which allows BOY connecting to various data sources seamlessly. Users can provide their own data source by extending an Eclipse extension point. Currently, it supports EPICS, local, simulated and system data sources. Potentially, it could support OPC, DDS, Tango and so on.
+The data communication layer is a separate layer which allows BOY connecting to various data sources seamlessly. Users can provide their own data source by extending an Eclipse extension point. Currently, it supports EPICS, local, simulated and system data sources. Potentially, it could support OPC, DDS, Tango or your own data source.
 
 BOY is a set of Eclipse plugins written in Java, which means it can be integrated in any Eclipse RCP application. It has been tested that BOY runs well on Windows, Unix and X OS platforms. 
 
