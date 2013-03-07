@@ -80,9 +80,11 @@ You can also read it from here: [http://htmlpreview.github.com/?https://github.c
 == Sites/Projects using BOY ==
  * Spallation Neutron Source ([http://neutrons.ornl.gov/facilities/SNS/ SNS])
  * International Thermonuclear Experimental Reactor ([http://www.iter.org/ ITER])
+ * Facility for Rare Isotope Beams ([http://www.frib.msu.edu/ FRIB])
  * Advanced Photon Source ([http://www.aps.anl.gov/ APS])
  * National Synchrotron Light Source II ([http://www.bnl.gov/ps/nsls2/about-NSLS-II.asp NSLSII])
  * Australian Square Kilometre Array Pathfinder ([http://www.atnf.csiro.au/projects/askap/index.html ASKAP])
+ * [http://pro.ganil-spiral2.eu/spiral2 SPIRAL2]
  * China Spallation Neutron Source ([http://csns.ihep.ac.cn/english/index.htm CSNS])
  * And more...
 
