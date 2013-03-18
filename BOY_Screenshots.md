@@ -20,3 +20,5 @@ Following are some screenshots for the OPI panels created in BOY.
 [[Image(BOY_Australia2.jpg)]]
 
 [[Image(BOY_Australia.jpg)]]
+
+[[Image(IMG_20120622_130842.jpg)]]
