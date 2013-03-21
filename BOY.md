@@ -55,7 +55,7 @@ BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/produ
 === Tutorials ===
  * [http://www.youtube.com/watch?v=UYeiHJ3lT-4 BOY Startup - Video on YouTube]
  * [http://www.youtube.com/watch?v=tuYr2x1fkaM Use Actions, Rules and Scripts - Video on YouTube]
- * [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/BOY_EpicsMeeting2012.ppt BOY Training at EPICS Meeting 2012]
+ * [http://ics-web.sns.ornl.gov/share/xihui/ihepTraining/BOY.pptx BOY Training Slides]
  * [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WritingWidgets_EpicsMeeting2012.ppt Writing BOY Widgets and Custom ScriptUtil]
  * [http://ics-web.sns.ornl.gov/kasemir/CSS/Training/ CSS Training]
 
