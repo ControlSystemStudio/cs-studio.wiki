@@ -49,6 +49,7 @@ BOY is a set of Eclipse plugins written in Java, which means it can be integrate
 == Download ==
 BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be the simplest version to get BOY work for you.
 
+ * [https://github.com/ControlSystemStudio/cs-studio Source code on Github]
 
 == Documents ==
 
