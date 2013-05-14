@@ -2,7 +2,7 @@
 [[PageOutline(2-3)]]
 
 == Introduction ==
-CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a control system GUI which can display or write control system live data graphically.
+CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a general GUI but with extra facilities to connect to your live data directly. CSS BOY allows building your OPI with drag and drop and connecting to your data instantly!
 
 With BOY, one can develop an OPI graphically in few minutes and start to run it immediately. On one hand, it has the simple idea to connect and read/write a Process Variable(PV, the data source): specify a PV name for the widget and then the widget will be automatically bound to the PV. On the other hand, each widget can attach rules or scripts(JavaScript or Jython), from which one can configure to change widget properties dynamically or implement complicated algorithms.
 
