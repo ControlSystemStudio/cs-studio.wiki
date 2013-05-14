@@ -4,7 +4,7 @@
 == Introduction ==
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a general GUI but with extra facilities to connect to your live data directly. 
 
-CSS BOY allows building your GUI with drag and drop and connecting to your data instantly! It also allows using !JavaScript or Jython to manipulate the GUI in a very similar way as using !JavaScript in HTML.
+CSS BOY allows building your GUI with drag and drop and connecting to your data instantly. It also allows using !JavaScript or Jython to manipulate the GUI in a very similar way as using !JavaScript in HTML.
 
 In BOY, the OPI Editor is a WYSIWYG (What You See Is What You Get) editor which allows you to create your GUI in a similar way of creating PPT. The OPI Runtime works in a similar way as modern web browsers. One can display the OPIs either in tabs, windows or views and navigate OPIs forward or backward. An OPI is a regular XML file that can be edited in OPI editor or text editor and run in OPI Runtime. No compilation is needed.
 
