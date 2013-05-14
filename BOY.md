@@ -2,18 +2,13 @@
 [[PageOutline(2-3)]]
 
 == Introduction ==
-CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a general GUI but with extra facilities to connect to your live data directly. CSS BOY allows building your OPI with drag and drop and connecting to your data instantly!
+CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a general GUI but with extra facilities to connect to your live data directly. CSS BOY allows building your GUI with drag and drop and connecting to your data instantly! It also allows using JavaScript or Jython to script the GUI in a very similar way as using JavaScript in HTML.
 
-With BOY, one can develop an OPI graphically in few minutes and start to run it immediately. On one hand, it has the simple idea to connect and read/write a Process Variable(PV, the data source): specify a PV name for the widget and then the widget will be automatically bound to the PV. On the other hand, each widget can attach rules or scripts(JavaScript or Jython), from which one can configure to change widget properties dynamically or implement complicated algorithms.
-
-The OPI Editor in BOY is a WYSIWYG (What You See Is What You Get) editor. It has most of the modern editing features which facilitate OPI editing greatly, such as copy, paste, undo, redo, arrange multiple widgets, snap to grid or other widgets(geometry), ruler, guide, zoom in/out, change order, create group and so on.
-
-The OPI Runtime can display the OPIs either in tabs, windows or views. It also provides navigation function as in a modern web browser, by which one can easily navigate OPIs forward or backward.
+In BOY, the OPI Editor is a WYSIWYG (What You See Is What You Get) editor which allows you to create your GUI in a similar way of creating PPT. The OPI Runtime can display the OPIs either in tabs, windows or views. It also provides navigation function as in a modern web browser, by which one can easily navigate OPIs forward or backward.
 
 The data communication layer is a separate layer which allows BOY connecting to various data sources seamlessly. Users can provide their own data source by extending an Eclipse extension point. Currently, it supports EPICS, local, simulated and system data sources. Potentially, it could support OPC, DDS, Tango or your own data source.
 
 BOY is a set of Eclipse plugins written in Java, which means it can be integrated in any Eclipse RCP application. It has been tested that BOY runs well on Windows, Unix and X OS platforms. 
-
 
 
 {{{
