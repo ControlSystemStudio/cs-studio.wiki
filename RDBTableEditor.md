@@ -1,4 +1,4 @@
-= RDB Table Editor =
+# RDB Table Editor
 
 .. is a simple tabular editor for data in a Relational Database (RDB) like Oracle or MySQL. 
 
