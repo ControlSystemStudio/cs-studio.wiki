@@ -1,24 +1,24 @@
- = Screenshot =
+ # Screenshot
 
-Copy view to buffer[[BR]]
-Copy from buffer to view[[BR]]
-Send view via e-Mail[[BR]]
-Send view to e-Logbook[[BR]]
-[[BR]]
+Copy view to buffer(XXX macro: "BR")
+Copy from buffer to view(XXX macro: "BR")
+Send view via e-Mail(XXX macro: "BR")
+Send view to e-Logbook(XXX macro: "BR")
+(XXX macro: "BR")
 Once activated:
- * select view
- * select window
- * select screen
+* select view
+* select window
+* select screen
 
 
 Activation: 
- * Activate from any view by <CTRL+Alt+S> (important for detached views) 
- * Screenshot Menu in SDS Graphics 
- * Icon in CSS Menu 
+* Activate from any view by <CTRL+Alt+S> (important for detached views) 
+* Screenshot Menu in SDS Graphics 
+* Icon in CSS Menu 
 
 
 [[Image(Screenshot1.jpg)]]
 
 Send e-Mail:
 
-[[Image(Screenshot-sendAsMail.JPG)]]
+[[Image(Screenshot-send[[AsMail]].JPG)]]
