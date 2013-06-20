@@ -1,4 +1,4 @@
-= DESY specific =
+# DESY specific
 
 List of features and plugins specific to DESY products
  
