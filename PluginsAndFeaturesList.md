@@ -10,6 +10,7 @@ List of plugins and features to be included in the migration from CVS to mercuri
       * [[plugins|applicationPlugins]]
       * [[features|applicationFeature]]
    * products
-      * [[      * [wiki:SNS|nsls2]]]
-      * [wiki:DESY]
+      * [[SNS]]
+      * [[nsls2]]
+      * [[DESY]]
    * build
