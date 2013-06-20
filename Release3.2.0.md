@@ -14,7 +14,7 @@ we are slipping both the pvManager adoption and the ELog API update.
   * Can move all parts around, no edit-vs-view, can remove run-in-view and run-in-shell code.
   * Eclipse 3.8 exists but is very much hidden: http://download.eclipse.org/eclipse/downloads/eclipse3x.html . Push seems to be towards 4.2
   * Mixing 3.x and 4.2 is currently not possible
-   * It's not really supported - http://www.vogella.com/articles/Eclipse4[[CompatibilityLayer]]/article.html
+   * It's not really supported - http://www.vogella.com/articles/Eclipse4CompatibilityLayer/article.html
    * Can't add E4-type contributions to RCP that's using the compatibility layer: https://bugs.eclipse.org/bugs/show_bug.cgi?id=376486
   * Creating a pure E4 app that compares to E3 is not really possible, either
    * Almost all API is "provisional"
