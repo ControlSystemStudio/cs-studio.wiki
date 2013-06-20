@@ -25,7 +25,7 @@ This table lists the content of several such products which are available from C
 . |**Settings for DESY** *Setup for DESY Kerberos, LDAP, JMS etc.* |    - |    - |    - |[[images/check.jpg]] |   - 
 **Login / Authorization** | **LDAP Authentication and Authorization** *Login support for alarm GUI and SDS* |      - |    - | [[images/check.jpg]] |  - |    - 
 . |**Kerberos + LDAP Authentication and Authorization]** *Login support ...* |  - |  - |  - | [[images/check.jpg]] |    - 
-**Basic Eclipse Tools** | **CVS Support** *Access to CVS repository from within CSS.* |    - |    [[images/check.jpg]] | [[images/checkopt.jpg]] | [[images/check.jpg]] | - 
+**Basic Eclipse Tools** | **CVS Support** *Access to CVS repository from within CSS.* |    - |    [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] | - 
 **Data / Archive Access** | **LiveDataSupport** *Access to control system data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
 . | **DAL Support** *Access to control system data* | -| -| -| [[images/check.jpg]] | [[images/check.jpg]]
 **Display Tools** | **Display Studio (SDS)** *Operator Panel Editor* |    - |    - |    - | [[images/check.jpg]] | [[images/check.jpg]] |
