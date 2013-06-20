@@ -1,4 +1,4 @@
-= EPICS PV Tree =
+# EPICS PV Tree
 
 This tool displays a Process Variable's value and the value of its inputs.
 
