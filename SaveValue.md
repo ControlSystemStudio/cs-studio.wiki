@@ -6,17 +6,16 @@ The file gets written to the IOC during reboot.
 
 Activate the saveValue plugin from a SDS text input widget(XXX macro: "BR")
 
-[[/[[SaveValue1]].png]]
+[[SaveValue/SaveValue1.png]]
 
 Confirm to save the value.
 The plugin will detect the corresponding IOC from the LDAP server.
 This will make sure that the channel/ value pair gets written to the correct IOC reboot file.(XXX macro: "BR")
 
-[[/[[SaveValue2]].png]]
+[[SaveValue/SaveValue2.png]]
 
 
 Another plugin opens a view to display the current settings in the saveValue file (for the corresponding IOC)(XXX macro: "BR")
 
-[[/[[SaveValue3]].png]]
-
+[[SaveValue/SaveValue3.png]]
 
