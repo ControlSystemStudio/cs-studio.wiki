@@ -37,7 +37,7 @@ This table lists the content of several such products which are available from C
 . | **Archive Table** | -| -| -| [[images/check.jpg]] | - 
 . | **BEAST GUI** *User Interface of the Best Ever Alarm System Toolkit* |  - | - | [[images/check.jpg]] | - | - 
 . | **AMS GUI** *GUI for DESY alarm management system* | - | - | - | [[images/check.jpg]] |  - 
-**Diagnostic Tools** | **Inspect live PVs** |  [[images/check.jpg]] | [[images/check.jpg]] |    [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]**
+**Diagnostic Tools** | **Inspect live PVs** |  [[images/check.jpg]] | [[images/check.jpg]] |    [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
 . | **EPICS PV Tree** *Display a PV's input link hierarchy* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
 . | **System Monitor** *Memory usage info* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | -
 . | **Save Value** *Saving current settings for next IOC reboot* |  - | - | - | [[images/check.jpg]] | -
@@ -46,7 +46,7 @@ This table lists the content of several such products which are available from C
 **Configuration** | **I/O-Configurator Tool** *DESY Profibus Config Tool* | - | - | - | [[images/check.jpg]] | -
 . | **DCT** *DESY Database Creation Tool* |  - |  - |  - | [[images/check.jpg]] | [[images/check.jpg]]
 **Utilities** | **Post Analyzer** *Basic fitting and correlation of Data Browser data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | -
-. | **Therapist** *How do you feel about that?* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] | [[images/check.jpg]] |  - 
+. | **Therapist** *How do you feel about that?* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] |  - 
 . | **PV Utility** *Map Devices and IOCs to PVs* | - | [[images/check.jpg]] |[[images/check.jpg]] | - | -
 . | **Rack Utility** *Locate devices in racks* | - |[[images/check.jpg]] | [[images/check.jpg]] | - | - 
 . | **PV Fields** *View EPICS record info for PVs* | - | [[images/check.jpg]] | [[images/check.jpg]] | - | -
