@@ -1,9 +1,10 @@
 # Documentation and Bug Tracking
 
-[[images/css-splash-web.jpg]] **These pages contain user and developer documentation.**
- 
-*To edit these pages, request a Source Forge account''
-''and give the username to any of the project admins.*
+[[images/css-splash-web.jpg]] 
+
+**These pages contain user and developer documentation.**
+*To edit these pages, request a Source Forge account and give the username to any of the project admins.*
+
 
 ## [[Are you a user or a developer? Take the Quiz!|Quiz]]
 Do you need Eclipse? Do you need to know Java? Find out!
