@@ -26,42 +26,25 @@ This table lists the content of several such products which are available from C
 **Login / Authorization** | **LDAP Authentication and Authorization** *Login support for alarm GUI and SDS* |      - |    - | [[images/check.jpg]] |  - |    - 
 . |**Kerberos + LDAP Authentication and Authorization]** *Login support ...* |  - |  - |  - | [[images/check.jpg]] |    - 
 **Basic Eclipse Tools** | **CVS Support** *Access to CVS repository from within CSS.* |    - |    [[images/check.jpg]] | [[images/checkopt.jpg]] | [[images/check.jpg]] | - 
-
-||**Data / Archive Access*'||'''[[LiveDataSupport]]** 
- ''Access to control system data* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||
-||||DAL Support 
- *Access to control system data* ||-||-||-||[[||[[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]]
-
-||**Display Tools*'||'''[[Display Studio (SDS)]** 
- ''Operator Panel Editor* ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|Synoptic]] ||
-||||**[[Best OPI Yet (BOY)]** 
- *Operator Panel Editor* || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]|BOY]] ||    - ||
-||||**[[ADL 2 SDS Converter]**||-||-||-||[[Image(wiki:images:check.jpg)]|ADL2SDS]] || - ||
-||||**[[ADL 2 BOY Converter]**||[[Image(wiki:images:check.jpg)]|adl2boy]]||-||-||- || - ||
-
-||**Alarm Tools*'||'*[[Alarm Table]**||-||-||-||[[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|AlarmTable]] ||
-||||**[[Alarm Tree]**||-||-||-|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|AlarmTable]] ||
-||||**Archive Table**||-||-||-||[[Image(wiki:images:check.jpg)]] || - ||
-||||**[[GUI** 
- *User Interface of the Best Ever Alarm System Toolkit* ||     - ||    - || [[Image(wiki:images:check.jpg)]|BEAST]]] ||    - ||    - ||
-||||**AMS GUI** 
- *GUI for DESY alarm management system* ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
-
-||**Diagnostic Tools*'||'''[[
- ''Inspect live PVs* ||  [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] ||    [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|Probe]**]] ||
-||||**[[EPICS PV Tree]** 
- *Display a PV's input link hierarchy* || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|EPICSPVTree]] ||
-||||**System Monitor** 
- *Memory usage info* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] || - ||
-||||**[[Save Value]**
-Saving current settings for next IOC reboot||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]|SaveValue]] ||    - ||
-||||**[[ICS/IOC Monitor]**||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]|Ics[[IocMonitor]]]] ||    - ||
-||||**[[    - ||    - ||    - || [[Image(wiki:images:check.jpg)]|caSnooper]**||]] ||    - ||
-
-||**Configuration*'||'''I/O-Configurator Tool** 
- ''DESY Profibus Config Tool* ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
-||||**[[DCT]** 
- *DESY Database Creation Tool* ||     - ||    - ||    - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|DctPerspective]] ||
+**Data / Archive Access** | **LiveDataSupport** *Access to control system data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
+. | **DAL Support** *Access to control system data* | -| -| -| [[images/check.jpg]] | [[images/check.jpg]]
+**Display Tools** | **Display Studio (SDS)** *Operator Panel Editor* |    - |    - |    - | [[images/check.jpg]] | [[images/check.jpg]] |
+. | **Best OPI Yet (BOY)** *Operator Panel Editor* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] |    - 
+. | **ADL 2 SDS Converter** | -| -| -| [[images/check.jpg]] | - 
+. | **ADL 2 BOY Converter** | [[images/check.jpg]] | - |- |- | -
+**Alarm Tools** | **Alarm Table** | - |- |- |[[images/check.jpg]] | [[images/check.jpg]]
+. | **Alarm Tree** | -| -| -| [[images/check.jpg]] | [[images/check.jpg]] 
+. | **Archive Table** | -| -| -| [[images/check.jpg]] | - 
+. | **GUI** *User Interface of the Best Ever Alarm System Toolkit* |  - | - | [[images/check.jpg]] | - | - 
+. | **AMS GUI** *GUI for DESY alarm management system* | - | - | - | [[images/check.jpg]] |  - 
+**Diagnostic Tools** | **Inspect live PVs** |  [[images/check.jpg]] | [[images/check.jpg]] |    [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]**
+. | **EPICS PV Tree** *Display a PV's input link hierarchy* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
+. | **System Monitor** *Memory usage info* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | -
+. | **Save Value** *Saving current settings for next IOC reboot* |  - | - | - | [[images/check.jpg]] | -
+. | **ICS/IOC Monitor** | - | - | - | [[images/check.jpg]] |   - 
+. | **caSnooper** |  - | - | - | [[images/check.jpg]]| - 
+**Configuration** | **I/O-Configurator Tool** *DESY Profibus Config Tool* | - | - | - | [[images/check.jpg]] | -
+. | **DCT** *DESY Database Creation Tool* |  - |  - |  - | [[images/check.jpg]] | [[images/check.jpg]]
 
 
 ||**Utilities *'||'''Post Analyzer** 
