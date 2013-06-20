@@ -17,8 +17,8 @@ Activation:
 * Icon in CSS Menu 
 
 
-[[Image(Screenshot1.jpg)]]
+[[Screenshot/Screenshot1.jpg]]
 
 Send e-Mail:
 
-[[Image(Screenshot-send[[AsMail]].JPG)]]
+[[Screenshot/Screenshot-sendAsMail.JPG]]
