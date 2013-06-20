@@ -13,12 +13,12 @@ Following are some screenshots for the OPI panels created in BOY.
 [[Image(https://lh4.googleusercontent.com/--MlFXhEEgIA/Tzr[[Rd9lEji]]I/AAAAAAAAAI4/23QMxvY[[U6Lc]]/s1080/ITER_5.gif)]]
 
 
-[[/SNS_CCR.png]]
+[[BOY_Screenshots/SNS_CCR.png]]
 
-[[/SNS_Timing_Test.png]]
+[[BOY_Screenshots/SNS_Timing_Test.png]]
 
-[[Image(BOY_Australia2.jpg)]]
+[[BOY_Screenshots/BOY_Australia2.jpg]]
 
-[[Image(BOY_Australia.jpg)]]
+[[BOY_Screenshots/BOY_Australia.jpg]]
 
-[[Image(IMG_20120622_130842.jpg)]]
+[[BOY_Screenshots/IMG_20120622_130842.jpg]]
