@@ -1,7 +1,7 @@
-= Release 3.1.0 (?) =
+# Release 3.1.0 (?)
 
 
-== Plugins ==
+## Plugins
 
 This is the list of proposed plugins for core. The Maintainer is the person responsible for making a plan for the release, organize the different contributions and will be the one that decides when the plugin is ready for release (no new features from that point, stable enough). Reviewer should be some other person that validates the plugin (it works for him too, the API is not useless and not intelligible). Contributors are people that believe have elements to be included in that plug-in, want to take care of some aspect or simply want to "help" (up to the maintainer to do the coordination).
 
@@ -23,7 +23,7 @@ This is the list of proposed plugins for core. The Maintainer is the person resp
 ||org.csstudio.utility.pv        ||                 ||                               ||  ||   ||   ||
 ||org.csstudio.utility.pvmanager ||                 ||                               ||  ||   ||   ||
 ||org.csstudio.workspace         ||                 ||                               ||  ||   ||   ||
-== Motions ==
+## Motions
 
 Motion 1: Release date is 1/31/2012 (Feature freeze 12/31/2011)
 
