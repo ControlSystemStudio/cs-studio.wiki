@@ -2,7 +2,7 @@
 
 This plugin register the proper extensions to create the CSS Menu.
 
-[[/CSSMenu.png]]
+[[OrgCsstudioUiMenu/CSSMenu.png]]
 
 ## CSS Main Menu
 
