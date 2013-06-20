@@ -20,4 +20,4 @@ With an RDB setup, data access for customized reports is trivial, and the state 
 
 ## More
 * https://ics-web.sns.ornl.gov/css/devel.html#archiver
-* Manual of the new [wiki:RDB[[ArchiveEngine]]]
+* Manual of the new [[RDBArchiveEngine]]
