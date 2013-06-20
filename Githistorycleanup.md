@@ -98,4 +98,4 @@ List of git authors from existing commit messages. The list consists of the numb
 
 If you see your name/email in the list and wish to change please edit to the history script.
 
-[[Githistorycleanup/fix-history]]
+[fix-history](Githistorycleanup/fix-history)
