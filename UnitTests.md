@@ -52,7 +52,8 @@ Once a properly functioning test environment has been established, the hg push p
     * green - pushing your changesets and unlocking the repo
     * red - unlocking the repo and start debugging the failing tests 
 
-Whether such an ideal pushing routine is possible with our number of developers has yet to be found out - push wars might probably occur as the tests run for quite a while. (XXX macro: "BR")
+Whether such an ideal pushing routine is possible with our number of developers has yet to be found out - push wars might probably occur as the tests run for quite a while. 
+
 Possible ways to easen the trouble of push/commit wars are 'push queues' in which you reserve your place to commit and wait for your turn (or negotiate your place in the queue with somebody else). Or having a DVS after all, any site or group collects their changesets locally before the push, reducing the number of pushes to the sourceforge repo.
 
 ## A first setup in `org.csstudio.testsuite`
@@ -117,7 +118,8 @@ If you'd like to improve/change the code, please do so and then inform all poten
 
 ### How does the plugin including the tests know which of the test configuration files shall be loaded?
 Go to the Eclipse menu, Windows->Preferences->Java->Installed JREs.
-Choose any installed JRE and edit the jvm args to contain:(XXX macro: "BR")
+Choose any installed JRE and edit the jvm args to contain:
+
 `-[[DsiteId]]=DESY` or `-[[DsiteId]]=SNS` or `-[[DsiteId]]=ITER` or `-[[DsiteId]]=[[WhatEver]]`
 
 The valid values for this siteId parameter can be found in org.csstudio.platform.test.SiteKey. There a configuration file prefix is defined for any site: 

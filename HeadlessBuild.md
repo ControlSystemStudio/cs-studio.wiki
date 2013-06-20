@@ -5,17 +5,26 @@ The CSS-NSLSII build process utilizes this infrastructure to build the CSS-NSLSI
 ***The [[BuildDirectory]] setup***
 
      The buildDirectory follows the prescribed architecture 
-     [[BuildDirectory]]/(XXX macro: "BR")
-          features/(XXX macro: "BR")
-          plugins/(XXX macro: "BR")
-          build.properties(XXX macro: "BR")
-          category.xml(XXX macro: "BR")
-     The features and plugin directories are populated with all the plugins and features required by the product being built from the repository.(XXX macro: "BR")
-     The build.properties file is imported from the product directory of the product being built.(XXX macro: "BR")
-     The category.xml files describes the various categories and the features they contain, for the p2 repository.(XXX macro: "BR")
+     [[BuildDirectory]]/
+
+          features/
+
+          plugins/
+
+          build.properties
+
+          category.xml
+
+     The features and plugin directories are populated with all the plugins and features required by the product being built from the repository.
+
+     The build.properties file is imported from the product directory of the product being built.
+
+     The category.xml files describes the various categories and the features they contain, for the p2 repository.
+
 ***The setting up of the Target***
 
-     The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.(XXX macro: "BR")
+     The build.sh sets up the build target, by downloading the eclipse RCP and the delta pack.
+
 ***Performing the build***
 
      The build is performed using the default productbuild.xml provided by the pde build plugin.

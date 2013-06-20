@@ -1,10 +1,15 @@
  # Screenshot
 
-Copy view to buffer(XXX macro: "BR")
-Copy from buffer to view(XXX macro: "BR")
-Send view via e-Mail(XXX macro: "BR")
-Send view to e-Logbook(XXX macro: "BR")
-(XXX macro: "BR")
+Copy view to buffer
+
+Copy from buffer to view
+
+Send view via e-Mail
+
+Send view to e-Logbook
+
+
+
 Once activated:
 * select view
 * select window

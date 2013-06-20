@@ -13,28 +13,43 @@ I think effort can be minimized and BOY usability maximized by creating a generi
 ## Graphical Appearance
 
 From a user perspective, I would like to see such a box like this:
-**Right hand side**: *Input PVs* selector.(XXX macro: "BR")
+**Right hand side**: *Input PVs* selector.
+
 Similar to the right hand side of the "Attach Scripts" box. Each PV gets assigned an uppercase letter.
-**Left hand side**: *Rules* selector.(XXX macro: "BR")
-Top: "Default Value: " <value_selector>(XXX macro: "BR")
-Then a table similar to the right hand side (with "Add", "Remove", "Up", "Down" buttons).(XXX macro: "BR")
-Left column: "Expression" (text field), right column "Value" (<value_selector>).(XXX macro: "BR")
+**Left hand side**: *Rules* selector.
+
+Top: "Default Value: " <value_selector>
+
+Then a table similar to the right hand side (with "Add", "Remove", "Up", "Down" buttons).
+
+Left column: "Expression" (text field), right column "Value" (<value_selector>).
+
 Each expression is a Java expression, the uppercase letters of the PVs can be used as variables. The value will be used if the expression is true.
-**Bottom**: *Save/Load/Edit'' - ''OK/Cancel*(XXX macro: "BR")
-Save/Load/Edit buttons to enable file based rules.(XXX macro: "BR")
-"Save" saves to a file, then makes the tables read/only (greyed out). In this state the rules file will be used for this widget.(XXX macro: "BR")
-"Edit" removes the link to the rules file (thus making the rules local), and activates the rules tables for editing.(XXX macro: "BR")
-"Load" reads in a rules file, leaving the tables read/only.(XXX macro: "BR")
+**Bottom**: *Save/Load/Edit'' - ''OK/Cancel*
+
+Save/Load/Edit buttons to enable file based rules.
+
+"Save" saves to a file, then makes the tables read/only (greyed out). In this state the rules file will be used for this widget.
+
+"Edit" removes the link to the rules file (thus making the rules local), and activates the rules tables for editing.
+
+"Load" reads in a rules file, leaving the tables read/only.
+
 OK/Cancel are obvious.
-**<value_selector>**:(XXX macro: "BR")
-Whatever is necessary to select a value for the property.(XXX macro: "BR")
-Color: Color field with a button to open the color picker.(XXX macro: "BR")
-Visibility, Enable: Check box.(XXX macro: "BR")
+**<value_selector>**:
+
+Whatever is necessary to select a value for the property.
+
+Color: Color field with a button to open the color picker.
+
+Visibility, Enable: Check box.
+
 Linked Container opi selection: File name plus browse button that opens a file picker.
 
 ## Runtime Behavior
 
-The lines are evaluated in order, the first match gets executed and the value configured with it is set.(XXX macro: "BR")
+The lines are evaluated in order, the first match gets executed and the value configured with it is set.
+
 (So that the table works like a large *if'' - ''else if'' - ''else if* - ... block.)
 
 ## Implementation Idea

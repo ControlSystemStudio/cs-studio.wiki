@@ -107,7 +107,8 @@ Motion 22.6: Use Bundle-Description for the info field. This way we parse one th
 
 Motion 23: investigate how to include/run the unit tests as part of the build (BNL/DESY both proposed something similar). *Accepted*
 
-Motion 23.5: Move test code in fragments (e.g. plugin org.csstudio.pvmanager and fragment org.csstudio.pvmanager.test). We get rid of test code and the mock-libs in CSS products. *Accepted*(XXX macro: "BR")
+Motion 23.5: Move test code in fragments (e.g. plugin org.csstudio.pvmanager and fragment org.csstudio.pvmanager.test). We get rid of test code and the mock-libs in CSS products. *Accepted*
+
 *(Modified: Move test code into its own source tree. Use separate fragment if test code requires other plugins or libraries beyond junit)*
 
 

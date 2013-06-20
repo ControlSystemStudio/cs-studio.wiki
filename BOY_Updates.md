@@ -50,7 +50,8 @@ BOY Version 1.1.0
     --launcher.defaultAction 
     openFile
 
-  Note1: For Linux GTK, ":" is not allowed in macros. Instead using `[\58]`.(XXX macro: "BR")
+  Note1: For Linux GTK, ":" is not allowed in macros. Instead using `[\58]`.
+
   Note2: To make this command line work for Linux machine, you may need to add follow lines to your css.ini which is under your CSS directory (this line should be added before `-vmargs`):
 
     -vm 
