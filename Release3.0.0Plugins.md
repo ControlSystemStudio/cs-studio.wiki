@@ -1,10 +1,10 @@
-= Release 3.0.0 Plugin Usage =
+# Release 3.0.0 Plugin Usage
 
 Based on 2011-July-8 download of products from web sites, then parsing their plugins subdirs,
 excluding non-CSS plugins like org.eclipse, org.apache, ...
 
 
-||'''Plugin'''||'''DESY'''||'''KEK'''||'''NSLS2'''||'''SNS'''||
+||**Plugin*'||'''DESY'''||'''KEK'''||'''NSLS2'''||'*SNS**||
 ||de.desy.language.editor.core||DESY|| || || ||
 ||de.desy.language.editor.details||DESY|| || || ||
 ||de.desy.language.editor.ui||DESY|| || || ||
@@ -52,7 +52,7 @@ excluding non-CSS plugins like org.eclipse, org.apache, ...
 ||org.csstudio.config.authorizeid||DESY|| || || ||
 ||org.csstudio.config.ioconfig.model||DESY|| || || ||
 ||org.csstudio.config.ioconfig.view||DESY|| || || ||
-||org.csstudio.config.kryoNameBrowser||DESY|| || || ||
+||org.csstudio.config.kryo[[NameBrowser]]||DESY|| || || ||
 ||org.csstudio.config.savevalue.service||DESY|| || || ||
 ||org.csstudio.config.savevalue.ui||DESY|| || || ||
 ||org.csstudio.csdata|| ||KEK|| NSLS2 ||SNS||
@@ -66,7 +66,7 @@ excluding non-CSS plugins like org.eclipse, org.apache, ...
 ||org.csstudio.debugging.jmsmonitor|| ||KEK|| ||SNS||
 ||org.csstudio.debugging.rdbshell|| ||KEK|| ||SNS||
 ||org.csstudio.desy.product||DESY|| || || ||
-||org.csstudio.diag.IOCremoteManagement||DESY|| || || ||
+||org.csstudio.diag.IO[[CremoteManagement]]||DESY|| || || ||
 ||org.csstudio.diag.diles||DESY|| || || ||
 ||org.csstudio.diag.epics.pvtree||DESY||KEK||NSLS2||SNS||
 ||org.csstudio.diag.epics.pvtree.intro||DESY|| || || ||
@@ -194,7 +194,7 @@ excluding non-CSS plugins like org.eclipse, org.apache, ...
 ||org.csstudio.utility.IOC-Socket-Communication||DESY|| || || ||
 ||org.csstudio.utility.adlConverter||DESY|| || || ||
 ||org.csstudio.utility.adlParser|| ||KEK||NSLS2||SNS||
-||org.csstudio.utility.caSnooperUi||DESY|| || || ||
+||org.csstudio.utility.ca[[SnooperUi]]||DESY|| || || ||
 ||org.csstudio.utility.channel|| || ||NSLS2|| ||
 ||org.csstudio.utility.channelfinder|| || ||NSLS2|| ||
 ||org.csstudio.utility.channelfinder.ui|| || ||NSLS2|| ||
@@ -203,14 +203,14 @@ excluding non-CSS plugins like org.eclipse, org.apache, ...
 ||org.csstudio.utility.documentService||DESY|| || || ||
 ||org.csstudio.utility.documentViewer||DESY|| || || ||
 ||org.csstudio.utility.eliza|| ||KEK|| ||SNS||
-||org.csstudio.utility.epicsDataBaseCompare||DESY|| || || ||
+||org.csstudio.utility.epics[[DataBaseCompare]]||DESY|| || || ||
 ||org.csstudio.utility.httpd||DESY||KEK|| ||SNS||
-||org.csstudio.utility.ldap.nameSpaceBrowser||DESY|| || || ||
+||org.csstudio.utility.ldap.name[[SpaceBrowser]]||DESY|| || || ||
 ||org.csstudio.utility.ldap.service||DESY|| || || ||
 ||org.csstudio.utility.ldap.service.impl||DESY|| || || ||
 ||org.csstudio.utility.ldap.ui||DESY|| || || ||
-||org.csstudio.utility.nameSpaceBrowser||DESY|| || || ||
-||org.csstudio.utility.nameSpaceSearch||DESY|| || || ||
+||org.csstudio.utility.name[[SpaceBrowser]]||DESY|| || || ||
+||org.csstudio.utility.name[[SpaceSearch]]||DESY|| || || ||
 ||org.csstudio.utility.namespace.utility||DESY|| || || ||
 ||org.csstudio.utility.product|| ||KEK|| ||SNS||
 ||org.csstudio.utility.pv||DESY||KEK||NSLS2||SNS||
