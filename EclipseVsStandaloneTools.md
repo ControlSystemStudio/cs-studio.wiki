@@ -44,7 +44,7 @@ to all the options you see in a CSS menu bar.
 
 ## How do I create the Product that I want?
 
-See [wiki:[[EclipseAnd]]CSS] for an explanation of terms and some pointers.
+See [[EclipseAndCSS]] for an explanation of terms and some pointers.
 
 ## Can I create something closer to the old standalone tools? How?
 
