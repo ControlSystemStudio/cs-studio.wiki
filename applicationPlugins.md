@@ -1,169 +1,169 @@
-= Application Plugins =
+# Application Plugins
 
 List of application plugins.
 
- 1. org.csstudio.alarm.beast
- 1. org.csstudio.alarm.beast.annunciator
- 1. org.csstudio.alarm.beast.configtool
- 1. org.csstudio.alarm.beast.msghist
- 1. org.csstudio.alarm.beast.server
- 1. org.csstudio.alarm.beast.ui
- 1. org.csstudio.alarm.beast.ui.alarmtable
- 1. org.csstudio.alarm.beast.ui.alarmtree
- 1. org.csstudio.alarm.dal2jms
- 1. org.csstudio.alarm.dbaccess
- 1. org.csstudio.alarm.jms2ora
- 1. org.csstudio.alarm.service
- 1. org.csstudio.alarm.table
- 1. org.csstudio.alarm.treeView
- 1. org.csstudio.ams.MessageMinder
- 1. org.csstudio.ams.alarmchainmanager
- 1. org.csstudio.ams.connector.email
- 1. org.csstudio.ams.connector.jms
- 1. org.csstudio.ams.connector.sms
- 1. org.csstudio.ams.connector.voicemail
- 1. org.csstudio.ams.distributor
- 1. org.csstudio.ams.filterManager
- 1. org.csstudio.ams.monitor
- 1. org.csstudio.ams.remotetool
- 1. org.csstudio.ams.systemmonitor
- 1. org.csstudio.ams
- 1. org.csstudio.apputil
- 1. org.csstudio.apputil.ui
- 1. org.csstudio.archive
- 1. org.csstudio.archive.channelarchiver
- 1. org.csstudio.archive.archiveRecord
- 1. org.csstudio.archive.desy
- 1. org.csstudio.archive.engine
- 1. org.csstudio.archive.rdb
- 1. org.csstudio.archive.rdbclient
- 1. org.csstudio.archivereader
- 1. org.csstudio.archivereader.channelarchiver
- 1. org.csstudio.archivereader.rdb
- 1. org.csstudio.config.authorizeid
- 1. org.csstudio.config.ioconfig.model
- 1. org.csstudio.config.ioconfig.view
- 1. org.csstudio.config.kryoNameBrowser
- 1. org.csstudio.config.savevalue.rmiserver
- 1. org.csstudio.config.savevalue.service
- 1. org.csstudio.config.savevalue.ui
- 1. org.csstudio.dct.desy
- 1. org.csstudio.dct.treemodelexporter
- 1. org.csstudio.dct.ui
- 1. org.csstudio.dct
- 1. org.csstudio.debugging.jmsmonitor
- 1. org.csstudio.debugging.rdbshell
- 1. org.csstudio.desy.config
- 1. org.csstudio.diag.epics.pvtree
- 1. org.csstudio.diag.probe
- 1. org.csstudio.diag.IOCremoteManagement
- 1. org.csstudio.diag.diles
- 1. org.csstudio.diag.epics.pvtree
- 1. org.csstudio.diag.icsiocmonitor.service
- 1. org.csstudio.diag.icsiocmonitor.ui
- 1. org.csstudio.diag.interconnectionServer
- 1. org.csstudio.diag.postanalyser
- 1. org.csstudio.diag.probe
- 1. org.csstudio.diag.rmtcontrol
- 1. org.csstudio.diag.snlDebugger
- 1. org.csstudio.display.pace
- 1. org.csstudio.display.pvtable
- 1. org.csstudio.display.rdbtable
- 1. org.csstudio.email
- 1. org.csstudio.email.ui
- 1. org.csstudio.logbook
- 1. org.csstudio.logbook.ui
- 1. org.csstudio.management.remotecommands
- 1. org.csstudio.management.xmpplogindialog
- 1. org.csstudio.nams.application.department.decision
- 1. org.csstudio.nams.application.department.distribution
- 1. org.csstudio.nams.common.activatorUtils
- 1. org.csstudio.nams.common.messages
- 1. org.csstudio.nams.common.regelwerk
- 1. org.csstudio.nams.common
- 1. org.csstudio.nams.configurator.model
- 1. org.csstudio.nams.configurator.ui
- 1. org.csstudio.nams.configurator
- 1. org.csstudio.nams.documentation
- 1. org.csstudio.nams.service.configurationAccess.localStore
- 1. org.csstudio.nams.service.history.impl.confstore
- 1. org.csstudio.nams.service.history
- 1. org.csstudio.nams.service.logging
- 1. org.csstudio.nams.service.messaging.impl.jms
- 1. org.csstudio.nams.service.messaging
- 1. org.csstudio.nams.service.preferenceservice.ui
- 1. org.csstudio.nams.service.preferenceservice
- 1. org.csstudio.nams.service.regelwerkbuilder.impl.confstore
- 1. org.csstudio.nams.service.regelwerkbuilder
- 1. org.csstudio.nams.testUtils.testSuites
- 1. org.csstudio.opibuilder
- 1. org.csstudio.opibuilder.adl2boy
- 1. org.csstudio.opibuilder.converter
- 1. org.csstudio.opibuilder.examples
- 1. org.csstudio.opibuilder.performanceTest
- 1. org.csstudio.opibuilder.widgets
- 1. org.csstudio.runtimetests
- 1. org.csstudio.samples
- 1. org.csstudio.sds.components.epics
- 1. org.csstudio.sds.components.ui
- 1. org.csstudio.sds.components
- 1. org.csstudio.sds.docu
- 1. org.csstudio.sds.importer.ui
- 1. org.csstudio.sds.importer
- 1. org.csstudio.sds.language.script.ui
- 1. org.csstudio.sds.language.script
- 1. org.csstudio.sds.samples
- 1. org.csstudio.sds.settings.desy
- 1. org.csstudio.sds.test
- 1. org.csstudio.sds.ui
- 1. org.csstudio.sds
- 1. org.csstudio.swt.chart
- 1. org.csstudio.swt.xygraph
- 1. org.csstudio.swt.widgets
- 1. org.csstudio.tine2jms
- 1. org.csstudio.trends.databrowser
- 1. org.csstudio.trends.databrowser2
- 1. org.csstudio.utility.IOC-Socket-Communication
- 1. org.csstudio.utility.adlConverter
- 1. org.csstudio.utility.adlParser
- 1. org.csstudio.utility.caSnooperUi
- 1. org.csstudio.utility.caSnooper
- 1. org.csstudio.utility.clock
- 1. org.csstudio.utility.documentService
- 1. org.csstudio.utility.eliza
- 1. org.csstudio.utility.epicsDataBaseCompare
- 1. org.csstudio.utility.httpd
- 1. org.csstudio.utility.jmssendcmd
- 1. org.csstudio.utility.ldap.nameSpaceBrowser
- 1. org.csstudio.utility.ldap.ui
- 1. org.csstudio.utility.ldapUpdater
- 1. org.csstudio.utility.ldap
- 1. org.csstudio.utility.logsender
- 1. org.csstudio.utility.managementActions
- 1. org.csstudio.utility.nameSpaceBrowser.tine
- 1. org.csstudio.utility.nameSpaceBrowser
- 1. org.csstudio.utility.nameSpaceSearch
- 1. org.csstudio.utility.namespace.utility
- 1. org.csstudio.utility.pv.epics
- 1. org.csstudio.utility.pv.simu
- 1. org.csstudio.utility.pv.ui
- 1. org.csstudio.utility.pv
- 1. org.csstudio.utility.quickstart
- 1. org.csstudio.utility.recordProperty
- 1. org.csstudio.utility.screenshot.desy
- 1. org.csstudio.utility.screenshot
- 1. org.csstudio.utility.speech.mbrola
- 1. org.csstudio.utility.speech
- 1. org.csstudio.utility.sysmon
- 1. org.csstudio.utility.tine.ui
- 1. org.csstudio.utility.tine
- 1. org.csstudio.utility.treemodel
- 1. de.desy.language.editor.core
- 1. de.desy.language.editor.details
- 1. de.desy.language.editor.ui
- 1. de.desy.language.libraries
- 1. de.desy.language.snl
- 1. de.desy.language.snl.configuration.linux
- 1. de.desy.language.snl.diagram
- 1. de.desy.language.snl.diagram.ui
- 1. de.desy.language.snl.ui
+1. org.csstudio.alarm.beast
+1. org.csstudio.alarm.beast.annunciator
+1. org.csstudio.alarm.beast.configtool
+1. org.csstudio.alarm.beast.msghist
+1. org.csstudio.alarm.beast.server
+1. org.csstudio.alarm.beast.ui
+1. org.csstudio.alarm.beast.ui.alarmtable
+1. org.csstudio.alarm.beast.ui.alarmtree
+1. org.csstudio.alarm.dal2jms
+1. org.csstudio.alarm.dbaccess
+1. org.csstudio.alarm.jms2ora
+1. org.csstudio.alarm.service
+1. org.csstudio.alarm.table
+1. org.csstudio.alarm.treeView
+1. org.csstudio.ams.[[MessageMinder]]
+1. org.csstudio.ams.alarmchainmanager
+1. org.csstudio.ams.connector.email
+1. org.csstudio.ams.connector.jms
+1. org.csstudio.ams.connector.sms
+1. org.csstudio.ams.connector.voicemail
+1. org.csstudio.ams.distributor
+1. org.csstudio.ams.filterManager
+1. org.csstudio.ams.monitor
+1. org.csstudio.ams.remotetool
+1. org.csstudio.ams.systemmonitor
+1. org.csstudio.ams
+1. org.csstudio.apputil
+1. org.csstudio.apputil.ui
+1. org.csstudio.archive
+1. org.csstudio.archive.channelarchiver
+1. org.csstudio.archive.archiveRecord
+1. org.csstudio.archive.desy
+1. org.csstudio.archive.engine
+1. org.csstudio.archive.rdb
+1. org.csstudio.archive.rdbclient
+1. org.csstudio.archivereader
+1. org.csstudio.archivereader.channelarchiver
+1. org.csstudio.archivereader.rdb
+1. org.csstudio.config.authorizeid
+1. org.csstudio.config.ioconfig.model
+1. org.csstudio.config.ioconfig.view
+1. org.csstudio.config.kryo[[NameBrowser]]
+1. org.csstudio.config.savevalue.rmiserver
+1. org.csstudio.config.savevalue.service
+1. org.csstudio.config.savevalue.ui
+1. org.csstudio.dct.desy
+1. org.csstudio.dct.treemodelexporter
+1. org.csstudio.dct.ui
+1. org.csstudio.dct
+1. org.csstudio.debugging.jmsmonitor
+1. org.csstudio.debugging.rdbshell
+1. org.csstudio.desy.config
+1. org.csstudio.diag.epics.pvtree
+1. org.csstudio.diag.probe
+1. org.csstudio.diag.IO[[CremoteManagement]]
+1. org.csstudio.diag.diles
+1. org.csstudio.diag.epics.pvtree
+1. org.csstudio.diag.icsiocmonitor.service
+1. org.csstudio.diag.icsiocmonitor.ui
+1. org.csstudio.diag.interconnectionServer
+1. org.csstudio.diag.postanalyser
+1. org.csstudio.diag.probe
+1. org.csstudio.diag.rmtcontrol
+1. org.csstudio.diag.snlDebugger
+1. org.csstudio.display.pace
+1. org.csstudio.display.pvtable
+1. org.csstudio.display.rdbtable
+1. org.csstudio.email
+1. org.csstudio.email.ui
+1. org.csstudio.logbook
+1. org.csstudio.logbook.ui
+1. org.csstudio.management.remotecommands
+1. org.csstudio.management.xmpplogindialog
+1. org.csstudio.nams.application.department.decision
+1. org.csstudio.nams.application.department.distribution
+1. org.csstudio.nams.common.activatorUtils
+1. org.csstudio.nams.common.messages
+1. org.csstudio.nams.common.regelwerk
+1. org.csstudio.nams.common
+1. org.csstudio.nams.configurator.model
+1. org.csstudio.nams.configurator.ui
+1. org.csstudio.nams.configurator
+1. org.csstudio.nams.documentation
+1. org.csstudio.nams.service.configurationAccess.localStore
+1. org.csstudio.nams.service.history.impl.confstore
+1. org.csstudio.nams.service.history
+1. org.csstudio.nams.service.logging
+1. org.csstudio.nams.service.messaging.impl.jms
+1. org.csstudio.nams.service.messaging
+1. org.csstudio.nams.service.preferenceservice.ui
+1. org.csstudio.nams.service.preferenceservice
+1. org.csstudio.nams.service.regelwerkbuilder.impl.confstore
+1. org.csstudio.nams.service.regelwerkbuilder
+1. org.csstudio.nams.testUtils.testSuites
+1. org.csstudio.opibuilder
+1. org.csstudio.opibuilder.adl2boy
+1. org.csstudio.opibuilder.converter
+1. org.csstudio.opibuilder.examples
+1. org.csstudio.opibuilder.performanceTest
+1. org.csstudio.opibuilder.widgets
+1. org.csstudio.runtimetests
+1. org.csstudio.samples
+1. org.csstudio.sds.components.epics
+1. org.csstudio.sds.components.ui
+1. org.csstudio.sds.components
+1. org.csstudio.sds.docu
+1. org.csstudio.sds.importer.ui
+1. org.csstudio.sds.importer
+1. org.csstudio.sds.language.script.ui
+1. org.csstudio.sds.language.script
+1. org.csstudio.sds.samples
+1. org.csstudio.sds.settings.desy
+1. org.csstudio.sds.test
+1. org.csstudio.sds.ui
+1. org.csstudio.sds
+1. org.csstudio.swt.chart
+1. org.csstudio.swt.xygraph
+1. org.csstudio.swt.widgets
+1. org.csstudio.tine2jms
+1. org.csstudio.trends.databrowser
+1. org.csstudio.trends.databrowser2
+1. org.csstudio.utility.IOC-Socket-Communication
+1. org.csstudio.utility.adlConverter
+1. org.csstudio.utility.adlParser
+1. org.csstudio.utility.ca[[SnooperUi]]
+1. org.csstudio.utility.caSnooper
+1. org.csstudio.utility.clock
+1. org.csstudio.utility.documentService
+1. org.csstudio.utility.eliza
+1. org.csstudio.utility.epics[[DataBaseCompare]]
+1. org.csstudio.utility.httpd
+1. org.csstudio.utility.jmssendcmd
+1. org.csstudio.utility.ldap.name[[SpaceBrowser]]
+1. org.csstudio.utility.ldap.ui
+1. org.csstudio.utility.ldapUpdater
+1. org.csstudio.utility.ldap
+1. org.csstudio.utility.logsender
+1. org.csstudio.utility.managementActions
+1. org.csstudio.utility.name[[SpaceBrowser]].tine
+1. org.csstudio.utility.name[[SpaceBrowser]]
+1. org.csstudio.utility.name[[SpaceSearch]]
+1. org.csstudio.utility.namespace.utility
+1. org.csstudio.utility.pv.epics
+1. org.csstudio.utility.pv.simu
+1. org.csstudio.utility.pv.ui
+1. org.csstudio.utility.pv
+1. org.csstudio.utility.quickstart
+1. org.csstudio.utility.recordProperty
+1. org.csstudio.utility.screenshot.desy
+1. org.csstudio.utility.screenshot
+1. org.csstudio.utility.speech.mbrola
+1. org.csstudio.utility.speech
+1. org.csstudio.utility.sysmon
+1. org.csstudio.utility.tine.ui
+1. org.csstudio.utility.tine
+1. org.csstudio.utility.treemodel
+1. de.desy.language.editor.core
+1. de.desy.language.editor.details
+1. de.desy.language.editor.ui
+1. de.desy.language.libraries
+1. de.desy.language.snl
+1. de.desy.language.snl.configuration.linux
+1. de.desy.language.snl.diagram
+1. de.desy.language.snl.diagram.ui
+1. de.desy.language.snl.ui
