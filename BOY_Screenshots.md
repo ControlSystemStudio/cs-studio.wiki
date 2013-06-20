@@ -13,9 +13,9 @@ Following are some screenshots for the OPI panels created in BOY.
 [[Image(https://lh4.googleusercontent.com/--MlFXhEEgIA/Tzr[[Rd9lEji]]I/AAAAAAAAAI4/23QMxvY[[U6Lc]]/s1080/ITER_5.gif)]]
 
 
-[[Image(SNS_CCR.png)]]
+[[/SNS_CCR.png]]
 
-[[Image(SNS_Timing_Test.png)]]
+[[/SNS_Timing_Test.png]]
 
 [[Image(BOY_Australia2.jpg)]]
 

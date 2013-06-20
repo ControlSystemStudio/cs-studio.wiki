@@ -8,4 +8,4 @@ The table columns are defined as PV names with macros, for example
 
 The user can edit the values, compare the original value with the edited, revert changes, and finally save the changes back to the PVs after confirming them with a [[Logbook|LogbookSupport]] entry.
 
-[[Image(screenshot.png)]]
+[[/screenshot.png]]

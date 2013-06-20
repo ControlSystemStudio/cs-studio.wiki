@@ -9,11 +9,11 @@ The State Notation Language is a superset of the C language, used for programmin
 ## SNL Development Perspective
 Open the SNL Development perspective. Press the button in the toolbar for selecting perspectives
 
-[[Image(00_SNL_Open_Perspective.png)]](XXX macro: "BR")
+[[/00_SNL_Open_Perspective.png]](XXX macro: "BR")
 
 click `Other ...` and chose the SNL perspective
 
-[[Image(01_SNL_Select_Perspective.png)]](XXX macro: "BR")
+[[/01_SNL_Select_Perspective.png]](XXX macro: "BR")
 
 If you already have worked with it, it may have a different layout. Reset it then, so your display has a layout similar to this one:(XXX macro: "BR")
 

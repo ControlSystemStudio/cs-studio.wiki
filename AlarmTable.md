@@ -9,15 +9,15 @@
 
 After closing the welcome page you will see the default perspective:
 
-[[Image(01_CSS_Default_Perspective.png)]](XXX macro: "BR")
+[[AlarmTable/01_CSS_Default_Perspective.png]](XXX macro: "BR")
 
 At first let us take a look at some process variable. Open the Probe View from the menu:
 
-[[Image(02_Start_Probe.png)]](XXX macro: "BR")
+[[AlarmTable/02_Start_Probe.png]](XXX macro: "BR")
 
 and enter the name of a process variable which must be reachable within your subnet. Then rearrange the display, so it will look tidy:
 
-[[Image(03_Probe_Tidy.png)]](XXX macro: "BR")
+[[AlarmTable/03_Probe_Tidy.png]](XXX macro: "BR")
 
 To make Island appear tidy, I minimzed the navigator view and the editor area. I also dragged the console view to the bottom of the probe view and changed the size of the whole css window to a reasonable size.
 
@@ -40,12 +40,12 @@ It only provides two pvs, with the names SawCalc0 and SawCalc1.
 
 We do this by entering configuration data in the preferences, so open them up:
 
-[[Image(04_Start_Prefs.png)]](XXX macro: "BR")
+[[AlarmTable/04_Start_Prefs.png]](XXX macro: "BR")
 
 
 Select the preference page for EPICS in the section 'CSS Core'.
 
-[[Image(05_Pref_Page_EPICS.png)]](XXX macro: "BR")
+[[AlarmTable/05_Pref_Page_EPICS.png]](XXX macro: "BR")
 
 Now enter the channel address list for your system in the form '192.168.47.11' into the field 'addr_List'. You may enter more than one address, separated by blanks.
 
@@ -64,19 +64,19 @@ What we actually do is building a model of the facility according to certain ter
 
 When the Alarm Tree View starts, the default store simply shows an node called 'Example' and a prompt to enter a pv. The prompt is simply a leaf node modeling a process variable - also called a record - with a funny name (you won't have a pv called 'add your pv here', haven't you?). Lets try it, start the alarm tree:
 
-[[Image(06_Start_Alarm_Tree.png)]](XXX macro: "BR")
+[[AlarmTable/06_Start_Alarm_Tree.png]](XXX macro: "BR")
 
 and rearrange the display:
 
-[[Image(07_Tree_Probe_Tidy.png)]](XXX macro: "BR")
+[[AlarmTable/07_Tree_Probe_Tidy.png]](XXX macro: "BR")
 
 Now you can create a record by entering the pv name in the dialog box
 
-[[Image(08_Tree_Create_Record.png)]](XXX macro: "BR")
+[[AlarmTable/08_Tree_Create_Record.png]](XXX macro: "BR")
 
 and delete the funny prompt. You will see the tracking of the alarm states of your pv. Please create another record entry and watch the state of the Example node reflecting the most important alarm state of its children.
 
-[[Image(09_Explain_Component_Node.png)]](XXX macro: "BR")
+[[AlarmTable/09_Explain_Component_Node.png]](XXX macro: "BR")
 
 But what do you actually see?
 1. SawCalc0 has currently no alarm (green dot)
@@ -97,7 +97,7 @@ However, this is the usual way to work with XML files:
 
 Here you define the path to the default model for the Alarm Tree View.
 
-[[Image(10_XML_Prefs.png)]](XXX macro: "BR")
+[[AlarmTable/10_XML_Prefs.png]](XXX macro: "BR")
 
 Simply browse to your exported XML file. Notice that you must restart css after changing the preferences for the 'Source of PVs'.
 
@@ -105,11 +105,11 @@ Simply browse to your exported XML file. Notice that you must restart css after 
 
 The XML file for the alarm tree configuration is also used by the alarm table to find out which pvs it should watch. Start the Alarm Table View
 
-[[Image(11_Start_Alarm_Table.png)]](XXX macro: "BR")
+[[AlarmTable/11_Start_Alarm_Table.png]](XXX macro: "BR")
 
 and watch the alarms for the set of pvs you defined in the XML file coming in. If you have not yet defined your own facility model, please do so as described in the previous section. Eventually the alarms will show up. If a major alarm occurs, you will hear a beep. Switch off sound with the toggle button, if it annoys you. It will, but this is a matter of the large number of alarms and the kind of beep. It is possible to select a more pleasing sound in the preferences.
 
-[[Image(12_Tree_Table.png)]](XXX macro: "BR")
+[[AlarmTable/12_Tree_Table.png]](XXX macro: "BR")
 
 Now this is pretty colorful, but what does it mean? We are looking at the Alarm Table View:
 1. The topmost line is red, meaning that from pv SawCalc1 a major alarm was reported. But the font of its text is gray, so we know it is outdated.

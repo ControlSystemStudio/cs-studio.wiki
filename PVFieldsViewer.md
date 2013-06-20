@@ -6,7 +6,7 @@ This tool displays all the fields of a record as well as additional information:
 * All the original field values from the configuration file
 * Current values of those fields, highlighting differences from the original values
 
-[[Image(screenshot.png)]]
+[[/screenshot.png]]
 
 While [[LiveDataSupport]] provides the current field values, a plug-in provides the remaining data.
 There is on one implementation for the SNS relational database that gets updated by an IRMIS-type crawler on IOC reboots.

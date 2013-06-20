@@ -1,7 +1,7 @@
 # Data Browser
 The Data Browser is a CSS tool for displaying [[live] as well as [wiki:[[ArchiveSupport]] historic|Live[[DataSupport]]]] control system data in a Strip-Chart type plot.
 
-[[Image(screenshot.png)]]
+[[/screenshot.png]]
 
 The current plot can be [[emailed] or sent to a [wiki:[[LogbookSupport]] log book|EmailSupport]]. 
 

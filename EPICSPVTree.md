@@ -2,7 +2,7 @@
 
 This tool displays a Process Variable's value and the value of its inputs.
 
-[[Image(screenshot.png)]]
+[[/screenshot.png]]
 
 The EPICS network protocol does currently not support record introspection.
 The tool thus attempts to read a record's "RTYP" field to obtain the record type.

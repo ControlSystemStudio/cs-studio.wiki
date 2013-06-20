@@ -11,7 +11,7 @@ For example, users who downloaded epics_css_1.9.9-*.zip from http://ics-web.sns.
 
 The menu item `Help, About...` offers a button `Installation Details` which leads to a dialog that lists the installation history, and allows to revert to a previous version:
 
-[[Image(config.png)]]
+[[/config.png]]
 
 In addition,  `Help, Install New Software...` allows the manual installation of optional features.
 
