@@ -1,0 +1,112 @@
+git filter-branch -f --env-filter '
+if [ "$GIT_COMMITTER_NAME" = "shroffk" ]
+then
+export GIT_COMMITTER_NAME="Kunal Shroff"
+export GIT_COMMITTER_EMAIL="shroffk@bnl.gov"
+fi
+if [ "$GIT_AUTHOR_NAME" = "shroffk" ]
+then
+export GIT_AUTHOR_NAME="Kunal Shroff"
+export GIT_AUTHOR_EMAIL="shroffk@bnl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "chenxh" ]
+then
+export GIT_COMMITTER_NAME="Xihui Chen"
+export GIT_COMMITTER_EMAIL="chenx1@ornl.gov"
+fi
+if [ "$GIT_AUTHOR_NAME" = "chenxh" ]
+then
+export GIT_AUTHOR_NAME="Xihui Chen"
+export GIT_AUTHOR_EMAIL="chenx1@ornl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "xihui" ]
+then
+export GIT_COMMITTER_NAME="Xihui Chen"
+export GIT_COMMITTER_EMAIL="chenx1@ornl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "xihui" ]
+then
+export GIT_AUTHOR_NAME="Xihui Chen"
+export GIT_AUTHOR_EMAIL="chenx1@ornl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "kasemir" ]
+then
+export GIT_COMMITTER_NAME="Kay Kasemir"
+export GIT_COMMITTER_EMAIL="kasemirk@ornl.gov"
+fi
+if [ "$GIT_AUTHOR_NAME" = "kasemir" ]
+then
+export GIT_AUTHOR_NAME="Kay Kasemir"
+export GIT_AUTHOR_EMAIL="kasemirk@ornl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "dnypaver" ]
+then
+export GIT_COMMITTER_NAME="Delphy Armstrong"
+export GIT_COMMITTER_EMAIL="nypaverdj@ornl.gov"
+fi
+if [ "$GIT_AUTHOR_NAME" = "dnypaver" ]
+then
+export GIT_AUTHOR_NAME="Delphy Armstrong"
+export GIT_AUTHOR_EMAIL="nypaverdj@ornl.gov"
+fi
+if [ "$GIT_COMMITTER_NAME" = "hrickens" ]
+then
+export GIT_COMMITTER_NAME="Helge Rickens"
+export GIT_COMMITTER_EMAIL="helge.rickens@desy.de"
+fi
+if [ "$GIT_AUTHOR_NAME" = "hrickens" ]
+then
+export GIT_AUTHOR_NAME="Helge Rickens"
+export GIT_AUTHOR_EMAIL="helge.rickens@desy.de"
+fi
+if [ "$GIT_COMMITTER_NAME" = "jpenning" ]
+then
+export GIT_COMMITTER_NAME="Joerg Penning"
+export GIT_COMMITTER_EMAIL="joerg.penning@desy.de"
+fi
+if [ "$GIT_AUTHOR_NAME" = "jpenning" ]
+then
+export GIT_AUTHOR_NAME="Joerg Penning"
+export GIT_AUTHOR_EMAIL="joerg.penning@desy.de"
+fi
+if [ "$GIT_COMMITTER_NAME" = "jhatje" ]
+then
+export GIT_COMMITTER_NAME="Jan Hatje"
+export GIT_COMMITTER_EMAIL="jan.hatje@desy.de"
+fi
+if [ "$GIT_AUTHOR_NAME" = "jhatje" ]
+then
+export GIT_AUTHOR_NAME="Jan Hatje"
+export GIT_AUTHOR_EMAIL="jan.hatje@desy.de"
+fi
+if [ "$GIT_COMMITTER_NAME" = "penning" ]
+then
+export GIT_COMMITTER_NAME="Joerg Penning"
+export GIT_COMMITTER_EMAIL="joerg.penning@desy.de"
+fi
+if [ "$GIT_AUTHOR_NAME" = "penning" ]
+then
+export GIT_AUTHOR_NAME="Joerg Penning"
+export GIT_AUTHOR_EMAIL="joerg.penning@desy.de"
+fi
+if [ "$GIT_COMMITTER_NAME" = "markus-moeller" ]
+then
+export GIT_COMMITTER_NAME="Markus Moeller"
+export GIT_COMMITTER_EMAIL="markus.moeller@desy.de"
+fi
+if [ "$GIT_AUTHOR_NAME" = "markus-moeller" ]
+then
+export GIT_AUTHOR_NAME="Markus Moeller"
+export GIT_AUTHOR_EMAIL="markus.moeller@desy.de"
+fi
+if [ "$GIT_COMMITTER_NAME" = "bad user name" ]
+then
+export GIT_COMMITTER_NAME="correct user name"
+export GIT_COMMITTER_EMAIL="correct email address"
+fi
+if [ "$GIT_AUTHOR_NAME" = "bad user name" ]
+then
+export GIT_AUTHOR_NAME="correct user name"
+export GIT_AUTHOR_EMAIL="correct email address"
+fi
+' -- --all
