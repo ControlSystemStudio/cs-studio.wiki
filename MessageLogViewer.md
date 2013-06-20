@@ -1,4 +1,4 @@
-= Message Log Viewer =
+# Message Log Viewer
 
 This is a generic browser for the [MessageLog].
 
