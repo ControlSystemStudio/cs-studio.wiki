@@ -12,7 +12,7 @@ The user interface allows operators to
 * Acknowledge alarms
 * Edit the configuration
 
-[[/screenshot.png]]
+[[BEAST/screenshot.png]]
 
 See also:
 * [[BEAST Manual: Setup instructions|BEASTManual]]
