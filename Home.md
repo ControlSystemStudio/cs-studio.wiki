@@ -1,6 +1,6 @@
 # Documentation and Bug Tracking
 
-||[[images/css-splash-web.jpg]]|| **These pages contain user and developer documentation.**
+[[images/css-splash-web.jpg]] **These pages contain user and developer documentation.**
  
 *To edit these pages, request a Source Forge account''
 ''and give the username to any of the project admins.*||
