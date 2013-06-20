@@ -1,8 +1,8 @@
-= NSLS2 specific =
+# NSLS2 specific
 
 List of features plugins and configuration files specific to the nsls2 product
 
- * nsls2
+* nsls2
    * features
      * org.csstudio.nsls2.applications.feature
      * org.csstudio.nsls2.feature.core
