@@ -14,35 +14,18 @@ This table lists the content of several such products which are available from C
 * DESY: http://css.desy.de
 * SNS: http://ics-web.sns.ornl.gov/css
 
-||**Group*'|||| [[link=http://ics-web.sns.ornl.gov/css/products.html)]] 
- '''[http://ics-web.sns.ornl.gov/css/products.html Basic EPICS]''' || [[Image(wiki:images:css_sns.png, link=http://ics-web.sns.ornl.gov/css/products.html)]] 
- '''[http://ics-web.sns.ornl.gov/css/products.html SNS Office]''' || [[Image(wiki:images:css_sns.png, link=http://ics-web.sns.ornl.gov/css/products.html)]] 
- '''[http://ics-web.sns.ornl.gov/css/products.html SNS CCR]''' || [[Image(wiki:images:css_desy.png, link=http://css.desy.de/content/e413/e2767/index_eng.html)]] 
- '''[http://css.desy.de/content/e413/e2767/index_eng.html DESY CSS]''' || [[Image(wiki:images:css_desy.png, link=http://css.desy.de/content/e413/e2597/index_eng.html)]] 
- '*[http://css.desy.de/content/e413/e2597/index_eng.html Island|[Image(wiki:images:css_uni.png,]]** ||
-||**Welcome Intro*'||'''Generic 'Welcome'** 
- ''Generic CSS Introduction, Channel Access setup info* || [[||    - ||    - ||   - || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||
-||||**SNS-specific 'Welcome'** 
- *CSS Introduction with SNS Example PVs* ||    - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||   - ||   - ||
-||||**DESY-specific 'Welcome'** 
- *How to download optional plug-ins* ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]] ||    - ||
-
-||**Setting*'||'''[[No Specific Settings]** 
- ''Channel Access, Archive etc. not configured* || [[Image(wiki:images:check.jpg)]] ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]|HierarchicalPreferences]] ||
-||||**[[Settings for SNS Office Network]** 
- *Setup for SNS CA Gateway and Archives* ||    - || [[Image(wiki:images:check.jpg)]|HierarchicalPreferences]] ||    - ||    - ||   - ||
-||||**[[Settings for SNS CCR]** 
- *Setup for SNS CCR IOCs etc.* ||    - ||    - || [[Image(wiki:images:check.jpg)]|HierarchicalPreferences]] ||    - ||   - ||
-||||**[[Settings for DESY]** 
- *Setup for DESY Kerberos, LDAP, JMS etc.* ||    - ||    - ||    - ||[[Image(wiki:images:check.jpg)]|HierarchicalPreferences]] ||   - ||
-
-||**Login / Authorization*'||'''[[LDAP Authentication and Authorization]** 
- ''Login support for alarm GUI and SDS* ||      - ||    - || [[Image(wiki:images:check.jpg)]|Auth[[AndAuth]]]] ||  - ||    - ||
-||||**[[Kerberos + LDAP Authentication and Authorization]** 
- *Login support ...* ||  - ||  - ||  - || [[Image(wiki:images:check.jpg)]|Auth[[AndAuth]]]] ||    - ||
-
-||**Basic Eclipse Tools*'||'''CVS Support** 
- ''Access to CVS repository from within CSS.* ||    - ||    [[||    [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]|[Image(wiki:images:check.jpg)]]]] || - ||
+ Group| | [[Basic EPICS|http://ics-web.sns.ornl.gov/css/products.html]][[images/css_sns.png]] | [[SNS Office|http://ics-web.sns.ornl.gov/css/products.html]][[images/css_sns.png]] | [[SNS CCR|http://ics-web.sns.ornl.gov/css/products.html]][[images/css_desy.png]] | [[DESY CSS|http://css.desy.de/content/e413/e2767/index_eng.html]][[images/css_desy.png]] | [[Island|http://css.desy.de/content/e413/e2597/index_eng.html]][[images/css_uni.png]]
+---|---|---|---|---|---|---
+**Welcome Intro** | **Generic 'Welcome'** *Generic CSS Introduction, Channel Access setup info* |[[images/check.jpg]] |    - |    - |   - | [[images/check.jpg]]
+ . | **SNS-specific 'Welcome'** *CSS Introduction with SNS Example PVs* |    - | [[images/check.jpg]]|[[images/check.jpg]] |   - |   - 
+ . | **DESY-specific 'Welcome'** *How to download optional plug-ins* |    - |    - |    - | [[images/check.jpg]] |    - 
+**Setting** | **No Specific Settings** *Channel Access, Archive etc. not configured* | [[images/check.jpg]] |    - |    - |    - | [[images/check.jpg]]
+. |**Settings for SNS Office Network** *Setup for SNS CA Gateway and Archives* |    - | [[images/check.jpg]] |    - |    - |   - 
+. |**Settings for SNS CCR** *Setup for SNS CCR IOCs etc.* |    - |    - | [[images/check.jpg]] |    - |   - 
+. |**Settings for DESY** *Setup for DESY Kerberos, LDAP, JMS etc.* |    - |    - |    - |[[images/check.jpg]] |   - 
+**Login / Authorization** | **LDAP Authentication and Authorization** *Login support for alarm GUI and SDS* |      - |    - | [[images/check.jpg]] |  - |    - 
+. |**Kerberos + LDAP Authentication and Authorization]** *Login support ...* |  - |  - |  - | [[images/check.jpg]] |    - 
+**Basic Eclipse Tools** | **CVS Support** *Access to CVS repository from within CSS.* |    - |    [[images/check.jpg]] | [[images/checkopt.jpg]] | [[images/check.jpg]] | - 
 
 ||**Data / Archive Access*'||'''[[LiveDataSupport]]** 
  ''Access to control system data* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||
