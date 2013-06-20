@@ -2,7 +2,7 @@
 
 Following are some screenshots for the OPI panels created in BOY.
 
-[[linac.png)]|[Image(virtual]]
+[[BOY_Screenshots/virtual_linac.png]]
 
 [[Image(https://lh4.googleusercontent.com/-[[X6JeY7Pcb]]AY/TzrRcf2gkqI/AAAAAAAAAIk/E1LerxmrFXQ/s1081/ITER_1.gif)]]
 
