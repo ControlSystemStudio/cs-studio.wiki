@@ -1,6 +1,6 @@
- = ADL Converter =
-[[Image(ADLConverter2010-05-27.png, right)]]
-Using this tool it is possible Display [.adl], Faceplate [.mfp] and Strip Tool [.stc] files, which are created with DM2K, convert into the format of Synoptic Display Studio.
+ # ADL Converter
+[[right)]|[Image(ADLConverter2010-05-27.png,]]
+Using this tool it is possible Display [[Faceplate [.mfp] and Strip Tool [.stc|.adl],]] files, which are created with DM2K, convert into the format of Synoptic Display Studio.
 
 You can files or directories are choosing to convert them.
 
