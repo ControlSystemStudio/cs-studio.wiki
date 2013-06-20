@@ -1,6 +1,6 @@
-```html
-<img src="http://missexpatria.files.wordpress.com/2010/10/albatross-l-stare.jpg" style="float: right;" />
-```
+
+![Image Alt](http://missexpatria.files.wordpress.com/2010/10/albatross-l-stare.jpg)
+
 
 # Release 3.0.0 (Alluring Albatross)
 
