@@ -3,8 +3,6 @@
 [[images/css-splash-web.jpg]] 
 
 **These pages contain user and developer documentation.**
-*To edit these pages, request a Source Forge account and give the username to any of the project admins.*
-
 
 ## [[Are you a user or a developer? Take the Quiz!|Quiz]]
 Do you need Eclipse? Do you need to know Java? Find out!
@@ -31,7 +29,6 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[UpdateRepository]] -- Support for online updates or additions to CSS
 * [[UnitTests]] -- Suggestions for automated tests
 * [[IntroPages]] -- Suggestions for using the Eclipse Welcome/Intro 
-* [[TracGuide]] -- Documentation for Trac (this wiki and issue tracking)
 * [[Access tickets in Eclipse/Mylyn|TracEclipse]]
 * [[HierarchicalPreferences]] -- How to customize CSS for your site
 * [[JavaMessageServer]] -- Optional for logging, required for alarm handling
@@ -45,6 +42,6 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[cs-studio-core|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core]] -- Developer mailing list archive
  
 ## Collaborator Sites
-* 'Main' CSS page on Source Forge: http://cs-studio.sourceforge.net/
+* Previous CSS page on Source Forge: http://cs-studio.sourceforge.net/
 * DESY: http://css.desy.de
 * SNS: [[SNS Version of CSS|SNS]], http://ics-web.sns.ornl.gov/css
