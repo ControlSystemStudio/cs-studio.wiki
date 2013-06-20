@@ -6,16 +6,16 @@
 Usually during the creation of EPICS-Databases a lot of redundant information has to be entered. The DCT perspective offers an editor and three views to aid in this task. A DCT-source file (this is an xml-file with the ending .css-dct) contains information about so-called **prototypes*', '''instances''' and '''records'''. The '''records''' are parameterized versions of EPICS records. The '''instances''' are used to create an EPICS-Database file, the '*prototypes** are used to allow for easy construction of the instances. Prototypes are a means for structuring the system by grouping sets of parameters. Prototypes may be nested which gives you a lot of flexibility at hand. Based on the prototypes, instances are created. Instances represent EPICS-records. They are created by binding values to the parameters of the prototypes. Well, now we are about to try it ...
 
 
-[[A brief introduction for using the DCT perspective follows, inline)]|[PageOutline(2-3,]]
+A brief introduction for using the DCT perspective follows
 
 ## At first open the DCT perspective
-[[- Open DCT Perspective.png)]|[Image(010]]
+[[DctPerspective/010_-_Open_DCT_Perspective.png]]
 
 
 After some work, the DCT perspective will look like this (reset the perspective if it does not show up with these views):
 
 
-[[- Newly Opened DCT Perspective.png)]|[Image(015]]
+[[DctPerspective/015_-_Newly_Opened_DCT_Perspective.png]]
 
 
 Most likely you will not have a DCT-source file at hand, so we will have to create one from scratch.
@@ -25,27 +25,27 @@ Most likely you will not have a DCT-source file at hand, so we will have to crea
 To set up your working environment, you should install the sample projects. They will be used as the location for your own results and contain a DCT file as fallback where the result of this tutorial is provided.
 
 
-[[- Install Sample Projects.png)]|[Image(020]]
+[[DctPerspective/020_-_Install_Sample_Projects.png]]
 
 
 ## The DCT file
 Now we are going to build the DCT file. Create a new file
 
 
-[[- Create New DCT File.png)]|[Image(030]]
+[[DctPerspective/030_-_Create_New_DCT_File.png	]]
 
 
 name it MyDCT.css-dct and store it in the sample project folder.
 
 
-[[- Name And Save New DCT File.png)]|[Image(040]]
+[[DctPerspective/040_-_Name_And_Save_New_DCT_File.png]]
 
 
 To provide the DCT with the metadata for the current EPICS version, you have to tell the DCT file which **database definition file** it shall use. 
 Simply click into the value field of the **DBD File Path*' property. The Resource Finder will open. Pick the '*test.dbd** file:
 
 
-[[- Select DBD File.png)]|[Image(045]]
+[[DctPerspective/045_-_Select_DBD_File.png]]
 
 
 This step must not be forgotten. You will not be able to create any kind of item other than a folder, if you omit this step.
@@ -55,7 +55,7 @@ This step must not be forgotten. You will not be able to create any kind of item
 In general you work from the outline view, using the context menu with the mouse.
 
 
-[[- Creating Items In Outline View.png)]|[Image(050]]
+[[DctPerspective/050_-_Creating_Items_In_Outline_View.png]]
 
 
 There are four kinds of items you may create: **Folders*', '''Instances''', '''Prototypes''' and '*Records**.
@@ -64,7 +64,7 @@ There are four kinds of items you may create: **Folders*', '''Instances''', '''P
 Folders are the usual means for organizing your items, there is nothing special about them. For a larger system you may want to create folders to separate Prototypes and Instances, so let us start this way for this demo too. The following outline already contains these folders.
 
 
-[[- Creating Folders.png)]|[Image(055]]
+[[DctPerspective/055_-_Creating_Folders.png]]
 
 
 ## Creating a prototype
@@ -84,7 +84,7 @@ The **Parameter** section makes up the essential section. Here you enter the nam
 Now enter the parameter names, using the button with the plus sign at the bottom left.
 
 
-[[- Entering Properties For Sawtooth Prototype.png)]|[Image(060]]
+[[DctPerspective/060_-_Entering_Properties_For_Sawtooth_Prototype.png]]
 
 
 How will it fit together? We just defined a prototype containing several parameter names. We are just about to define a record which will make use of the parameters. Later on we will create instances (resulting in EPICS records) by giving values to the parameters. This way the same prototype is used for the creation of several EPICS records.
@@ -94,31 +94,31 @@ How will it fit together? We just defined a prototype containing several paramet
 Ok, let us go. Add a record for the prototype using the context menu of the outline view. You have to chose the type of the record. Select a calc record type.
 
 
-[[- Creating Record For Sawtooth Prototyp.png)]|[Image(065]]
+[[DctPerspective/065_-_Creating_Record_For_Sawtooth_Prototyp.png]]
 
 
 Now we have to define the calc record based on the parameters. Most important are the Name and the Epics Name, the latter being based on the **name parameter** of the prototype. Enter them like shown here
 
 
-[[- Entering EPICSName Into Prototype Record.png)]|[Image(067]]
+[[DctPerspective/067_-_Entering_EPICSName_Into_Prototype_Record.png]]
 
 
 Now you may enter the other fields. First define the DESC field, let us give it the Epics Name too. You will notice the autocompletion after entering the $-sign.
 
 
-[[- Autocompletion For Properties.png)]|[Image(070]]
+[[DctPerspective/070_-_Autocompletion_For_Properties.png]]
 
 
 Please enter the following values to the appropriate fields (for the calculation part) as shown here
 
 
-[[- Entering Calculation For [[SawCalc]] Record.png)]|[Image(075]]
+[[DctPerspective/075_-_Entering_Calculation_For_SawCalc_Record.png]]
 
 
 and for the alarm parameters as shown here
 
 
-[[- Entering Alarm Parameters For [[SawCalc]] Record.png)]|[Image(080]]
+[[DctPerspective/080_-_Entering_Alarm_Parameters_For_SawCalc_Record.png]]
 
 
 You end up with a fully specified prototype which you may use to create instances.
@@ -127,25 +127,25 @@ You end up with a fully specified prototype which you may use to create instance
 Add an instance to the Instance folder
 
 
-[[- Creating Instance Of [[SawCalc]].png)]|[Image(090]]
+[[DctPerspective/090_-_Creating_Instance_Of_SawCalc.png]]
 
 
 You will be asked which prototype your instance will be based on
 
 
-[[- Selecting Prototype For Instance Of [[SawCalc]].png)]|[Image(100]]
+[[DctPerspective/100_-_Selecting_Prototype_For_Instance_Of_SawCalc.png]]
 
 
 Select the only one which is currently available. The unbound parameters of the prototype are shown in the Parameter Values section of the editor. 
 
 
-[[- Showing Unbound Parameters For [[SawCalc]] Instance.png)]|[Image(105]]
+[[DctPerspective/105_-_Showing_Unbound_Parameters_For_SawCalc_Instance.png]]
 
 
 You have to bind values to the parameters (tab key proceedes to the next value field) like this:
 
 
-[[- Entering Parameters For [[SawCalc]] Instance.png)]|[Image(110]]
+[[DctPerspective/110_-_Entering_Parameters_For_SawCalc_Instance.png]]
 
 
 Don’t forget to give a name to the instance, it will show up in the outline view. 
@@ -155,30 +155,30 @@ Don’t forget to give a name to the instance, it will show up in the outline vi
 Now we will make use of the prototype by creating a similar instance. Select Copy in the outline view.
 
 
-[[- Copying [[SawCalc0]] Instance.png)]|[Image(120]]
+[[DctPerspective/120_-_Copying_SawCalc0_Instance.png]]
 
 
 and paste the instance alongside the existing instance.
 
 
-[[- Pasting Instance Of [[SawCalc]] Into Instances Folder.png)]|[Image(130]]
+[[DctPerspective/130_-_Pasting_Instance_Of_SawCalc_Into_Instances_Folder.png]]
 
 **Whoops.** An error is shown:
 
 
-[[- Outline After Pasting Instance.png)]|[Image(140]]
+[[DctPerspective/140_-_Outline_After_Pasting_Instance.png]]
 
 
 You will find help. There is an explanation in the problem view
 
 
-[[- Problems After Pasting Instance.png)]|[Image(145]]
+[[DctPerspective/145_-_Problems_After_Pasting_Instance.png]]
 
 
 Quite right, there may not be two EPICS records with the same name. We are going to correct this, thereby providing different parameter values and a different name as well.
 
 
-[[- Entering Different Parameter Values For Second Instance.png)]|[Image(150]]
+[[DctPerspective/150_-_Entering_Different_Parameter_Values_For_Second_Instance.png]]
 
 
 Now everything looks ok. 
@@ -187,20 +187,20 @@ Now everything looks ok.
 In the Instance View (bottom right) you can see, which instances rely on the selected prototype. This is great for a reasonably sized system.
 
 
-[[- Showing Instances Of Prototype Sawtooth.png)]|[Image(160]]
+[[DctPerspective/160_-_Showing_Instances_Of_Prototype_Sawtooth.png]]
 
 
 ## Creating the EPICS database
 Finally we are going to create the EPICS database file. Simply select the **Preview DB-File*' tab at the bottom of the editor pane. Skim through the EPICS database and save it using the '*Save To File**-button.
 
 
-[[- Exporting DB File For SoftIOC.png)]|[Image(170]]
+[[DctPerspective/170_-_Exporting_DB_File_For_SoftIOC.png]]
 
 
 Usually the extension .db is used for EPICS database files so we will give the result the name **AlarmDemo.db**. Please don't use a different name here, because this name is expected in the EPICS configuration of the Soft-IOC used later.
 
 
-[[- Save DB File.png)]|[Image(175]]
+[[DctPerspective/175_-_Save_DB_File.png]]
 
 
 ## Running the Soft-IOC
@@ -210,13 +210,13 @@ This database can be run in a so-called SoftIOC (this is supported only under Wi
 ## Finally watching the IOC work
 Now you can take a look at the two sawtooth generators. Select the **CSS Standard perspective*' and start two '''Probe''' views (the second one will open when you press the control key too) and an '''EPICS PV Hierarchy''', all from the '''CSS'''->'''Diagnostic Tools''' menu. The EPICS-Names are well known to you (SawCalc0/1 resp.). If not, have a look at the names with the selection '''Record Names''' from the combobox in the upper left corner of the '*Preview DB-File** tab
 
-[[- Showing Record Names.png)]|[Image(190]]
+[[DctPerspective/190_-_Showing_Record_Names.png]]
 
 
 You will need to arrange the views properly to achieve the following layout:
 
 
-[[- Standard Perspective With Two Instances.png)]|[Image(200]]
+[[DctPerspective/200_-_Standard_Perspective_With_Two_Instances.png]]
 
 
 Watching the generators do their work will hopefully be a reward for all your activities.
@@ -226,18 +226,18 @@ Watching the generators do their work will hopefully be a reward for all your ac
 If something fails, you may use the demo database named **SimpleDemo.db*'. It is already contained in the SoftIOC, so you only have to start the SoftIOC running '''[[RunSoft]]IOC.bat''' as explained above. There is a file named '*st.cmd** in the demo subfolder, which contains the initialization for the SoftIOC. Here is a snippet from that file:
 
     # Loading the demo databases
-    db[[LoadRecords]]("./SimpleDemo.db")
-    db[[LoadRecords]]("./AlarmDemo.db")
+    dbLoadRecords("./SimpleDemo.db")
+    dbLoadRecords("./AlarmDemo.db")
 
 The database **SimpleDemo.db*' is already at its correct place. If you have trouble installing '*AlarmDemo.db** you may comment out the line
 
-    #db[[LoadRecords]]("./AlarmDemo.db")
+    #dbLoadRecords("./AlarmDemo.db")
 
 
 To find out about the existing EPICS record names you may load the demo database into the editor. It will tell you this:
 
 
-[[- Showing Record Names Of [[SimpleDemo]].png)]|[Image(210]]
+[[DctPerspective/210_-_Showing_Record_Names_Of_SimpleDemo.png]]
 
 
 Now you may use **Probe*' and '*EPICS PV Hierarchy** again to inspect the running SoftIOC.
@@ -245,15 +245,15 @@ Now you may use **Probe*' and '*EPICS PV Hierarchy** again to inspect the runnin
 There is also a file named **MyDCTReady.css-dct**, which contains the result of this tutorial so far.
 
 ## Defining Prototypes using Prototypes
-Now we are going to take a look at the **SimpleDemo.css-dct*'. Please load it into the editor, if not already done. You will notice another prototype with the name '''!Saw[[AndIncr]]''' and two instances named '*!Saw[[AndIncr0]]/1**.
+Now we are going to take a look at the **SimpleDemo.css-dct*'. Please load it into the editor, if not already done. You will notice another prototype with the name '''!SawAndIncr''' and two instances named '*!SawAndIncr0/1**.
 
 
-[[- Showing Outline Of [[SimpleDemo]].png)]|[Image(220]]
+[[DctPerspective/220_-_Showing_Outline_Of_SimpleDemo.png]]
 
 
-Select the prototype **!Saw[[AndIncr]]** in the outline. The instance view will tell you, that indeed the two new instances are derived from this prototype.
+Select the prototype **!SawAndIncr** in the outline. The instance view will tell you, that indeed the two new instances are derived from this prototype.
 
-[[- Showing Instances Of [[SawAndIncr]] Prototype.png)]|[Image(230]]
+[[DctPerspective/230_-_Showing_Instances_Of_SawAndIncr_Prototype.png]]
 
 
 To define such a structured beast, proceed in the following way:
@@ -261,13 +261,12 @@ To define such a structured beast, proceed in the following way:
 * Now add an **instance** to the new prototype. You will be asked, which prototype the instance should be based on.
 * For this example, the Sawtooth prototype has been selected.
 * Along with the newly created instance of Sawtooth, a record (called **Incrementer*') is added. It will give us a sequence of numbers. This record is again of type '''calc'''. Inspect its fields, esp. the '''Epics Name''' in the '*Common Settings** section and the calculation (delivering 1, 3, 7, 15 and so on).
-* In the **!Saw[[AndIncr0]]** instance, only the instance name is defined.
+* In the **!SawAndIncr0** instance, only the instance name is defined.
    * In the local **Sawtooth instance**, the usual parameters are defined, setting the ranges.
    * The **name** is bound to the name from the outer scope.
    * But the **increment** no longer is given as a constant as in the previously defined instances, but uses the local incrementer as a function.
 
-[[- Showing Parameters Of Sawtooth Instance.png)]|[Image(240]]
+[[DctPerspective/240_-_Showing_Parameters_Of_Sawtooth_Instance.png]]
 
 
 Finally you may want to watch these EPICS records in the **Probe*' and '*EPICS PV Hierarchy** view.
-
