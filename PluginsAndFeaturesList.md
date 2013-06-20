@@ -1,16 +1,15 @@
-= Migration List =
+# Migration List
 
 List of plugins and features to be included in the migration from CVS to mercurial
 
- * CSS
+* CSS
    * core
-      * [wiki:corePlugins plugins]
-      * [wiki:coreFeatures features]
+      * [[plugins|corePlugins]]
+      * [[features|coreFeatures]]
    * application
-      * [wiki:applicationPlugins plugins]
-      * [wiki:applicationFeature features]
+      * [[plugins|applicationPlugins]]
+      * [[features|applicationFeature]]
    * products
-      * [wiki:nsls2]
-      * [wiki:SNS]
+      * [[      * [wiki:SNS|nsls2]]]
       * [wiki:DESY]
    * build
