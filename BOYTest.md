@@ -117,11 +117,9 @@ OPI: 1000 Text Update with different PVs updated at 10 hz with alarm
 * Memory: 85M
 
 
-```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/1000[[TextUpdates]].gif">
-<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/1000[[TextUpdates]].gif" alt="BOY Test Screenshot" /></a>
 
-```
+[[BOYTest/1000TextUpdates.gif]]
+
 
 
 ### Test Case 4: 100 text updates, 100 Spinners, 100 Scrollbars, 100 LEDs, 100 text inputs and 100 graphics widgets @10Hz
@@ -156,11 +154,9 @@ OPI: Based on test case 4, add 10 XY Graphs. Each graph has 10 traces.
 
 
 
-```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/Multi[[WidgetsTest]].gif">
-<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/Multi[[WidgetsTest]].gif" alt="BOY Test Screenshot" /></a>
 
-```
+[[BOYTest/MultiWidgetsTest.gif]]
+
 
 
 ### Test Case 6: 10 OPIs, each has 100 text updates @10Hz
@@ -178,11 +174,8 @@ OPI: 10 OPIs with widgets as in test case 1; Two CSS windows in separate monitor
 * CPU: java: 90%, xorg: 17%
 * Memory: 120M
 
-```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOYTest/10OPIs.gif">
-<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOYTest/10OPIs.gif" alt="BOY Test Screenshot" /></a>
+[[BOYTest/10OPIs.gif]]
 
-```
 
 ### Test Case 7: 30 OPIs, each has 100 text updates @10Hz
 OPI: 30 OPIs with widgets as in test case 1; Two CSS windows in separate monitors; 15 tabs on each window; Tabs are overlapped.
@@ -268,11 +261,8 @@ It has been running for more than a year and no crash was reported.
 In this OPI, the size of the Beam Image at Foil (on left) waveform is 76800. There are two waveforms on center XY Graph. Both of waveforms have 105000 points.
 The size of the Beam Image at Target (on right) waveform is 80000. So it is 366800 points in total. All of these waveforms updates at a rate around 1Hz. 
  
-```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY_Screenshots/SNS_CCR.png">
-<img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY_Screenshots/SNS_CCR.png" alt="SNS CCR Screen" /></a>
+[[BOY_Screenshots/SNS_CCR.png]]
 
-```
 
 
 ## Summary
