@@ -41,7 +41,7 @@ handling user permissions or sending information to a log book.
 For help, refer to
 
 * [[List of most CSS plugins|CompareProducts]]
-* [[Compare Eclipse/CSS with Standalone Control System Tools|Eclipse[[VsStandaloneTools]]]]
+* [[Compare Eclipse/CSS with Standalone Control System Tools|EclipseVsStandaloneTools]]
 * Java doc or JUnit tests in the source code that explain and demonstrate the functionality.
 * '@author' information in each source file if you want to contact the original implementor.
 * Documentation in the org.csstudio.startuphelper plugin for the suggested way to create a Product for your site.
@@ -56,9 +56,9 @@ These slides from the Spring 2010 EPICS Collaboration Meeting hosted by ITER at 
 1. Bundling of code into Plug-ins, creating a simplistic IOC where the Eclipse Registry provides the "glue" between APIs for Records and Links and the actual implementations
 1. Building a minimal "Probe" type UI for CSS
  
-* https://ics-web.sns.ornl.gov/css/EPIC[[S2010Intro]]/EclipseCSS[[DevIntro1]].pdf - Slides
-* https://ics-web.sns.ornl.gov/css/EPIC[[S2010Intro]]/nioc.zip - Source code used in the slides
-* https://ics-web.sns.ornl.gov/css/EPIC[[S2010Intro]]/sns_css_src_2.0.1.zip - CSS source snapshot used in the 3rd part of the slides
+* https://ics-web.sns.ornl.gov/css/EPICS2010Intro/EclipseCSSDevIntro1.pdf - Slides
+* https://ics-web.sns.ornl.gov/css/EPICS2010Intro/nioc.zip - Source code used in the slides
+* https://ics-web.sns.ornl.gov/css/EPICS2010Intro/sns_css_src_2.0.1.zip - CSS source snapshot used in the 3rd part of the slides
 
 More CSS Training slides:
 * https://ics-web.sns.ornl.gov/kasemir/CSS/Training/
