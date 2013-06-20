@@ -45,38 +45,19 @@ This table lists the content of several such products which are available from C
 . | **caSnooper** |  - | - | - | [[images/check.jpg]]| - 
 **Configuration** | **I/O-Configurator Tool** *DESY Profibus Config Tool* | - | - | - | [[images/check.jpg]] | -
 . | **DCT** *DESY Database Creation Tool* |  - |  - |  - | [[images/check.jpg]] | [[images/check.jpg]]
-
-
-||**Utilities *'||'''Post Analyzer** 
- ''Basic fitting and correlation of Data Browser data* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] || - ||
-||||**Therapist** 
- *How do you feel about that?* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]|[Image(wiki:images:check.jpg)]]]] ||    - ||
-||||**PV Utility** 
- *Map Devices and IOCs to PVs* ||     - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||    - ||    - ||
-||||**Rack Utility** 
- *Locate devices in racks* ||    - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||    - ||    - ||
-||||**[[PV Fields]** 
- *View EPICS record info for PVs* ||     - || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|PV[[FieldsViewer]]]] ||    - ||    - ||
-||||**[[LogbookSupport]]** 
- *Interfaces various tools to a Logbook* ||    - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||    - ||    - ||
-||||**[[EmailSupport]]** 
- *Interfaces various tools to a email* ||    - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||    - ||    - ||
-||||**[[
- *Table editor for 'critical' PVs* || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|PACE]**]] ||    - ||    - ||
-||||**[[RDB Table Editor]** 
- *Generic editor for RDB data* ||  [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|RDB[[TableEditor]]]] ||    - ||    - ||
-||||**[[
- *Time to go home, yet?* || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:checkopt.jpg)]|Clock]**]] ||    - ||
-||||**[[MessageLogViewer]]** 
- *Viewer for the CSS Message log (in RDB, from JMS)* ||    - || [[|| [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||   - ||    - ||
-||||**[[
- *Take screen shots, send to DESY ELog* ||    - ||    - ||    - || [[Image(wiki:images:check.jpg)]|Screenshot]**]] || - ||
-||||**[[SNL Editor]** 
- *EPICS Sequencer IDE* ||     - ||   - ||    - || [[Image(wiki:images:checkopt.jpg)]] || [[Image(wiki:images:check.jpg)]|SnlEditor]] ||
-||||**[[Namespace Tools]** 
- *DESY LDAP Access* ||     - ||    - ||    - || [[Image(wiki:images:checkopt.jpg)]|NamespaceTools]] ||    - ||
-
-||**Trends*'||'''[[DataBrowser]]** 
- '' 'Stripchart' live and archived data * || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] ||
-||||**[[ArchiveSupport]]** 
- *Access to historic data* || [[|| [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]] || [[Image(wiki:images:check.jpg)]|[Image(wiki:images:check.jpg)]]]] || - ||
+**Utilities** | **Post Analyzer** *Basic fitting and correlation of Data Browser data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | -
+. | **Therapist** *How do you feel about that?* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] | [[images/check.jpg]] |  - 
+. | **PV Utility** *Map Devices and IOCs to PVs* | - | [[images/check.jpg]] |[[images/check.jpg]] | - | -
+. | **Rack Utility** *Locate devices in racks* | - |[[images/check.jpg]] | [[images/check.jpg]] | - | - 
+. | **PV Fields** *View EPICS record info for PVs* | - | [[images/check.jpg]] | [[images/check.jpg]] | - | -
+. | **LogbookSupport** *Interfaces various tools to a Logbook* | - |[[images/check.jpg]] |[[images/check.jpg]] | - | - 
+. | **EmailSupport** *Interfaces various tools to a email* | - | [[images/check.jpg]] |[[images/check.jpg]] | - | -
+. | **PACE** *Table editor for 'critical' PVs* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | - | -
+. | **RDB Table Editor** *Generic editor for RDB data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | - | - 
+. | **Clock** *Time to go home, yet?* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/checkopt.jpg]] | - 
+. | **MessageLogViewer** *Viewer for the CSS Message log (in RDB, from JMS)* | - | [[images/check.jpg]] |[[images/check.jpg]] | - | -
+. | **Screenshot** *Take screen shots, send to DESY ELog* | - | - | - | [[images/check.jpg]] | -
+. | **SNL Editor** *EPICS Sequencer IDE* | - | - | - | [[images/checkopt.jpg]] | [[images/check.jpg]]
+. | **Namespace Tools** *DESY LDAP Access* | - | - | - |[[images/checkopt.jpg]] | - 
+**Trends** | **DataBrowser** *Stripchart' live and archived data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
+. | **ArchiveSupport** *Access to historic data* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | - 
