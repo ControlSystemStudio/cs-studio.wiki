@@ -35,7 +35,7 @@ This table lists the content of several such products which are available from C
 **Alarm Tools** | **Alarm Table** | - |- |- |[[images/check.jpg]] | [[images/check.jpg]]
 . | **Alarm Tree** | -| -| -| [[images/check.jpg]] | [[images/check.jpg]] 
 . | **Archive Table** | -| -| -| [[images/check.jpg]] | - 
-. | **GUI** *User Interface of the Best Ever Alarm System Toolkit* |  - | - | [[images/check.jpg]] | - | - 
+. | **BEAST GUI** *User Interface of the Best Ever Alarm System Toolkit* |  - | - | [[images/check.jpg]] | - | - 
 . | **AMS GUI** *GUI for DESY alarm management system* | - | - | - | [[images/check.jpg]] |  - 
 **Diagnostic Tools** | **Inspect live PVs** |  [[images/check.jpg]] | [[images/check.jpg]] |    [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]**
 . | **EPICS PV Tree** *Display a PV's input link hierarchy* | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]] | [[images/check.jpg]]
