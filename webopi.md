@@ -1,27 +1,25 @@
-= WebOPI (BOY on Web) =
+# WebOPI (BOY on Web)
 [[PageOutline(2-3)]]
 
-== Introduction ==
+## Introduction
 
 The dreams to bring your control system to web browser come true!
 
-WebOPI aims to provide web access to Operator Interfaces (OPI) that were created in [https://sourceforge.net/apps/trac/cs-studio/wiki/BOY CSS BOY], the Best OPI, Yet. With WebOPI, people can seamlessly visit their OPIs from anywhere in the world at any time via a web-browser-equipped device such as a PC, laptop, tablet or smart phone. The WebOPI is built upon the Eclipse Rich Ajax Platform (RAP), which allows single sourcing between RCP and RAP. Most of the BOY widget code was reused for the WebOPI. OPIs displayed in a web browser look very similar to the original BOY OPIs. Most of BOY OPI functions are supported in WebOPI, including the support of Macros, Rules, JavaScript and Python script. Without any additional work, you can easily deploy OPIs created in BOY on a Tomcat Web server by copying them to a pre-configured directory.
+WebOPI aims to provide web access to Operator Interfaces (OPI) that were created in [[CSS BOY|https://sourceforge.net/apps/trac/cs-studio/wiki/BOY]], the Best OPI, Yet. With WebOPI, people can seamlessly visit their OPIs from anywhere in the world at any time via a web-browser-equipped device such as a PC, laptop, tablet or smart phone. The WebOPI is built upon the Eclipse Rich Ajax Platform (RAP), which allows single sourcing between RCP and RAP. Most of the BOY widget code was reused for the WebOPI. OPIs displayed in a web browser look very similar to the original BOY OPIs. Most of BOY OPI functions are supported in WebOPI, including the support of Macros, Rules, [[JavaScript]] and Python script. Without any additional work, you can easily deploy OPIs created in BOY on a Tomcat Web server by copying them to a pre-configured directory.
 
-{{{
-#!html
+```html
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif" alt="OPI in Chrome" /></a>
 
 <a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG" alt="Intensity Graph in Chrome" /></a>
 
-}}}
+```
 
-== Demo ==
- * [http://ics-web.sns.ornl.gov/webopi/ WebOPI]: BOY Examples with toolbar.
- * [http://ics-web.sns.ornl.gov/webopi/ws WebOPI]: BOY Examples without toolbar.
- * [http://ics-web.sns.ornl.gov/webopi/ms WebOPI Mobile Simple]: Mobile version of BOY Examples without toolbar.
+## Demo
+* [[WebOPI|http://ics-web.sns.ornl.gov/webopi/]]: BOY Examples with toolbar.
+* [[WebOPI|http://ics-web.sns.ornl.gov/webopi/ws]]: BOY Examples without toolbar.
+* [[WebOPI Mobile Simple|http://ics-web.sns.ornl.gov/webopi/ms]]: Mobile version of BOY Examples without toolbar.
 
-{{{
-#!html
+```html
 <h3>Compatible with...</h3>
     <p>
       WebOPI runs out of the box in all common web browsers. No browser add-ons are required.
@@ -51,19 +49,19 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 
 
 
-}}}
+```
 
 
-== Download == 
-[http://ics-web.sns.ornl.gov/css/products.html WebOPI]
+## Download 
+[[WebOPI|http://ics-web.sns.ornl.gov/css/products.html]]
 
-== Documents ==
-[http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html WebOPI User Manual]
+## Documents
+[[WebOPI User Manual|http://htmlpreview.github.com/?https://github.com/Control[[SystemStudio]]/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html]]
 
-[http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WebOPI_2012_EpicsMeeting.ppt Presentation at EPICS meeting 2012]
-
-
+[[Presentation at EPICS meeting 2012|http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WebOPI_2012_[[EpicsMeeting]].ppt]]
 
 
-== Mailing list ==
- * Have questions? Want to get update notification? Join [http://groups.google.com/group/css-boy?hl=en  BOY Group]!
+
+
+## Mailing list
+* Have questions? Want to get update notification? Join [[ BOY Group|http://groups.google.com/group/css-boy?hl=en]]!
