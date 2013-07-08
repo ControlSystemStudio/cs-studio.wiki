@@ -14,4 +14,4 @@ CSS offers implementations based on various LDAP schemas.
 
 ## How to configure Auth & Auth
 
-See *Authentication and Authorization* on https://ics-web.sns.ornl.gov/css/devel.html
+See *Authentication and Authorization* chapter in http://cs-studio.sourceforge.net/docbook/
