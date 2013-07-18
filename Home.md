@@ -45,3 +45,4 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * Previous CSS page on Source Forge: http://cs-studio.sourceforge.net/
 * DESY: http://css.desy.de
 * SNS: [[SNS Version of CSS|SNS]], http://ics-web.sns.ornl.gov/css
+* KEK: [[KEK version of CSS|KEK]], http://www-linac.kek.jp/cont/css/
