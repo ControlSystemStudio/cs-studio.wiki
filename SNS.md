@@ -1,8 +1,8 @@
 # CSS for SNS
-(XXX macro: "PageOutline")
 
-CSS plugins suitable for use at the SNS with defaults that apply to our network and control system infrastructure
-are available to SNS users from http://ics-web.sns.ornl.gov/css
+The CSS products used at the SNS are for the most part the same CSS plugins that everybody uses,
+but with default settings that apply to our network and control system infrastructure.
+Such products for SNS users are available from http://ics-web.sns.ornl.gov/css
 
 This includes:
 * Data Browser with support for the Channel Archiver and RDB archive
