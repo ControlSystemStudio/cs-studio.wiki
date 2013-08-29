@@ -4,3 +4,6 @@
 * BOY: null value from PVManager shows "disconnected"
 * CAJ/pvmanager: if the same channel is open with different qualifier (like {"longString":true} ) it has a small chance of not connecting. [issue #56](https://github.com/ControlSystemStudio/cs-studio/issues/56)
 * BOY pvname format issues [issue #64](https://github.com/ControlSystemStudio/cs-studio/issues/64)
+
+### 3.2.9 -> 3.2.10
+* RangeWidget: sliding functionality is lost with very small selection range
