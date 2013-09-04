@@ -20,12 +20,6 @@ BOY is a set of Eclipse plugins written in Java, which means it can be integrate
 
 ## News
 * [[What's new|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html]]
-* Following us on 
-
-
-```html
-<a href="https://plus.google.com/101349549663920375487/posts"><img src=""/></a>
-```
 
 * [[BOY goes web and mobile!|webopi]]
 
