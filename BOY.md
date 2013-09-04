@@ -13,12 +13,11 @@ The data communication layer is a separate layer which allows BOY connecting to 
 BOY is a set of Eclipse plugins written in Java, which means it can be integrated in any Eclipse RCP application. It has been tested that BOY runs well on Windows, Unix and X OS platforms. 
 
 
-```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/BOY_Editor.PNG"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/BOY_Editor.PNG" alt="Editing Environment" /></a>
+[[BOY/BOY_Editor.PNG]]
 
-<a href="https://sourceforge.net/apps/trac/cs-studio/attachment/wiki/BOY/widgets.png"><img height=300 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/BOY/widgets.png" alt="Run Mode" /></a>
-<a href="https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots">See more screenshots</a>
-```
+[[BOY/widgets.png]]
+
+[See more screenshots](https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots)
 
 ## News
 * [[What's new|http://htmlpreview.github.com/?https://github.com/Control[[SystemStudio]]/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html]]
