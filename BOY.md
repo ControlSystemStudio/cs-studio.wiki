@@ -1,5 +1,4 @@
 # Best OPI, Yet (BOY)
-[[PageOutline(2-3)]]
 
 ## Introduction
 CSS BOY is an Operator Interface (OPI) development and runtime environment. An OPI is a general GUI but with extra facilities to connect to your live data directly. 
@@ -17,46 +16,40 @@ BOY is a set of Eclipse plugins written in Java, which means it can be integrate
 
 [[BOY/widgets.png]]
 
-[See more screenshots](https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_Screenshots)
+[See more BOY screen shots](BOY_Screenshots)
 
 ## News
-* [[What's new|http://htmlpreview.github.com/?https://github.com/Control[[SystemStudio]]/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html]]
+* [[What's new|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/ChangeLog.html]]
 * Following us on 
-```html
-<a href="https://plus.google.com/101349549663920375487/posts"><img src="https://ssl.gstatic.com/images/icons/gplus-32.png"/></a>
-```
-
-* [[BOY goes web and mobile!|https://sourceforge.net/apps/trac/cs-studio/wiki/webopi]]
 
 
 ```html
-<a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif"><img height=250 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_Widgets.gif" alt="OPI in Chrome" /></a>
-
-<a href="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG"><img height=250 src="https://sourceforge.net/apps/trac/cs-studio/raw-attachment/wiki/webopi/WebOPI_iPod.JPG" alt="Intensity Graph in Chrome" /></a>
-
+<a href="https://plus.google.com/101349549663920375487/posts"><img src=""/></a>
 ```
 
-* [[BOY Performance Test Report|https://sourceforge.net/apps/trac/cs-studio/wiki/BOYTest]]
+* [[BOY goes web and mobile!|webopi]]
 
 
-## Download
-BOY can be downloaded from SNS CSS website http://ics-web.sns.ornl.gov/css/products.html together with the whole CSS application. Basic EPICS version should be the simplest version to get BOY work for you.
+[[webopi/WebOPI_Widgets.gif]]
 
-* [[Source code on Github|https://github.com/Control[[SystemStudio]]/cs-studio/tree/master/applications/plugins]] (Plugins started with org.csstudio.opibuilder.*)
+[[webopi/WebOPI_iPod.JPG]]
+
+
+* [[BOY Performance Test Report|BOYTest]]
 
 ## Documents
 
 ### Tutorials
-* [[BOY Startup - Video on [[YouTube]]|http://www.youtube.com/watch?v=UYeiHJ3lT-4]]
-* [[Use Actions, Rules and Scripts - Video on [[YouTube]]|http://www.youtube.com/watch?v=tuYr2x1fkaM]]
+* [[BOY Startup - Video on YouTube|http://www.youtube.com/watch?v=UYeiHJ3lT-4]]
+* [[Use Actions, Rules and Scripts - Video on YouTube|http://www.youtube.com/watch?v=tuYr2x1fkaM]]
 * [[BOY Training Slides|http://ics-web.sns.ornl.gov/share/xihui/ihepTraining/BOY.pptx]]
-* [[Writing BOY Widgets and Custom [[ScriptUtil]]|http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WritingWidgets_[[EpicsMeeting2012]].ppt]]
+* [[Writing BOY Widgets and Custom ScriptUtil|http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WritingWidgets_EpicsMeeting2012.ppt]]
 * [[CSS Training|http://ics-web.sns.ornl.gov/kasemir/CSS/Training/]]
 
 ### Online Help
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [[BOY User Manual|http://htmlpreview.github.com/?https://github.com/Control[[SystemStudio]]/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/Contents.html]]
+You can also read it from here: [[BOY User Manual|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/Contents.html]]
 
 [[Help in Wiki|https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29]]
 
@@ -82,6 +75,5 @@ You can also read it from here: [[BOY User Manual|http://htmlpreview.github.com/
 * China Spallation Neutron Source ([[CSNS|http://csns.ihep.ac.cn/english/index.htm]])
 * And more...
 
-```html
-If you are using CSS BOY, please send your simply story to <a href="mailto:chenxihui1981@gmail.com">Xihui Chen</a>. We will publish it here so everyone can share your story.
-```
+
+If you are using CSS BOY, please send your simply story to [Xihui Chen](mailto:chenxihui1981@gmail.com). We will publish it here so everyone can share your story.
