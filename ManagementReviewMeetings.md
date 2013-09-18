@@ -16,18 +16,23 @@ Holiday Inn Express-Menlo Park
 
 ### General EPICS Agenda:
 
-Wednesday, October 2
-Two satellite meetings; EPICS V4, CS-Studio
+* **Wednesday, October 2**
+   
+    Two satellite meetings; EPICS V4, CS-Studio
 
-Thursday, October 3
-One satellite meeting; EPICS V4 / CS-Studio Joint
+* **Thursday, October 3**
+   
+    One satellite meeting; EPICS V4 / CS-Studio Joint
 
-Friday, October 4
-EPICS V4 / CS-Studio / Relational Database
+* **Friday, October 4**
+   
+    EPICS V4 / CS-Studio / Relational Database
 
-Saturday, October 5
-EPICS Users Meeting
-This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
+* **Saturday, October 5**
+   
+    EPICS Users Meeting 
+    
+    _This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California._
 
 
 ### Agenda Detail: 
@@ -84,8 +89,7 @@ This one-day meeting will take place before the ICALEPCS 2013 conference at the 
 | 16:30 | 18:00| Integrated services going forward    |         |
 
 
-*This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
-| Sat  |     | EPIC's Users Meeting | Presenter | 
+| Sat  |     | EPIC's Users Meeting* | Presenter | 
 | ------|-----|:--------------------------------------|:----------|
 | 9:00  | 9:15 | 3.15 Release information             | Johnson |
 | 9:15  | 9:30 | Redundant IOCs                       | Matthias Clausen |
@@ -109,3 +113,5 @@ This one-day meeting will take place before the ICALEPCS 2013 conference at the 
 | 16:10 | 16:40| CSS Workshop report - Ongoing work    |  Berryman       |   
 | 16:40 | 17:05| CSS Infrastructure             | Carcassi        |
 | 17:05 | 17:30| CSS Tools                        |      Shroff   |          
+
+*This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
