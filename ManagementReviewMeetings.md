@@ -17,10 +17,10 @@ Holiday Inn Express-Menlo Park
 ### General EPICS Agenda:
 
 Wednesday, October 2
-Three satellite meetings; EPICS V4, CS-Studio
+Two satellite meetings; EPICS V4, CS-Studio
 
 Thursday, October 3
-Two satellite meetings; EPICS V4 / CS-Studio Joint, Relational Database
+One satellite meeting; EPICS V4 / CS-Studio Joint
 
 Friday, October 4
 EPICS V4 / CS-Studio / Relational Database
@@ -28,7 +28,7 @@ EPICS V4 / CS-Studio / Relational Database
 Saturday, October 5
 EPICS Users Meeting
 
-### General CS-Studio Agenda: 
+### CS-Studio Agenda: 
 
 | Wed   |     | EPICS V4                | Presenter |   |  Control System Studio     | Presenter |
 | ------|-----|:------------------------|:----------|---|----------------------------|-----------|
@@ -45,3 +45,64 @@ EPICS Users Meeting
 | 15:00 | 15:30| MSU model and lattice services | Chu   |   |  QA for CS-Studio / User feedback | Berryman  |
 | 15:30 | 16:00| break                   |              |   |  |   |
 | 16:00 | 17:30| V4 Roadmap              | White        |   | CS-Studio Roadmap | Berryman  |
+
+
+| Thur  |     | EPICS V4/Controls System Studio Joint | Presenter | 
+| ------|-----|:--------------------------------------|:----------|
+| 9:00  | 9:30 | PVManager  status / plans              | Carcassi |
+| 9:30  | 10:00| PVAccess Client Integration            | Sekoranja  |
+| 10:00 | 10:30| PVAccess New Client Interfaces        | Sekoranja     |
+| 10:30 | 11:00| break                                |           |
+| 11:00 | 11:30|                   |    | 
+| 11:30 | 12:00|              |    | 
+| 12:00 | 12:30|        |     | 
+| 12:30 | 14:00| lunch                                |           |  
+| 14:00 | 14:30| Vtypes / NTTypes      | Sekoranja | 
+| 14:30 | 15:00| Widgets for V Types | Carcassi   |  
+| 15:00 | 15:30|       | | 
+| 15:30 | 16:00| break                                |              |  
+| 16:00 | 17:30| Discussion infrastructure v service                           |         | 
+
+
+| Fri  |     | EPICS V4 / Controls System Studio / Relational Database Joint | Presenter | 
+| ------|-----|:--------------------------------------|:----------|
+| 9:00  | 9:30 | Channel Finder Service               | Lange     |
+| 9:30  | 10:00| Channel Finder Application           | Shroff    |
+| 10:00 | 10:30| Channel Finder Population            | Dalesio for Yang|
+| 10:30 | 11:00| break                                |           |
+| 11:00 | 11:30| Log book Service                     |   Shroff | 
+| 11:30 | 12:00| Log book application                 |   Shroff | 
+| 12:00 | 12:30| Log book applications                |   Dalseio | 
+| 12:30 | 14:00| lunch                                |           |  
+| 14:00 | 14:30| masar service                        | Shen      | 
+| 14:30 | 15:00| masar application                    | Shen   |  
+| 15:00 | 15:30| Security: Services and Applications  | Gysin & Vuppala | 
+| 15:30 | 16:00| break                                |              |  
+| 16:00 | 16:30| Rdb Services and Applications        |   Vuppala      |   
+| 16:30 | 18:00| Integrated services going forward    |         |
+
+
+| Sat  |     | EPIC's Users Meeting | Presenter | 
+| ------|-----|:--------------------------------------|:----------|
+| 9:00  | 9:15 | 3.15 Release information             | Johnson |
+| 9:15  | 9:30 | Redundant IOCs                       | Matthias Clausen |
+| 9:30  | 9:45 | Extensions to Redundancy             | Scott Bailey|
+| 9:45  | 10:00| 4.00 status / workshop report        |   White   |
+| 10:00 | 10:15| PVAccess Client Interface            |   Sekoranja | 
+| 10:15 | 10:30| PVAccess Server Interface            |   Lange | 
+| 10:30 | 11:00| break                                |          | 
+| 11:00 | 11:15| Using Message Broker with EPICS: SPX Controls Use Cases      |   Sinesa Veseli    |  
+| 11:15 | 11:45| New Archive Appliance                | Murali   | 
+| 11:45 | 12:00| Archive Engine for large data sets   | Malitsky  |  
+| 12:00 | 12:15| Archive Service                      | Hickin | 
+| 12:15 | 13:45| lunch                               |              |  
+| 13:45 | 14:00| Database workshop Report       |   Vuppala      |   
+| 14:00 | 14:20| Channel Finder Service         |   Lange      |
+| 14:20 | 14:40| Olog Service                   |   Shroff      |   
+| 14:40 | 15:00| MASAR Service                  |   Shen      |   
+| 15:00 | 15:15| V3 Database Service - throughput    |  Davidsaver       |   
+| 15:15 | 15:45| break                          |         |   
+| 15:45 | 16:10| EPICS-QT update                     | Paul Martin       |   
+| 16:10 | 16:40| CSS Workshop report - Ongoing work    |  Berryman       |   
+| 16:40 | 17:05| CSS Infrastructure             | Carcassi        |
+| 17:05 | 17:30| CSS Tools                        |      Shroff   |          
