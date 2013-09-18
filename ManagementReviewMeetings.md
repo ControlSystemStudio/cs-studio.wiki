@@ -1,4 +1,4 @@
-## October 2, 2013 Management Review Meeting
+## October 2, 2013 CS-Studio Management Review Meeting
 
 pre-ICALEPCS CS-Studio meeting General Information:
 
@@ -28,7 +28,7 @@ EPICS V4 / CS-Studio / Relational Database
 Saturday, October 5
 EPICS Users Meeting
 
-### CS-Studio Agenda: 
+### Agenda Detail: 
 
 | Wed   |     | EPICS V4                | Presenter |   |  Control System Studio     | Presenter |
 | ------|-----|:------------------------|:----------|---|----------------------------|-----------|
@@ -53,15 +53,15 @@ EPICS Users Meeting
 | 9:30  | 10:00| PVAccess Client Integration            | Sekoranja  |
 | 10:00 | 10:30| PVAccess New Client Interfaces        | Sekoranja     |
 | 10:30 | 11:00| break                                |           |
-| 11:00 | 11:30|                   |    | 
-| 11:30 | 12:00|              |    | 
-| 12:00 | 12:30|        |     | 
+| 11:00 | 11:30|  Types Discussion                |    | 
+| 11:30 | 12:00|  Types Discussion       |    | 
+| 12:00 | 12:30|  Types Discussion       |     | 
 | 12:30 | 14:00| lunch                                |           |  
 | 14:00 | 14:30| Vtypes / NTTypes      | Sekoranja | 
 | 14:30 | 15:00| Widgets for V Types | Carcassi   |  
-| 15:00 | 15:30|       | | 
+| 15:00 | 15:30| Types Discussion       | | 
 | 15:30 | 16:00| break                                |              |  
-| 16:00 | 17:30| Discussion infrastructure v service                           |         | 
+| 16:00 | 17:30| Discussion Infrastructure V Service                           |         | 
 
 
 | Fri  |     | EPICS V4 / Controls System Studio / Relational Database Joint | Presenter | 
