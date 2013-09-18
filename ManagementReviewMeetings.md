@@ -27,6 +27,8 @@ EPICS V4 / CS-Studio / Relational Database
 
 Saturday, October 5
 EPICS Users Meeting
+This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
+
 
 ### Agenda Detail: 
 
@@ -82,6 +84,7 @@ EPICS Users Meeting
 | 16:30 | 18:00| Integrated services going forward    |         |
 
 
+*This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
 | Sat  |     | EPIC's Users Meeting | Presenter | 
 | ------|-----|:--------------------------------------|:----------|
 | 9:00  | 9:15 | 3.15 Release information             | Johnson |
