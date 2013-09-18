@@ -37,7 +37,7 @@ EPICS Users Meeting
 | 10:00 | 10:30| PVSrv status / plans    | Lange     |   | SNS BOY Use Cases | Kasemir  |
 | 10:30 | 11:00| break                   |           |   |                   |          |
 | 11:00 | 11:30| areaDetector Service    | Kickin   |   | FRIB BOY Use Cases | Berryman  |
-| 11:30 | 12:00| IOC / V4 status service | Davidsaver   |   | PXD subdetector BOY Use Cases  | Ristzert  |
+| 11:30 | 12:00| IOC / V4 status service | Davidsaver   |   | PXD subdetector BOY Use Cases  | Ritzert  |
 | 12:00 | 12:30| archive service status / plans | Malitsky   |   | BOY Plans | Kasemir  |
 | 12:30 | 14:00| lunch                   |     |   |    |    |
 | 14:00 | 14:30| NSLS model and lattice services | Shen   |   | VTypes, PVManager, Graphene | Carcassi  |
