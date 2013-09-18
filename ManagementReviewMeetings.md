@@ -19,20 +19,41 @@ Holiday Inn Express-Menlo Park
 * **Wednesday, October 2**
    
     Two satellite meetings; EPICS V4, CS-Studio
+    
+     1.  EPICS Version 4 Working Group, 
+         Building 52, room 308, Russian River Conference Room.
+         booked 8:00-16:00
+
+     2.  CSS group
+         Building 52, room 207 Sacramento River Conference Room
+         booked 8:00-16:00
 
 * **Thursday, October 3**
    
     One satellite meeting; EPICS V4 / CS-Studio Joint
 
+    1.  EPICS Version 4 Working Group, 
+        Building 52, room 308, Russian River Conference Room.
+        booked 8:00-16:00
+
+    2.  RDB group, 
+        Building 52, room 207 Sacramento River Conference Room
+        booked 8:00-16:00
+
 * **Friday, October 4**
    
     EPICS V4 / CS-Studio / Relational Database
+
+    1.  EPICS Version 4, CSS and RDB groups, joint meeting.
+        Building 52, room 308, Russian River Conference Room.
+        booked 8:00-16:00  
 
 * **Saturday, October 5**
    
     EPICS Users Meeting 
     
-    _This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California._
+    1.  This meeting will take place before the ICALEPCS 2013 conference at 
+        the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
 
 
 ### Agenda Detail: 
