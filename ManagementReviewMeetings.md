@@ -20,23 +20,23 @@ Holiday Inn Express-Menlo Park
    
     Two satellite meetings; EPICS V4, CS-Studio
     
-     1.  EPICS Version 4 Working Group, 
+     1.  EPICS Version 4 Working Group
          Building 52, room 308, Russian River Conference Room.
          booked 8:00-16:00
 
-     2.  CSS group
+     2.  CSS Group
          Building 52, room 207 Sacramento River Conference Room
          booked 8:00-16:00
 
 * **Thursday, October 3**
    
-    One satellite meeting; EPICS V4 / CS-Studio Joint
+    Two satellite meetings; EPICS V4 / CS-Studio Joint and RDB group
 
-    1.  EPICS Version 4 Working Group, 
+    1.  EPICS Version 4 Working Group, CSS Group
         Building 52, room 308, Russian River Conference Room.
         booked 8:00-16:00
 
-    2.  RDB group, 
+    2.  RDB Group 
         Building 52, room 207 Sacramento River Conference Room
         booked 8:00-16:00
 
@@ -61,14 +61,14 @@ Holiday Inn Express-Menlo Park
 | Wed   |     | EPICS V4                | Presenter |   |  Control System Studio     | Presenter |
 | ------|-----|:------------------------|:----------|---|----------------------------|-----------|
 | 9:00  | 9:30 | PVAccess Status / Plans | Sekoranja |   | CS-Studio Status and Plans | Berryman  |
-| 9:30  | 10:00| V3.15 status / Plans    | Johnson   |   | NSLSII BOY Use Cases  | Shroff |
-| 10:00 | 10:30| PVSrv status / plans    | Lange     |   | SNS BOY Use Cases | Kasemir  |
+| 9:30  | 10:00| V3.15 status / Plans    | Johnson   |   | NSLS-II BOY Use Cases  | Shroff |
+| 10:00 | 10:30| pvaSrv status / plans   | Lange     |   | SNS BOY Use Cases | Kasemir  |
 | 10:30 | 11:00| break                   |           |   |                   |          |
-| 11:00 | 11:30| areaDetector Service    | Kickin   |   | FRIB BOY Use Cases | Berryman  |
+| 11:00 | 11:30| areaDetector Service    | Hickin   |   | FRIB BOY Use Cases | Berryman  |
 | 11:30 | 12:00| IOC / V4 status service | Davidsaver   |   | PXD subdetector BOY Use Cases  | Ritzert  |
 | 12:00 | 12:30| archive service status / plans | Malitsky   |   | BOY Plans | Kasemir  |
 | 12:30 | 14:00| lunch                   |     |   |    |    |
-| 14:00 | 14:30| NSLS model and lattice services | Shen   |   | VTypes, PVManager, Graphene | Carcassi  |
+| 14:00 | 14:30| NSLS-II model and lattice services | Shen   |   | VTypes, PVManager, Graphene | Carcassi  |
 | 14:30 | 15:00| SLAC model and apps development and plans | White   |   | Repository / Build Plans / 4.x | Shroff/Berryman  |
 | 15:00 | 15:30| MSU model and lattice services | Chu   |   |  QA for CS-Studio / User feedback | Berryman  |
 | 15:30 | 16:00| break                   |              |   |  |   |
@@ -100,7 +100,7 @@ Holiday Inn Express-Menlo Park
 | 10:30 | 11:00| break                                |           |
 | 11:00 | 11:30| Log book Service                     |   Shroff | 
 | 11:30 | 12:00| Log book application                 |   Shroff | 
-| 12:00 | 12:30| Log book applications                |   Dalseio | 
+| 12:00 | 12:30| Log book applications                |   Dalesio | 
 | 12:30 | 14:00| lunch                                |           |  
 | 14:00 | 14:30| masar service                        | Shen      | 
 | 14:30 | 15:00| masar application                    | Shen   |  
