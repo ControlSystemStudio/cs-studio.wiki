@@ -24,7 +24,7 @@ Holiday Inn Express-Menlo Park
          Building 52, room 308, Russian River Conference Room.
          booked 8:00-16:00
 
-     2.  CSS Group
+     2.  CS-Studio Group
          Building 52, room 207 Sacramento River Conference Room
          booked 8:00-16:00
 
@@ -32,7 +32,7 @@ Holiday Inn Express-Menlo Park
    
     Two satellite meetings; EPICS V4 / CS-Studio Joint and RDB group
 
-    1.  EPICS Version 4 Working Group, CSS Group
+    1.  EPICS Version 4 Working Group, CS-Studio Group
         Building 52, room 308, Russian River Conference Room.
         booked 8:00-16:00
 
