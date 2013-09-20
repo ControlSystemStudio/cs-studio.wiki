@@ -1,7 +1,5 @@
 # Source Code Repository
 
-(XXX macro: "PageOutline")
-
 Since 2012, Sept. 7 the CSS sources are on github:
 * https://github.com/Control[[SystemStudio]]/cs-studio - Browse sources
 * `git clone https://github.com/Control[[SystemStudio]]/cs-studio.git` - Get copy of sources
