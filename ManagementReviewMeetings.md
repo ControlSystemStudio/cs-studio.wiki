@@ -110,7 +110,7 @@ Holiday Inn Express-Menlo Park
 | 16:30 | 18:00| Integrated services going forward    |         |
 
 
-| Sat  |     | EPIC's Users Meeting* | Presenter | 
+| Sat  |     | EPICS Users Meeting* | Presenter | 
 | ------|-----|:--------------------------------------|:----------|
 | 9:00  | 9:15 | 3.15 Release information             | Johnson |
 | 9:15  | 9:30 | Redundant IOCs                       | Matthias Clausen |
