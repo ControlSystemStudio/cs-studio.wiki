@@ -131,8 +131,8 @@ Holiday Inn Express-Menlo Park
 | 15:00 | 15:15| V3 Database Service - throughput    |  Davidsaver       |   
 | 15:15 | 15:45| break                          |         |   
 | 15:45 | 16:10| EPICS-QT update                     | Paul Martin       |   
-| 16:10 | 16:40| CSS Workshop report - Ongoing work    |  Berryman       |   
-| 16:40 | 17:05| CSS Infrastructure             | Carcassi        |
-| 17:05 | 17:30| CSS Tools                        |      Shroff   |          
+| 16:10 | 16:40| CS-Studio Workshop report - Ongoing work    |  Berryman       |   
+| 16:40 | 17:05| CS-Studio Infrastructure             | Carcassi        |
+| 17:05 | 17:30| CS-Studio Tools                        |      Shroff   |          
 
 *This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
