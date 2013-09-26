@@ -7,3 +7,5 @@
 
 ### 3.2.9 -> 3.2.10
 * RangeWidget: sliding functionality is lost with very small selection range
+
+### 3.2.10 -> 3.2.11
