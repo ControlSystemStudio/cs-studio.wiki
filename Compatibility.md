@@ -5,6 +5,7 @@
 * BOY: Font and widget sizes scale inconsistently [issue #107](https://github.com/ControlSystemStudio/cs-studio/issues/107)
 * Compatibility option for local PVs [issue #97](https://github.com/ControlSystemStudio/cs-studio/issues/97)
 * Databrowser oddities [issue #75](https://github.com/ControlSystemStudio/cs-studio/issues/75)
+* PVManager: max update rate has large impact on CPU usage/BOY performance issues with scripts because of pvmanager max-update-rate issue [#84](https://github.com/ControlSystemStudio/cs-studio/issues/84) [#131](https://github.com/ControlSystemStudio/cs-studio/issues/131)
 
 ### 3.2.9 -> 3.2.10
 * RangeWidget: sliding functionality is lost with very small selection range
