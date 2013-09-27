@@ -110,29 +110,12 @@ Holiday Inn Express-Menlo Park
 | 16:30 | 18:00| Integrated services going forward    |         |
 
 
-| Sat  |     | EPICS Users Meeting* | Presenter | 
+| Sat  |     | EPICS Users Meeting* |   | 
 | ------|-----|:--------------------------------------|:----------|
-| 9:00  | 9:15 | 3.15 Release information             | Johnson |
-| 9:15  | 9:30 | Redundant IOCs                       | Matthias Clausen |
-| 9:30  | 9:45 | Extensions to Redundancy             | Scott Bailey|
-| 9:45  | 10:00| 4.00 status / workshop report        |   White   |
-| 10:00 | 10:15| PVAccess Client Interface            |   Sekoranja | 
-| 10:15 | 10:30| PVAccess Server Interface            |   Lange | 
-| 10:30 | 11:00| break                                |          | 
-| 11:00 | 11:15| Using Message Broker with EPICS: SPX Controls Use Cases      |   Sinesa Veseli    |  
-| 11:15 | 11:45| New Archive Appliance                | Murali   | 
-| 11:45 | 12:00| Archive Engine for large data sets   | Malitsky  |  
-| 12:00 | 12:15| Archive Service                      | Hickin | 
-| 12:15 | 13:45| lunch                               |              |  
-| 13:45 | 14:00| Database workshop Report       |   Vuppala      |   
-| 14:00 | 14:20| Channel Finder Service         |   Lange      |
-| 14:20 | 14:40| Olog Service                   |   Shroff      |   
-| 14:40 | 15:00| MASAR Service                  |   Shen      |   
-| 15:00 | 15:15| V3 Database Service - throughput    |  Davidsaver       |   
-| 15:15 | 15:45| break                          |         |   
-| 15:45 | 16:10| EPICS-QT update                     | Paul Martin       |   
-| 16:10 | 16:40| CS-Studio Workshop report - Ongoing work    |  Berryman       |   
-| 16:40 | 17:05| CS-Studio Infrastructure             | Carcassi        |
-| 17:05 | 17:30| CS-Studio Tools                        |      Shroff   |          
+|       |    |                                        |           |
+
+
+[[http://www.aps.anl.gov/epics/meetings/2013-10/]]
+      
 
 *This one-day meeting will take place before the ICALEPCS 2013 conference at the Hyatt Regency Embarcadero hotel Seacliff room in San Francisco, California.
