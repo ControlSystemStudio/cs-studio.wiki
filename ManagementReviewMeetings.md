@@ -96,7 +96,7 @@ Holiday Inn Express-Menlo Park
 | ------|-----|:--------------------------------------|:----------|
 | 9:00  | 9:30 | Channel Finder Service               | Lange     |
 | 9:30  | 10:00| Channel Finder Application           | Shroff    |
-| 10:00 | 10:30| Channel Finder Population            | Dalesio for Yang|
+| 10:00 | 10:30| Channel Finder Population            | Shroff    |
 | 10:30 | 11:00| break                                |           |
 | 11:00 | 11:30| Log book Service                     |   Berryman  | 
 | 11:30 | 12:00| Log book application                 |   Shroff | 
