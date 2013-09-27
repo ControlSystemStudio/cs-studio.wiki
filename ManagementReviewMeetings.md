@@ -14,6 +14,10 @@ Holiday Inn Express-Menlo Park
 2834 El Camino Real, Redwood City, CA
 (650) 366-2000  · theredwoodcityhotel.com
 
+Best Western Plus Inn
+316 El Camino Real, Redwood City, CA
+(650) 366-3808
+
 ### General EPICS Agenda:
 
 * **Wednesday, October 2**
