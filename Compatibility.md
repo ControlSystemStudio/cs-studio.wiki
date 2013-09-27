@@ -1,7 +1,7 @@
 ## Compatibility Notes and Known Bugs
 
 ### 3.2.10 -> 3.2.11
-* BOY: screen update miss some events (likely caused by lack of synchronization)
+* BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
 
 ### 3.2.9 -> 3.2.10
 * RangeWidget: sliding functionality is lost with very small selection range
