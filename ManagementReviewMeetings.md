@@ -45,7 +45,7 @@ Holiday Inn Express-Menlo Park
     EPICS V4 / CS-Studio / Relational Database
 
     1.  EPICS Version 4, CSS and RDB groups, joint meeting.
-        Building 52, room 308, Russian River Conference Room.
+        Building 52, B052/306 King's River Conference Room.
         booked 8:00-16:00  
 
 * **Saturday, October 5**
