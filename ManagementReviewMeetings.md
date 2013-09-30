@@ -108,7 +108,7 @@ Best Western Plus Inn
 | 12:30 | 14:00| lunch                                |           |  
 | 14:00 | 14:30| masar service                        | Shen      | 
 | 14:30 | 15:00| masar application                    | Shen   |  
-| 15:00 | 15:30| Security: Services and Applications  | Gysin & Vuppala | 
+| 15:00 | 15:30| Security: Services and Applications  | Gysin & Bobnar | 
 | 15:30 | 16:00| break                                |              |  
 | 16:00 | 16:30| Rdb Services and Applications        |   Vuppala      |   
 | 16:30 | 18:00| Integrated services going forward    |         |
