@@ -12,3 +12,9 @@
   1. preparing bug fixes when can then be added to the hot fix branch with a pull request
   1. performing development work which does not merit a new named branch in the main repo
   1. by external developers
+
+Mylyn users:
+http://eclipsesource.com/blogs/2012/08/28/tips-and-tricks-using-eclipse-with-github/
+
+Github help:
+https://help.github.com/articles/using-pull-requests
