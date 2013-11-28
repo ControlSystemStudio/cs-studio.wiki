@@ -1,5 +1,8 @@
 ## Compatibility Notes and Known Bugs
 
+### 3.2.11 -> 3.2.12
+*
+
 ### 3.2.10 -> 3.2.11
 * BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
 * BOY: Font and widget sizes scale inconsistently [issue #107](https://github.com/ControlSystemStudio/cs-studio/issues/107)
