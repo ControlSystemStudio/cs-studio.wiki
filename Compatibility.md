@@ -1,7 +1,17 @@
 ## Compatibility Notes and Known Bugs
 
 ### 3.2.11 -> 3.2.12
-*
+* BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
+* Scan System >> "Open/Reset Scan Editor Perspective" icon is missing [issue #285](https://github.com/ControlSystemStudio/cs-studio/issues/285)
+* Scan System Online Help -> Logging: bad link to Scan Plot && Scan Data Display [issue #281](https://github.com/ControlSystemStudio/cs-studio/issues/281)
+* Databrowser: Strange lines at beginning of chart [issue #230](https://github.com/ControlSystemStudio/cs-studio/issues/230)
+* Workspace prompt on directory fail [issue #187](https://github.com/ControlSystemStudio/cs-studio/issues/187)
+* Exceptions thrown using step function in Probe interfaced with PVManager [issue #164](https://github.com/ControlSystemStudio/cs-studio/issues/164)
+* Service Button editor dialog [issue #163](https://github.com/ControlSystemStudio/cs-studio/issues/163)
+* BOY: Font and widget sizes scale inconsistently [issue #107](https://github.com/ControlSystemStudio/cs-studio/issues/107)
+* BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
+* Databrowser oddities [issue #75](https://github.com/ControlSystemStudio/cs-studio/issues/75)
+* Upgrade Range Widget [issue #67](https://github.com/ControlSystemStudio/cs-studio/issues/67)
 
 ### 3.2.10 -> 3.2.11
 * BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
