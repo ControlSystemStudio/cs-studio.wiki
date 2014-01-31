@@ -1,5 +1,17 @@
 ## Compatibility Notes and Known Bugs
 
+### 3.2.13 -> 3.2.14
+* Databrowser example for SWT crash on Ubuntu 13.10 [issue #350](https://github.com/ControlSystemStudio/cs-studio/issues/350)
+* BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
+* Data Browser: Allow 'drop' of PV names into plot on Linux [issue #298](https://github.com/ControlSystemStudio/cs-studio/issues/298)
+* Databrowser: Strange lines at beginning of chart [issue #230](https://github.com/ControlSystemStudio/cs-studio/issues/230)
+* Workspace prompt on directory fail [issue #187](https://github.com/ControlSystemStudio/cs-studio/issues/187)
+* Service Button editor dialog [issue #163](https://github.com/ControlSystemStudio/cs-studio/issues/163)
+* BOY: Font and widget sizes scale inconsistently [issue #107](https://github.com/ControlSystemStudio/cs-studio/issues/107)
+* BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
+* Databrowser oddities [issue #75](https://github.com/ControlSystemStudio/cs-studio/issues/75)
+* Upgrade Range Widget [issue #67](https://github.com/ControlSystemStudio/cs-studio/issues/67)
+
 ### 3.2.11 -> 3.2.12
 * BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
 * Scan System >> "Open/Reset Scan Editor Perspective" icon is missing [issue #285](https://github.com/ControlSystemStudio/cs-studio/issues/285)
