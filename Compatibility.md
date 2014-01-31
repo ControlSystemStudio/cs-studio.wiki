@@ -1,6 +1,6 @@
 ## Compatibility Notes and Known Bugs
 
-### 3.2.14 -> 3.2.15
+### 3.2.12 -> 3.2.14
 * Databrowser example for SWT crash on Ubuntu 13.10 [issue #350](https://github.com/ControlSystemStudio/cs-studio/issues/350)
 * BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
 * Data Browser: Allow 'drop' of PV names into plot on Linux [issue #298](https://github.com/ControlSystemStudio/cs-studio/issues/298)
