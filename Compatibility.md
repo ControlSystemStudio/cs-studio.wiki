@@ -4,6 +4,7 @@
 * Databrowser example for SWT crash on Ubuntu 13.10 [issue #350](https://github.com/ControlSystemStudio/cs-studio/issues/350)
 * BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
 * Data Browser: Allow 'drop' of PV names into plot on Linux [issue #298](https://github.com/ControlSystemStudio/cs-studio/issues/298)
+* logbook search dialog bugs and features [issue #257](https://github.com/ControlSystemStudio/cs-studio/issues/257)
 * Databrowser: Strange lines at beginning of chart [issue #230](https://github.com/ControlSystemStudio/cs-studio/issues/230)
 * Workspace prompt on directory fail [issue #187](https://github.com/ControlSystemStudio/cs-studio/issues/187)
 * Service Button editor dialog [issue #163](https://github.com/ControlSystemStudio/cs-studio/issues/163)
