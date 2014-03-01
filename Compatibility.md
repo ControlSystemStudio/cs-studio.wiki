@@ -1,5 +1,22 @@
 ## Compatibility Notes and Known Bugs
 
+### 3.2.14 -> 3.2.15
+* Autozoom overrides manual zoom on waveform xy-plots [issue #404](https://github.com/ControlSystemStudio/cs-studio/issues/404)
+* Zeroes after decimal are not displayed even if precision is specified [issue #403](https://github.com/ControlSystemStudio/cs-studio/issues/403)
+* BEAST alarms w/ incorrect timestamp [issue #353](https://github.com/ControlSystemStudio/cs-studio/issues/353)
+* Databrowser example for SWT crash on Ubuntu 13.10 [issue #350](https://github.com/ControlSystemStudio/cs-studio/issues/350)
+* BOY Combo widget issues when set from script [issue #348](https://github.com/ControlSystemStudio/cs-studio/issues/348)
+* Data Browser: Allow 'drop' of PV names into plot on Linux [issue #298](https://github.com/ControlSystemStudio/cs-studio/issues/298)
+* logbook search dialog bugs and features [issue #257](https://github.com/ControlSystemStudio/cs-studio/issues/257)
+* Databrowser: Strange lines at beginning of chart [issue #230](https://github.com/ControlSystemStudio/cs-studio/issues/230)
+* PVManager creates another subscription after each 'disconnect' [issue #216](https://github.com/ControlSystemStudio/cs-studio/issues/216)
+* Workspace prompt on directory fail [issue #187](https://github.com/ControlSystemStudio/cs-studio/issues/187)
+* Service Button editor dialog [issue #163](https://github.com/ControlSystemStudio/cs-studio/issues/163)
+* BOY: Font and widget sizes scale inconsistently [issue #107](https://github.com/ControlSystemStudio/cs-studio/issues/107)
+* BOY: screen update miss some events (likely caused by lack of synchronization) [issue #90](https://github.com/ControlSystemStudio/cs-studio/issues/90)
+* Databrowser oddities [issue #75](https://github.com/ControlSystemStudio/cs-studio/issues/75)
+* Upgrade Range Widget [issue #67](https://github.com/ControlSystemStudio/cs-studio/issues/
+
 ### 3.2.12 -> 3.2.14
 * Databrowser example for SWT crash on Ubuntu 13.10 [issue #350](https://github.com/ControlSystemStudio/cs-studio/issues/350)
 * BOY open detached sometimes doesn't open in databrowser perspective [issue #306](https://github.com/ControlSystemStudio/cs-studio/issues/306)
