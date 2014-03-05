@@ -15,10 +15,11 @@
 1. mvn clean install
 
 Here are the remaining third party plugins:
+Please initial if you are working on a set
 
-* org.eclipse.nebula.jface.gridviewer (v1.0.0)
-* org.eclipse.nebula.widgets.grid (v1.0.0)
-* org.eclipse.nebula.widgets.grid.feature (v1.0.0)
+* (EB) org.eclipse.nebula.jface.gridviewer (v1.0.0)
+* (EB) org.eclipse.nebula.widgets.grid (v1.0.0)
+* (EB) org.eclipse.nebula.widgets.grid.feature (v1.0.0)
 * org.ehcache (v2.5.2)
 * org.epics.graphene (v0.2.0)
 * org.epics.pvaccess (v3.1.1)
