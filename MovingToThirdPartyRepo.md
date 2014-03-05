@@ -1,4 +1,4 @@
-1. git subtree split -b
+1. git subtree split --prefix=path/to/plugin -b split
 1. git fetch split branch
 1. git subtree add fetched branch
 1. edit pom with current version and name of parent
