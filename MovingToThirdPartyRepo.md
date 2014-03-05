@@ -1,6 +1,6 @@
 1. git subtree split --prefix=path/to/plugin -b split
 1. git fetch split branch
-1. git subtree add fetched branch
+1. git subtree add --prefix=plugins/{plugin name} split
 1. edit pom with current version and name of parent
 1. edit parent pom add module
 1. update version of parent
