@@ -17,15 +17,12 @@
 Here are the remaining third party plugins:
 Please initial if you are working on a set
 
-* (EB) org.eclipse.nebula.jface.gridviewer (v1.0.0)
-* (EB) org.eclipse.nebula.widgets.grid (v1.0.0)
-* (EB) org.eclipse.nebula.widgets.grid.feature (v1.0.0)
 * org.ehcache (v2.5.2)
-* org.epics.graphene (v0.2.0)
-* org.epics.pvaccess (v3.1.1)
-* org.epics.pvdata (v3.1.1)
-* org.epics.util (v0.2.2)
-* org.epics.vtype (v2.1.0)
+* (EB)org.epics.graphene (v0.2.0)
+* (EB)org.epics.pvaccess (v3.1.1)
+* (EB)org.epics.pvdata (v3.1.1)
+* (EB)org.epics.util (v0.2.2)
+* (EB)org.epics.vtype (v2.1.0)
 * org.hamcrest (v1.3.0)
 * org.hibernate.v4.1.3.Final (v1.0.0)
 * org.hibernate.validator.v4.3.Final (v1.0.0)
