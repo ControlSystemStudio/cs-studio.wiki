@@ -17,7 +17,7 @@
 Here are the remaining third party plugins:
 Please initial if you are working on a set
 
-* org.ehcache (v2.5.2)
+* (EB)org.ehcache (v2.5.2)
 * (EB)org.epics.graphene (v0.2.0)
 * (EB)org.epics.pvaccess (v3.1.1)
 * (EB)org.epics.pvdata (v3.1.1)
