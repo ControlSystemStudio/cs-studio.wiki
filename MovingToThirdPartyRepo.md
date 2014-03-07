@@ -19,7 +19,7 @@
 ### Third party in maven
 1. add plugin to maven-osgi-bundles repo pom file
 
-### Here are the remaining third party plugins:
+### Here are the remaining third party plugins
 Please initial if you are working on a set
 
 * org.ehcache (v2.5.2)
