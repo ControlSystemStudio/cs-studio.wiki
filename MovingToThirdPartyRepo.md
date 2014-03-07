@@ -1,5 +1,4 @@
-
-third party not in maven or edited source
+### third party not in maven or edited source
 1. add source from cs-studio repo to cs-studio-thirdparty repo
 1. git subtree split --prefix=path/to/plugin -b split
 1. git fetch split branch
@@ -17,10 +16,10 @@ third party not in maven or edited source
 1. git commit
 1. mvn clean install
 
-Third party in maven:
+### Third party in maven
 1. add plugin to maven-osgi-bundles repo pom file
 
-Here are the remaining third party plugins:
+### Here are the remaining third party plugins:
 Please initial if you are working on a set
 
 * org.ehcache (v2.5.2)
