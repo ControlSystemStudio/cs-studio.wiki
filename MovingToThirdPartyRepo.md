@@ -22,7 +22,8 @@
 ### Here are the remaining third party plugins
 Please initial if you are working on a set
 
-* org.ehcache (v2.5.2)
+* org.hamcreat (v1.3.0) (DM)
+* org.ehcache (v2.5.2) (DM)
 * org.epics.graphene (v0.2.0)
 * org.epics.pvaccess (v3.1.1)
 * org.epics.pvdata (v3.1.1)
