@@ -25,6 +25,7 @@ Please initial if you are working on a set
 * org.mockito (v1.9.5) (DM)
 * org.hamcrest (v1.3.0) (DM)
 * org.ehcache (v2.5.2) (DM)
+* javax.mail
 * org.epics.graphene (v0.2.0)
 * org.epics.pvaccess (v3.1.1)
 * org.epics.pvdata (v3.1.1)
