@@ -26,8 +26,7 @@ Please initial if you are working on a set
 * org.epics.graphene (v0.2.0)
 * org.epics.pvaccess (v3.1.1)
 * org.epics.pvdata (v3.1.1)
-* org.hibernate.v4.1.3.Final (v1.0.0)
-* org.hibernate.validator.v4.3.Final (v1.0.0)
-exists yet?
+* org.hibernate.v4.1.3.Final (v1.0.0) (DM)
+* org.hibernate.validator.v4.3.Final (v1.0.0) exists yet? (DM)
 * org.diirt.pvmanger
 * org.diirt.graphene
