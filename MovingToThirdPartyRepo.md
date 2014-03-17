@@ -14,7 +14,7 @@
 1. run mvn update child versions 'mvn org.codehaus.mojo:versions-maven-plugin:2.1:update-child-modules'
 1. rm .versionsBackup files
 1. git commit
-1. mvn clean install
+1. mvn clean verify
 
 ### Third party in maven
 1. add plugin to maven-osgi-bundles repo pom file
