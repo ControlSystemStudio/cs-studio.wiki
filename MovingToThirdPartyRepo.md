@@ -34,7 +34,7 @@ Please initial if you are working on a set
 * org.diirt.pvmanger
 * org.diirt.graphene
 * org.csstudio.utility.pvmanager (DM)
-* org.csstudio.utility.pvmanager.epics
+* org.csstudio.utility.pvmanager.epics (DM)
 * org.csstudio.utility.pvmanager.exec
 * org.csstudio.utility.pvmanager.extra
 * org.csstudio.utility.pvmanager.file
