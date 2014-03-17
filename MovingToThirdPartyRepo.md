@@ -37,7 +37,7 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.epics (DM)
 * org.csstudio.utility.pvmanager.exec (DM)
 * org.csstudio.utility.pvmanager.extra
-* org.csstudio.utility.pvmanager.file
+* org.csstudio.utility.pvmanager.file (DM)
 * org.csstudio.utility.pvmanager.jdbc
 * org.csstudio.utility.pvmanager.loc
 * org.csstudio.utility.pvmanager.pva
@@ -45,7 +45,7 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.sys
 * org.csstudio.utility.pvmanager.ui
 * org.csstudio.utility.pvmanager.ui.toolbox
-* org.csstudio.utility.pvmanager.vtype
+* org.csstudio.utility.pvmanager.vtype (DM)
 * org.csstudio.utility.pvmanager.widgets
 * org.csstudio.utility.pvmanager.widgets.test
 * org.csstudio.pvmanager.ca.feature
