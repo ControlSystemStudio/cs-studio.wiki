@@ -33,3 +33,24 @@ Please initial if you are working on a set
 * org.hibernate.validator.v4.3.Final (v1.0.0) exists yet? (DM)
 * org.diirt.pvmanger
 * org.diirt.graphene
+* org.csstudio.utility.pvmanager (DM)
+* org.csstudio.utility.pvmanager.epics
+* org.csstudio.utility.pvmanager.exec
+* org.csstudio.utility.pvmanager.extra
+* org.csstudio.utility.pvmanager.file
+* org.csstudio.utility.pvmanager.jdbc
+* org.csstudio.utility.pvmanager.loc
+* org.csstudio.utility.pvmanager.pva
+* org.csstudio.utility.pvmanager.sim
+* org.csstudio.utility.pvmanager.sys
+* org.csstudio.utility.pvmanager.ui
+* org.csstudio.utility.pvmanager.ui.toolbox
+* org.csstudio.utility.pvmanager.vtype
+* org.csstudio.utility.pvmanager.widgets
+* org.csstudio.utility.pvmanager.widgets.test
+* org.csstudio.pvmanager.ca.feature
+* org.csstudio.pvmanager.exec.feature
+* org.csstudio.pvmanager.feature
+* org.csstudio.pvmanager.jdbc.feature
+* org.csstudio.pvmanager.pva.feature
+
