@@ -41,7 +41,7 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.jdbc (DM)
 * org.csstudio.utility.pvmanager.loc (DM)
 * org.csstudio.utility.pvmanager.pva (DM)
-* org.csstudio.utility.pvmanager.sim
+* org.csstudio.utility.pvmanager.sim (DM)
 * org.csstudio.utility.pvmanager.sys
 * org.csstudio.utility.pvmanager.ui
 * org.csstudio.utility.pvmanager.ui.toolbox
