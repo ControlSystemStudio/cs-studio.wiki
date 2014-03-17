@@ -11,7 +11,7 @@
 1. update version of feature pom
 1. edit category file version of feature
 1. edit category pom version
-1. run mvn update child versions 'mvn org.codehaus.mojo:versions-maven-plugin:2.1:update-child-modules'
+1. run mvn update child versions 'mvn org.codehaus.mojo:versions-maven-plugin:2.1:update-child-modules' ... doesn't work
 1. rm .versionsBackup files
 1. git commit
 1. mvn clean verify
