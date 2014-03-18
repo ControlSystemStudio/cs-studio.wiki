@@ -41,8 +41,8 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.pva (DM) DONE
 * org.csstudio.utility.pvmanager.sim (DM)
 * org.csstudio.utility.pvmanager.sys (DM)
-* org.csstudio.utility.pvmanager.ui
-* org.csstudio.utility.pvmanager.ui.toolbox
+* org.csstudio.utility.pvmanager.ui (DM)
+* org.csstudio.utility.pvmanager.ui.toolbox (DM)
 * org.csstudio.utility.pvmanager.vtype (DM) DONE
 * org.csstudio.utility.pvmanager.widgets
 * org.csstudio.utility.pvmanager.widgets.test
