@@ -25,8 +25,8 @@ Please initial if you are working on a set
 * org.mockito (v1.9.5) (DM)
 * org.hamcrest (v1.3.0) (DM)
 * org.ehcache (v2.5.2) (DM)
-* javax.mail
-* org.epics.graphene (v0.2.0)
+* javax.mail DONE
+* org.epics.graphene (v0.2.0) DONE
 * org.hibernate.v4.1.3.Final (v1.0.0) (DM)
 * org.hibernate.validator.v4.3.Final (v1.0.0) exists yet? (DM)
 * org.epics.pvdata (EB) DONE
@@ -44,11 +44,11 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.ui (DM)
 * org.csstudio.utility.pvmanager.ui.toolbox (DM)
 * org.csstudio.utility.pvmanager.vtype (DM) DONE
-* org.csstudio.utility.pvmanager.widgets
-* org.csstudio.utility.pvmanager.widgets.test
-* org.csstudio.pvmanager.ca.feature
-* org.csstudio.pvmanager.exec.feature
-* org.csstudio.pvmanager.feature
-* org.csstudio.pvmanager.jdbc.feature
-* org.csstudio.pvmanager.pva.feature
+* org.csstudio.utility.pvmanager.widgets N/A
+* org.csstudio.utility.pvmanager.widgets.test N/A
+* org.csstudio.pvmanager.ca.feature N/A
+* org.csstudio.pvmanager.exec.feature N/A
+* org.csstudio.pvmanager.feature N/A
+* org.csstudio.pvmanager.jdbc.feature N/A
+* org.csstudio.pvmanager.pva.feature N/A
 
