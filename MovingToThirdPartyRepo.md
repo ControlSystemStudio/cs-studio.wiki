@@ -38,7 +38,7 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager (DM) DONE
 * org.csstudio.utility.pvmanager.epics (DM) DONE
 * org.csstudio.utility.pvmanager.exec (DM) DONE
-* org.csstudio.utility.pvmanager.extra
+* org.csstudio.utility.pvmanager.extra (EB)
 * org.csstudio.utility.pvmanager.file (DM)
 * org.csstudio.utility.pvmanager.jdbc (DM)
 * org.csstudio.utility.pvmanager.loc (DM)
