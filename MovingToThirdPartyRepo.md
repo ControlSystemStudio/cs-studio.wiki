@@ -29,8 +29,6 @@ Please initial if you are working on a set
 * org.epics.graphene (v0.2.0)
 * org.hibernate.v4.1.3.Final (v1.0.0) (DM)
 * org.hibernate.validator.v4.3.Final (v1.0.0) exists yet? (DM)
-* org.diirt.pvmanger
-* org.diirt.graphene
 * org.epics.pvdata (EB) DONE
 * org.epics.pvaccess (EB) DONE
 * org.csstudio.utility.pvmanager (DM) DONE
