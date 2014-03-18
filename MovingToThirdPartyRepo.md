@@ -41,14 +41,14 @@ Please initial if you are working on a set
 * org.csstudio.utility.pvmanager.pva (DM) DONE
 * org.csstudio.utility.pvmanager.sim (DM) DONE
 * org.csstudio.utility.pvmanager.sys (DM) DONE
-* org.csstudio.utility.pvmanager.ui (DM)
-* org.csstudio.utility.pvmanager.ui.toolbox (DM)
+* org.csstudio.utility.pvmanager.ui (DM) (Keep in main repository)
+* org.csstudio.utility.pvmanager.ui.toolbox (DM) (Keep in main repository)
 * org.csstudio.utility.pvmanager.vtype (DM) DONE
-* org.csstudio.utility.pvmanager.widgets N/A
-* org.csstudio.utility.pvmanager.widgets.test N/A
-* org.csstudio.pvmanager.ca.feature N/A
-* org.csstudio.pvmanager.exec.feature N/A
-* org.csstudio.pvmanager.feature N/A
-* org.csstudio.pvmanager.jdbc.feature N/A
-* org.csstudio.pvmanager.pva.feature N/A
+* org.csstudio.utility.pvmanager.widgets (Keep in main repository)
+* org.csstudio.utility.pvmanager.widgets.test (Keep in main repository)
+* org.csstudio.pvmanager.ca.feature (Keep in main repository)
+* org.csstudio.pvmanager.exec.feature (Keep in main repository)
+* org.csstudio.pvmanager.feature (Keep in main repository)
+* org.csstudio.pvmanager.jdbc.feature (Keep in main repository)
+* org.csstudio.pvmanager.pva.feature (Keep in main repository)
 
