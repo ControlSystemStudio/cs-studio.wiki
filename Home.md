@@ -19,7 +19,6 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[Roadmap]] -- Discussion and planning for future releases
 * [[How to contribute|HowToContribute]] -- How do you submit bug reports, patches and new plug-ins.
 * [[Eclipse and CSS|EclipseAndCSS]] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
-* [[SourceRepository]] -- Where to get the sources
 * [[Ohloh Stats|https://www.ohloh.net/p/cs-studio]] -- Source code statistics (note: 73% of all stats are made up)
 * [[Plugins|http://cs-studio.sourceforge.net/plugins.html]] -- List of CSS Plugins w/ maintainer, short description
 * [[DevelopmentGuidlines]] -- Discussion on the Development procedures
