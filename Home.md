@@ -15,29 +15,25 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[UserIdeas]] -- Place for elaborating ideas for future versions of CSS
 * [[Google+|https://plus.google.com/101349549663920375487?prsrc=3]] -- Google+ page for CSS news
 
+
+
 ## Developer Documentation
 * [[Roadmap]] -- Discussion and planning for future releases
 * [[How to contribute|HowToContribute]] -- How do you submit bug reports, patches and new plug-ins.
 * [[Eclipse and CSS|EclipseAndCSS]] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
 * [[Ohloh Stats|https://www.ohloh.net/p/cs-studio]] -- Source code statistics (note: 73% of all stats are made up)
 * [[Plugins|http://cs-studio.sourceforge.net/plugins.html]] -- List of CSS Plugins w/ maintainer, short description
+* http://cs-studio.sourceforge.net/docbook/css_book.pdf - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
+ * http://cs-studio.sourceforge.net/docbook - HTML version
+  * https://ics-web.sns.ornl.gov/kasemir/CSS/Training - contains snapshot of the book if above link is blocked
 * [[DevelopmentGuidlines]] -- Discussion on the Development procedures
 * [[MercurialMigration]] -- Discussion on the migration of the repository from CVS to hg
 * [[Git]] -- Discussion on the migration of the repository from hg to git, tools and usage
 * [[BuildSystem]] -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
-* [[UpdateRepository]] -- Support for online updates or additions to CSS
 * [[UnitTests]] -- Suggestions for automated tests
 * [[IntroPages]] -- Suggestions for using the Eclipse Welcome/Intro 
 * [[Access tickets in Eclipse/Mylyn|TracEclipse]]
-* [[HierarchicalPreferences]] -- How to customize CSS for your site
-* [[JavaMessageServer]] -- Optional for logging, required for alarm handling
-* [[MessageLog]] -- Persistent message log in relational database
 * [[Localization]] -- How to add translations into other languages
-* [[Products]] -- How to create site-specific products
-* [[Authentication and Authorization|AuthAndAuth]]
-* http://cs-studio.sourceforge.net/docbook/css_book.pdf - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
- * http://cs-studio.sourceforge.net/docbook - HTML version
-  * https://ics-web.sns.ornl.gov/kasemir/CSS/Training - contains snapshot of the book if above link is blocked
 * [[org.csstudio.ui.menu|OrgCsstudioUiMenu]] -- Defines the main CSS menu and popup
 * [[cs-studio-core|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core]] -- Developer mailing list archive
  
