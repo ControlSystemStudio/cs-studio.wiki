@@ -9,30 +9,24 @@ Do you need Eclipse? Do you need to know Java? Find out!
 
 ## User Documentation
 * [[CSS Applications|Applications]] -- The general idea behind CSS
-* [[CompareProducts]] -- Compare the different distributions of CSS
 * [[Workspaces|Workspaces]] -- Where to store files in CSS
-* [[cs-studio-users|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users]] -- User mailing list archive
-* [[UserIdeas]] -- Place for elaborating ideas for future versions of CSS
-* [[Google+|https://plus.google.com/101349549663920375487?prsrc=3]] -- Google+ page for CSS news
+* [[http://aps.anl.gov/epics/tech-talk/index.php]] -- The EPICS tech-talk mailing list is by now the best place to ask questions, and the following are less frequented
+ * [[cs-studio-users|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users]] -- User mailing list archive
+ * [[UserIdeas]] -- Place for elaborating ideas for future versions of CSS
+ * [[Google+|https://plus.google.com/101349549663920375487?prsrc=3]] -- Google+ page for CSS news
 
 
 
 ## Developer Documentation
-* [[Roadmap]] -- Discussion and planning for future releases
-* [[How to contribute|HowToContribute]] -- How do you submit bug reports, patches and new plug-ins.
+* Development is coordinated at monthly meetings, see http://controlsystemstudio.org
 * [[Eclipse and CSS|EclipseAndCSS]] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
 * [[Ohloh Stats|https://www.ohloh.net/p/cs-studio]] -- Source code statistics (note: 73% of all stats are made up)
 * [[Plugins|http://cs-studio.sourceforge.net/plugins.html]] -- List of CSS Plugins w/ maintainer, short description
 * http://cs-studio.sourceforge.net/docbook/css_book.pdf - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
  * http://cs-studio.sourceforge.net/docbook - HTML version
   * https://ics-web.sns.ornl.gov/kasemir/CSS/Training - contains snapshot of the book if above link is blocked
-* [[DevelopmentGuidlines]] -- Discussion on the Development procedures
-* [[MercurialMigration]] -- Discussion on the migration of the repository from CVS to hg
-* [[Git]] -- Discussion on the migration of the repository from hg to git, tools and usage
-* [[BuildSystem]] -- Information on the build system, which can be run headless (without the UI) and creates the autoupdate site
 * [[UnitTests]] -- Suggestions for automated tests
 * [[IntroPages]] -- Suggestions for using the Eclipse Welcome/Intro 
-* [[Access tickets in Eclipse/Mylyn|TracEclipse]]
 * [[Localization]] -- How to add translations into other languages
 * [[org.csstudio.ui.menu|OrgCsstudioUiMenu]] -- Defines the main CSS menu and popup
 * [[cs-studio-core|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core]] -- Developer mailing list archive
