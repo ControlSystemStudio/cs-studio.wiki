@@ -53,7 +53,7 @@ WebOPI aims to provide web access to Operator Interfaces (OPI) that were created
 [[WebOPI|http://ics-web.sns.ornl.gov/css/products.html]]
 
 ## Documents
-[[WebOPI User Manual|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder.rap/html/WebOPI.html]]
+[[WebOPI User Manual|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/opibuilder/opibuilder-plugins/org.csstudio.opibuilder.rap/html/WebOPI.html]]
 
 [[Presentation at EPICS meeting 2012|http://ics-web.sns.ornl.gov/kasemir/CSS/Training/xihui/WebOPI_2012_EpicsMeeting.ppt]]
 
