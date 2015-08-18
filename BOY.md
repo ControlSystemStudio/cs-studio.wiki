@@ -43,7 +43,7 @@ BOY is a set of Eclipse plugins written in Java, which means it can be integrate
 ### Online Help
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [[BOY User Manual|http://htmlpreview.github.com/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/plugins/org.csstudio.opibuilder/html/Contents.html]]
+You can also read it from here: [[BOY User Manual|http://htmlpreview.github.io/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/opibuilder/opibuilder-plugins/org.csstudio.opibuilder/html/Contents.html]]
 
 [[Help in Wiki|https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29]]
 
