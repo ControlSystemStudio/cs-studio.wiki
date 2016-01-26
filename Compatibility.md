@@ -1,5 +1,8 @@
 ## Compatibility Notes and Known Bugs
 
+### 4.1.x and below
+* Crash when moving widgets including polyline [issue #1564](https://github.com/ControlSystemStudio/cs-studio/issues/1564)
+
 ### 3.2.14 -> 3.2.15
 * Autozoom overrides manual zoom on waveform xy-plots [issue #404](https://github.com/ControlSystemStudio/cs-studio/issues/404)
 * Zeroes after decimal are not displayed even if precision is specified [issue #403](https://github.com/ControlSystemStudio/cs-studio/issues/403)
