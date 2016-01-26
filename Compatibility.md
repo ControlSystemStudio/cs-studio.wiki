@@ -1,5 +1,8 @@
 ## Compatibility Notes and Known Bugs
 
+### 4.2.0
+* Diirt configuration and help documentation [issue #1520](https://github.com/ControlSystemStudio/cs-studio/issues/1520)
+
 ### 4.1.x and below
 * Crash when moving widgets including polyline [issue #1564](https://github.com/ControlSystemStudio/cs-studio/issues/1564)
 
