@@ -6,7 +6,15 @@ A meeting for CS-Studio users and developers
 NSLSII Brookhaven National Laboratory
 
 ### Hotel information:
+Fairfield Inn Medford Long Island  
+3-star hotel  
+Address: 2695 Route 112, Medford, NY 11763  
+Phone:(631) 447-6200  
 
+SpringHill Suites Long Island Brookhaven  
+3-star hotel  
+Address: 2 Sawgrass Dr, Bellport, NY 11713  
+Phone:(631) 924-0090  
 
 ### General Agenda:
 * **Monday, April 4th**
