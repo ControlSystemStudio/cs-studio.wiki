@@ -29,11 +29,11 @@ Phone:(631) 924-0090
 
     Eclipse perspective and their application to CS-Studio
 
-* **Thursday, April 6th**
+* **Thursday, April 7th**
 
     CS-Studio next generation Display managers
 
-* **Friday, April 6th**
+* **Friday, April 8th**
   
     CS-Studio and python integration 
 
