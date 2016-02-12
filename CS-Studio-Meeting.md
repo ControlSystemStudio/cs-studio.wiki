@@ -1,4 +1,4 @@
-## April 4-8, 2013 CS-Studio Meeting
+## April 4-8, 2016 CS-Studio Meeting
 
 A meeting for CS-Studio users and developers 
 
