@@ -21,15 +21,15 @@ Phone:(631) 924-0090
 ### General Agenda:
 * **Monday, April 4th**
    
-    CS-Studio training   
+    Creating CS-Studio training resources
 
 * **Tuesday, April 5th**
    
-    CS-Studio training & Management Review Meeting
+    CS-Studio training resources & Management Review Meeting
 
 * **Wednesday, April 6th**
 
-    Eclipse perspective and their application to CS-Studio
+    Eclipse perspectives and their application to CS-Studio
 
 * **Thursday, April 7th**
 
