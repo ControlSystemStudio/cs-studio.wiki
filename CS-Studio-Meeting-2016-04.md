@@ -21,11 +21,11 @@ Phone:(631) 924-0090
 ### General Agenda:
 * **Monday, April 4th**
    
-    Creating CS-Studio training resources
+    CS-Studio training
 
 * **Tuesday, April 5th**
    
-    CS-Studio training resources & Management Review Meeting
+    CS-Studio training & Management Review Meeting
 
 * **Wednesday, April 6th**
 
