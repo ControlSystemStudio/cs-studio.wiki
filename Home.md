@@ -20,7 +20,8 @@ Do you need Eclipse? Do you need to know Java? Find out!
 ## Developer Documentation
 * Development is coordinated at monthly meetings, see http://controlsystemstudio.org
 * [[Eclipse and CSS|EclipseAndCSS]] -- Explanation of terms, Links for Eclipse and CSS Development: Tutorials, ...
-* [[Ohloh Stats|https://www.ohloh.net/p/cs-studio]] -- Source code statistics (note: 73% of all stats are made up)
+* [[HowToContribute]] - how to get started developing
+* [[CodingGuidelines]] - rules to follow
 * [[Plugins|http://cs-studio.sourceforge.net/plugins.html]] -- List of CSS Plugins w/ maintainer, short description
 * http://cs-studio.sourceforge.net/docbook/css_book.pdf - CSS 'Guide': Guides through the steps of installing CSS with an Alarm and Archive system (as used by SNS)
  * http://cs-studio.sourceforge.net/docbook - HTML version
@@ -30,6 +31,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[Localization]] -- How to add translations into other languages
 * [[org.csstudio.ui.menu|OrgCsstudioUiMenu]] -- Defines the main CSS menu and popup
 * [[cs-studio-core|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-core]] -- Developer mailing list archive
+* [[Ohloh Stats|https://www.ohloh.net/p/cs-studio]] -- Source code statistics (note: 73% of all stats are made up)
  
 ## Collaborator Sites
 * Previous CSS page on Source Forge: http://cs-studio.sourceforge.net/
