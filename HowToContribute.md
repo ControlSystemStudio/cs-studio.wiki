@@ -14,7 +14,7 @@ You should [[open a ticket|https://github.com/ControlSystemStudio/cs-studio/issu
 ### Contribute a patch
 
 * Open a ticket corresponding to the work you are about to do.  This helps keep track of new developments.
-* Create a branch starting from one of the active branches and develop on this branch.
+* Create a branch starting from one of the active branches and develop on the new branch.
 * [[Submit a pull request|https://github.com/ControlSystemStudio/cs-studio/pulls]]
 * There should be some discussion and we will help you to get your patch merged.
 
