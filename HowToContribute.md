@@ -8,7 +8,8 @@ You should [[open a ticket|https://github.com/ControlSystemStudio/cs-studio/issu
 
 ### Development guidelines
 
-For the code conventions we are using, see [[Development Guidelines]].
+* For the code conventions we are using, see [[CodingGuidelines]].
+* For the Git workflow, see [[Developmentguidlines]].
 
 ### Contribute a patch
 
