@@ -25,6 +25,8 @@
 * Window | Preferences | General | Editors | Text Editors | Show whitespace characters
 * Window | Preferences | Java | Editor | Save Actions | Configure... | Code Organising 
  * remove trailing whitespace
+* Window | Preferences | General | Workspace
+ * Set 'New text file line delimiter' to Unix if it's not the default already
 
 ### Unit tests
 
