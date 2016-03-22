@@ -21,12 +21,17 @@
 
 ### Useful Eclipse settings
 
-* Window | Preferences | Maven | Errors/Warnings and downgrade errors to warnings
+* Window | Preferences | Java | Code Style | Formatter 
+ * Edit ... and select the Indentation tab
+ * Tab policy: Spaces only
+ * Indentation size: 4
+ * Tab size: 4
 * Window | Preferences | General | Editors | Text Editors | Show whitespace characters
 * Window | Preferences | Java | Editor | Save Actions | Configure... | Code Organising 
  * remove trailing whitespace
 * Window | Preferences | General | Workspace
  * Set 'New text file line delimiter' to Unix if it's not the default already
+* Window | Preferences | Maven | Errors/Warnings and downgrade errors to warnings
 
 ### Unit tests
 
