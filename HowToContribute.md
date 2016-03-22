@@ -1,33 +1,29 @@
-# How to Contribute to CSS
+# How to Contribute to CS-Studio
 
-If you want to ...
+CS-Studio development is hosted on Github.  You will need a Github account.
 
-## ... contribute to the documentation
+## Reporting problems
 
-Get a [[SourceForge]] account to get access to this wiki and contribute content.
+You should [[open a ticket|https://github.com/ControlSystemStudio/cs-studio/issues]].
 
-## ... report problems
+## Development guidelines
 
-You should [[open a ticket|https://sourceforge.net/apps/trac/cs-studio/newticket]] and select the appropriate component. If the component is not there, use the mailing list.
+For the code conventions we are using, see DevelopmentGuidelines.
 
-## ... contribute a patch
+## Contribute a patch
 
-The first thing you do is contact the plug-in maintainer (don't commit to a plug-in you do not maintain, please).
+* Open a ticket corresponding to the work you are about to do.  This helps keep track of new developments.
+* Create a branch starting from one of the active branches and develop on this branch.
+* [[Submit a pull request|https://github.com/ControlSystemStudio/cs-studio/pulls]]
+* There should be some discussion and we will help you to get your patch merged.
 
-The maintainer is found in the Bundle-Vendor property of the manifest file of each plug-in (also visible in Eclipse in Overview/General Information/Provider), and if you are unsure you can always write to the list. The maintainer will then decide whether you need to:
-* Send him a patch file
-* Open a Ticket with an attached patch
-* Commit in a separate branch
-* Commit on trunk
-* ...
-The maintainer will make that determination based on different factors (such as the size of the patch, the current state of development of the plug-in, the past history of contribution of the submitter, ...) and therefore it is not possible to give a single process for all cases. The single rule that always apply is contact the maintainer.
+## New plug-ins
 
-## ... contribute a new plug-in
+Plug-ins may be part of 'core', 'applications', or a site's specific product.  Ask if you are unsure of the best location.  New plugins are typically added to a feature in order to be installed in a product.
 
-You can add your plug-in in the application/plugin folder, if the plug-in is of general usefulness, or in the products/yoursite/plugin folder, if you either don't provide support or it has feature currently specific to your site.
-
-Use the Bundle-Vendor property of the manifest file of each plug-in (also visible in Eclipse in Overview/General Information/Provider) to record the author/mainter in the following form:
+Use the Bundle-Vendor property of the manifest file of each plug-in (also visible in Eclipse in Overview/General Information/Provider) to record the author/maintainer in the following form:
 
 ` Name Surname <email>[[Name Surname <email>|,]] - Site `
 
 For example: ` Gabriele Carcassi <carcassi@bnl.gov>, Kunal Shroff <kshroff@bnl.gov> - Brookhaven National Lab `
+
