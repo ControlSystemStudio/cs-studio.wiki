@@ -7,6 +7,7 @@
 ### Java
 
 * Use four spaces (no tabs) for indentation
+* Add the `@Override` annotation when overriding methods or implementing interface methods
 
 ### XML
 
