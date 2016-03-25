@@ -2,6 +2,19 @@
 
 CS-Studio development is hosted on Github.  You will need a Github account.
 
+### Fork us on Github
+
+All contributions are accepted  as Pull Request on [[Github|https://github.com/ControlSystemStudio/cs-studio]]
+
+### Attend Meetings
+
+We use Google Hangouts to share our progress and discuss issues
+Follow us on [[Google Plus|https://plus.google.com/101349549663920375487/posts]]
+Meetings are posted (viewable after being added to group)
+Minutes are posted to [[Google Docs|https://drive.google.com/folderview?id=0B_ikNAN_jxjPWmF6b3plYV8zbWM&usp=sharing_eid&tid=0Bxrrhhn0aTLWNS0teDEtNzRkVnc]]
+We meet the first Wednesday of each month (9am EST)
+Project groups meet once a week when actively developing
+
 ### Reporting problems
 
 You should [[open a ticket|https://github.com/ControlSystemStudio/cs-studio/issues]].
