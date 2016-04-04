@@ -21,7 +21,7 @@ When in doubt or have a question, you should [[open a ticket|https://github.com/
 ### Development guidelines
 
 * For the code conventions we are using, see [[CodingGuidelines]].
-* For the Git workflow, see [[Developmentguidlines]].
+* For the Git workflow, see [[DevelopmentGuidelines]].
 
 ### Contribute a patch
 
