@@ -14,7 +14,10 @@ b) Use "Save As" with a new name for a new perspective, or under the same name t
 
 #### Perspective preferences:
 
-1. Creating a OPI Runtime perspective with the default part stacks
+1. Creating a OPI Runtime perspective with the default part stacks  
+ The preference option to "Show OPI Runtime Stacks" adds one placeholder view in each part stack,
+which helps positioning views in those stacks.
+Remember, however, to close the placeholder views when done!
 
  `org.csstudio.opibuilder/show_opi_runtime_stacks=true`
 
@@ -30,9 +33,6 @@ When these part stacks are empty, they are invisible and it is thus impossible t
 into them. A display can be positioned "left" from the center, but the actual LEFT part stack would be
 even further to the left.
 
-The preference option to "Show OPI Runtime Stacks" adds one placeholder view in each part stack,
-which helps positioning views in those stacks.
-Remember, however, to close the placeholder views when done!
 
 
 ### Association of View to their input
