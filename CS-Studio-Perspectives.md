@@ -25,6 +25,8 @@ Remember, however, to close the placeholder views when done!
 
  Whenever a perspective is saved with the `save as` command, this will create a <perspective_name>.xmi file in the specified save folder. On startup cs-studio will load all the perspectives available in the load perspective folder, these perspectives will then be available in the perspective toolbar/open perspective editor.
 
+[[CS-Studio-Perspectives/perspective-preferences.png]]
+
 ### Layout of the "OPI Runtime" Perspective
 
 The OPI Runtime perspective has part stacks named CENTER, TOP, BOTTOM, LEFT, RIGHT which are
