@@ -10,7 +10,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
 ## User Documentation
 * [[CSS Applications|Applications]] -- The general idea behind CS-Studio
 * [[Workspaces|Workspaces]] -- Where to store files in CS-Studio
-* [[Perspectives|CS-Studio-Perspective]] -- CS-Studio perspectives
+* [[Perspectives|CS-Studio-Perspectives]] -- CS-Studio perspectives
 * [[http://aps.anl.gov/epics/tech-talk/index.php]] -- The EPICS tech-talk mailing list is by now the best place to ask questions, and the following are less frequented
  * [[cs-studio-users|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users]] -- User mailing list archive
  * [[UserIdeas]] -- Place for elaborating ideas for future versions of CS-Studio
