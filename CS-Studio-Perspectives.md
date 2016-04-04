@@ -12,8 +12,13 @@ After closing or moving views, either
 a) "Reset" the perspective to revert to the original layout  
 b) Use "Save As" with a new name for a new perspective, or under the same name to overwrite the existing perspective.
 
-Perspective preferences:
+#### Perspective preferences:
 
+1. Creating a OPI Runtime perspective with the default part stacks
+
+ `org.csstudio.opibuilder/show_opi_runtime_stacks=true`
+
+2. Setting the folder for saving and reading perspectives
 
 ### Layout of the "OPI Runtime" Perspective
 
