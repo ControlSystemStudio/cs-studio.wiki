@@ -23,7 +23,7 @@ Remember, however, to close the placeholder views when done!
 
 2. Setting the folder for saving and reading perspectives
 
- Whenever a perspective is saved with the `save as` command, this will create a <perspective_name>.xmi file in the specified save folder. On startup cs-studio will load all the perspectives available in the load perspective folder, these perspectives will then be available in the perspective toolbar/open perspective editor.
+ Whenever a perspective is saved with the `save as` command, this will create a \<perspective_name\>.xmi file in the specified 'save' directory. On startup cs-studio will load all the perspectives available in the 'load' directory, these perspectives will then be available in the perspective toolbar/open perspective editor.
 
 [[CS-Studio-Perspectives/perspective-preferences.png]]
 
