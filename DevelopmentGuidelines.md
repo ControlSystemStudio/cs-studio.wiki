@@ -1,4 +1,4 @@
-[[DevelopmentGuidlines/CS-StudioRepositoryStructure.png]]
+[[DevelopmentGuidelines/CS-StudioRepositoryStructure.png]]
 
 * **All commits to master and stable must be a pull request** 
 
