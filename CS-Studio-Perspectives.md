@@ -12,7 +12,8 @@ After closing or moving views, either
 a) "Reset" the perspective to revert to the original layout  
 b) Use "Save As" with a new name for a new perspective, or under the same name to overwrite the existing perspective.
 
-The OPI Runtime context menu option to switch to the "OPI Runtime Perspective" has been removed. It would direct the user back to an empty perspective.
+Perspective preferences:
+
 
 ### Layout of the "OPI Runtime" Perspective
 
