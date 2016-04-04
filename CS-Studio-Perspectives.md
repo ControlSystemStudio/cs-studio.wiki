@@ -35,29 +35,9 @@ even further to the left.
 
 
 
-### Association of View to their input
+### Known Issues  
 
-Views track their current input (path to *.opi, macros) in the RCP 'Memento',
-which is part of the 'persisted state' of the underlying E4 model.
-Perspectives track the IDs and positions of their views,
-and each view obtains its input from its memento.
-
-This works perfectly for allowing to restore the last known state of the workbench
-after a CS-Studio restart. When opening a previously closed perspective, its
-views and their location are restored as well, but note that this will use the last
-known input for each view.
-
-Example:
-Create a new perspective, place 'main.opi' in center, save as MAIN perspective, close perspective.
-
-Open MAIN perspective: Restored as saved.
-
-Open MAIN perspective, close 'main.opi', 'Reset' perspective: Restored as saved.
-
-Open MAIN perspective, use an action button in 'main.opi' to navigate to 'subsystem.opi': From now on, the MAIN perspective will show 'subsystem.opi' in the center, because the perspective tracks the view, and the view then tracks its most recent input.
-
-There is at this time no way to define an "original" input, to prevent the OPI View from saving changes to its input that result from navigating to other displays.
-
+https://github.com/ControlSystemStudio/cs-studio/issues/1707
 
 ### Multiple Windows
 
