@@ -1,7 +1,5 @@
 # Unit Tests
 
-(XXX macro: "PageOutline")
-
 -----
 **The following is currently under discussion. It's not finalized.**
 
