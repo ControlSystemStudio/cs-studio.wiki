@@ -41,16 +41,5 @@ Tests should have the following features:
     * Do not use excessive logging (there's no need if no one's watching), concentrate on important test debug info.
 * Use a Logger, not the standard console, if possible.
 
-Once a properly functioning test environment has been established, the hg push procedure should look like follows:
-* pulling the latest snapshot from the sourceforge repo
-* locking the repo that nobody else may push in between corrupting your current snapshot
-* merging your changesets with the latest snapshot
-* **run all tests of all bundles**
-    * green - pushing your changesets and unlocking the repo
-    * red - unlocking the repo and start debugging the failing tests 
-
-Whether such an ideal pushing routine is possible with our number of developers has yet to be found out - push wars might probably occur as the tests run for quite a while. 
-
-Possible ways to easen the trouble of push/commit wars are 'push queues' in which you reserve your place to commit and wait for your turn (or negotiate your place in the queue with somebody else). Or having a DVS after all, any site or group collects their changesets locally before the push, reducing the number of pushes to the sourceforge repo.
 
 
