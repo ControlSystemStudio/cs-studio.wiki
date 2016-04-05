@@ -29,9 +29,9 @@ Tests can even  be executed as part of an integration build.
 ## Types of Tests
 Technically, there are different types of tests which we identify by their file names:
 
-* Plain JUnit tests: `*[[Test]].java`
+* Plain JUnit tests: `*[[Test]].java`  
 http://maven.apache.org/surefire/maven-surefire-plugin/examples/inclusion-exclusion.html
-* JUnit Plug-in tests that need the Eclipse runtime but no GUI: `*[[IT]].java`
+* JUnit Plug-in tests that need the Eclipse runtime but no GUI: `*[[IT]].java`  
 https://maven.apache.org/surefire/maven-failsafe-plugin/examples/inclusion-exclusion.html
 * JUnit Plug-in tests that need the runtime and the GUI or A demo that requires user input or other interaction. Not a real test, but happens to be implemented with JUnit: `*Demo.java`
 
