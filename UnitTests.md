@@ -7,8 +7,6 @@ Lots of tests cannot be properly loaded, or be initialized, they might run forev
 Certainly many tests fail due to site specific settings.
 And of course many tests just fail.
 
-Our first task is to get the tests running for all sites, or, as second and worse choice, identifying which of them shall be disabled for a specific site and how to do so automatically.
------
 
 ## General
 Ideally, CSS code is developed in a test-driven manner.
