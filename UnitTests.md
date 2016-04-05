@@ -23,7 +23,8 @@ Tests can even  be executed as part of an integration build.
 
 ## Test plugins
 
-* Tests should be in a separate plugin with the name `.test` appended.
+* Tests should be in a separate plugin with the name `.test` appended
+* The test plugin should be a 'fragment' plugin with the plugin under test as the host
 * in `pom.xml`: `<packaging>eclipse-test-plugin</packaging>`
 
 ## Types of Tests
