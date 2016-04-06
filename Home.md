@@ -28,6 +28,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
  * http://cs-studio.sourceforge.net/docbook - HTML version
   * https://ics-web.sns.ornl.gov/kasemir/CSS/Training - contains snapshot of the book if above link is blocked
 * [[UnitTests]] -- Suggestions for automated tests
+* [[Logging]] -- Suggestions for logging
 * [[IntroPages]] -- Suggestions for using the Eclipse Welcome/Intro 
 * [[Localization]] -- How to add translations into other languages
 * [[org.csstudio.ui.menu|OrgCsstudioUiMenu]] -- Defines the main CS-Studio menu and popup
