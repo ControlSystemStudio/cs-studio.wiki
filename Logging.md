@@ -23,3 +23,6 @@ stack trace, including nested 'Caused by' exceptions:
     catch (Exception ex)
     {
         logger.log(Level.WARNING, "Something terrible happened", ex);
+
+Log Levels
+----------
