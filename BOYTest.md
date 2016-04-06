@@ -1,5 +1,4 @@
 # [[BOY|http://sourceforge.net/apps/trac/cs-studio/wiki/BOY]] Performance Test Report
-[[PageOutline(2-3)]]
 
 ## Test Infrastructure
 All tests were executed on two PCs:
