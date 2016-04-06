@@ -31,7 +31,9 @@
  * remove trailing whitespace
 * Window | Preferences | General | Workspace
  * Set 'New text file line delimiter' to Unix if it's not the default already
-* Window | Preferences | Maven | Errors/Warnings and downgrade errors to warnings
+* Window | Preferences | Maven | Discovery | Open Catalog
+ * Search for Tycho
+ * Install Tycho Project Configurators
 
 ### Unit tests
 
