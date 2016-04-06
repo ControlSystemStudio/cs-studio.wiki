@@ -43,20 +43,11 @@ BOY is a set of Eclipse plugins written in Java, which means it can be integrate
 ### Online Help
 Open CSS help via Help->Help Contents. BOY online help is under CSS Applications -> Display -> Best OPI Yet.
 
-You can also read it from here: [[BOY User Manual|http://htmlpreview.github.io/?https://github.com/ControlSystemStudio/cs-studio/blob/master/applications/opibuilder/opibuilder-plugins/org.csstudio.opibuilder/html/Contents.html]]
-
-[[Help in Wiki|https://confluence.aps.anl.gov/display/CSS/BOY+%28Best+OPI+Yet%29]]
-
-[[BOY FAQ|https://sourceforge.net/apps/trac/cs-studio/wiki/BOY_FAQ]]
 
 ### Presentations & Paper
 * [[Operator Interface Editor and Runtime – BOY |https://indico.bnl.gov/getFile.py/access?contribId=45&sessionId=37&resId=0&materialId=slides&confId=291]]
 * [[Writing widgets for BOY|https://indico.bnl.gov/getFile.py/access?contribId=89&sessionId=37&resId=0&materialId=slides&confId=291]]
 * [[BOY paper on PAC11|http://www.c-ad.bnl.gov/pac2011/proceedings/papers/weobn3.pdf]]
-
-
-## Mailing list
-* Have questions? Want to get update notification? Join [[ BOY Group|http://groups.google.com/group/css-boy?hl=en]]!
 
 ## Sites/Projects using BOY
 * Spallation Neutron Source ([[SNS|http://neutrons.ornl.gov/facilities/SNS/]])
@@ -69,5 +60,3 @@ You can also read it from here: [[BOY User Manual|http://htmlpreview.github.io/?
 * China Spallation Neutron Source ([[CSNS|http://csns.ihep.ac.cn/english/index.htm]])
 * And more...
 
-
-If you are using CSS BOY, please send your simply story to [Xihui Chen](mailto:chenxihui1981@gmail.com). We will publish it here so everyone can share your story.
