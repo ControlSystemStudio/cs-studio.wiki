@@ -4,4 +4,4 @@ Eclipse has a preference system that allows each plugin to provide default setti
 
 This is important if you need to for example configure the EPICS Channel Access address list for your product, and you want to do that in a way that all users at your site will start out with a useful default yet still allow individual adjustments.
 
-For details, refer to the chapter "Hierarchical Preferences" in http://cs-studio.sourceforge.net/docbook/css_book.pdf
+For details, refer to the [chapter "Hierarchical Preferences" in the docbook](http://cs-studio.sourceforge.net/docbook/ch06.html)
