@@ -46,3 +46,15 @@ stack trace, including nested 'Caused by' exceptions:
 
 Log Levels
 ----------
+
+`SEVERE`: Exceptions, errors that cause CS-Studio to fail in a way that is irrecoverable and will result in further errors across multiple applications. Will require a restart of CS-Studio, usually after a configuration problem has been fixed.
+
+`WARNING`: Exceptions, errors that developers and site administrators might need to investigate. Users will notice that something doesn't "work", but CS-Studio continues to run
+
+`INFO`: Messages that are reasonably significant to end users and system administrators. Not an error.
+
+`CONFIG`: Configuration detail, usually logged on startup, that might help to debug the configuration of CS-Studio.
+
+`FINE`, `FINER`, ..: Debug messages, for example logging the steps of the application logic, which are only of interest to developers when trying to analyze the detailed behavior of their code.
+
+
