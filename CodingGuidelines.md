@@ -15,9 +15,10 @@
 
 ### Eclipse plug-ins
 
-* Do not commit the `.settings` folder for a plug-in to Git
-* In the `.classpath` file, ensure the following entry `<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>` does not contain a specific Java version
 * In `META-INF/MANIFEST.MF`, ensure that the correct Java version is selected: `Bundle-RequiredExecutionEnvironment: JavaSE-1.8`
+* Do not commit the `.settings` folder for a plug-in to Git
+* Do not commit the `.classpath` file to Git
+* Do not commit the `.project` file to Git
 
 ### Useful Eclipse settings
 
