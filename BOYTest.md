@@ -1,4 +1,4 @@
-# [[BOY|http://sourceforge.net/apps/trac/cs-studio/wiki/BOY]] Performance Test Report
+# [BOY](http://sourceforge.net/apps/trac/cs-studio/wiki/BOY) Performance Test Report
 
 ## Test Infrastructure
 All tests were executed on two PCs:
