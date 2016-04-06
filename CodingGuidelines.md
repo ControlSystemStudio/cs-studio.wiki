@@ -39,3 +39,7 @@
 ### Unit tests
 
 See [[UnitTests]]
+
+### Logging
+
+See [[Logging]]
