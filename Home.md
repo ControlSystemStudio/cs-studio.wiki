@@ -14,7 +14,7 @@ Do you need Eclipse? Do you need to know Java? Find out!
 * [[http://aps.anl.gov/epics/tech-talk/index.php]] -- The EPICS tech-talk mailing list is by now the best place to ask questions, and the following are less frequented
  * [[cs-studio-users|http://sourceforge.net/mailarchive/forum.php?forum_name=cs-studio-users]] -- User mailing list archive
  * [[UserIdeas]] -- Place for elaborating ideas for future versions of CS-Studio
- * [[Google+|https://plus.google.com/101349549663920375487?prsrc=3]] -- Google+ page for CS-Studionews
+ * [[Google+|https://plus.google.com/101349549663920375487?prsrc=3]] -- Google+ page, mostly for Developer's online meetings
 
 
 
