@@ -43,3 +43,7 @@ See [[UnitTests]]
 ### Logging
 
 See [[Logging]]
+
+### Using third-party libraries
+
+See [[ThirdPartyLibraries]]
