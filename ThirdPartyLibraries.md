@@ -32,6 +32,7 @@ The solution is the buddy class loader:
 
 1) The Python plugin MANIFEST.MF includes `<Eclipse-BuddyPolicy>registered</Eclipse-BuddyPolicy>`. The `pom.xml` in the maven-osgi-bundles repo includes instructions to modify the original jython bundle by adding
 the `Eclipse-BuddyPolicy`.
+
 2) Every plugin that allows jython scripts to access its API add `Eclipse-RegisterBuddy: org.python.jython` to their MANIFEST.MF
 
 In combination, plugins that allow access to their API will thus be included in the list of "buddies" and appear in the jython class loader.
