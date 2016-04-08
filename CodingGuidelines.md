@@ -31,6 +31,7 @@
 * Window | Preferences | Java | Editor | Save Actions | Configure... | Code Organising 
  * remove trailing whitespace
 * Window | Preferences | General | Workspace
+ * Set 'Text File Encoding' to UTF-8 if it's not the default already
  * Set 'New text file line delimiter' to Unix if it's not the default already
 * Window | Preferences | Maven | Discovery | Open Catalog
  * Search for Tycho
