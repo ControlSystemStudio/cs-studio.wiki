@@ -1,7 +1,5 @@
 # Workspaces
 
-(XXX macro: "PageOutline")
-
 CSS uses a *Workspace*.
 This is a directory where the user stores configuration files for the various CSS tools.
 In addition, Eclipse creates a
