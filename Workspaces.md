@@ -44,7 +44,8 @@ If you know for sure that the workspace is indeed not in use, because no other i
 
 ## Shared Folders
 
-Projects and sub-folders of a project in a user's Workspace are private to a user. If you want to share configuration files with other CSS users, for example use common operator interface panels or [[DataBrowser]] configurations, you can link to a shared folder in the file system.
+Projects and sub-folders of a project in a user's Workspace are private to a user. If you want to share configuration files with other CSS users, for example use common operator interface panels or [DataBrowser](https://github.com/ControlSystemStudio/cs-studio/wiki/DataBrowser)
+configurations, you can link to a shared folder in the file system.
 
 In the SNS control room, a CSS command-line option creates a "Share" folder in each workspace that points to a shared location.
 
