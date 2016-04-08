@@ -1,7 +1,7 @@
 ## How to Contribute to CS-Studio
 
 * CS-Studio development is hosted on Github.  You will need a Github account.
-* The most complete documentation for developers is the [docbook](http://cs-studio.sourceforge.net/docbook/pt01.html)
+* The most complete documentation for developers is the [docbook](http://cs-studio.sourceforge.net/docbook/pt01.html).
 
 ### Fork us on Github
 
