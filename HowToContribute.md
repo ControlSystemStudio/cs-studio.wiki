@@ -5,7 +5,7 @@
 
 ### Fork us on Github
 
-All contributions are accepted  as Pull Request on [[Github|https://github.com/ControlSystemStudio/cs-studio]]
+All contributions are accepted  as Pull Requests on [[Github|https://github.com/ControlSystemStudio/cs-studio]].
 
 ### Attend Meetings
 
