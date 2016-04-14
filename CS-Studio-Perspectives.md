@@ -41,7 +41,7 @@ even further to the left.
 
 ### Known Issues  
 
-https://github.com/ControlSystemStudio/cs-studio/issues/1707
+https://github.com/ControlSystemStudio/cs-studio/issues/1707 (workaround: https://github.com/ControlSystemStudio/cs-studio/issues/1499)
 
 ### Multiple Windows
 
@@ -56,4 +56,9 @@ If you want displays to be outside of the original workbench window, there are t
 
 3) Standalone Window (shell)
    Not part of any perspective, will not be persisted over application restarts.
+
+----------
+
+For details on the evolution of perspective handling, see https://github.com/ControlSystemStudio/cs-studio/issues/544
+
   
