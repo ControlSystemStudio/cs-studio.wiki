@@ -6,4 +6,5 @@ A second benefit of OSGi is its definition of services.  A plugin may advertise 
 
 However, Java has its own method of providing services, known as Java-SPI (service provider interface).  We are finding that SPI and OSGi service mechanisms do not work well together.
 
-Meanwhile, Project Jigsaw, an implementation of the [Java Module System](https://en.wikipedia.org/wiki/Java_Module_System) will arrive in Java 9.
+Meanwhile, Project Jigsaw, an implementation of the [Java Module System](https://en.wikipedia.org/wiki/Java_Module_System), will arrive in Java 9.
+
