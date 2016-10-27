@@ -8,7 +8,7 @@ However, Java has its own method of providing services, known as Java-SPI (servi
 
 We are finding that SPI and OSGi service mechanisms do not work well together. Java SPI breaks down in the osgi environment...with each bundle having its own classloader (which will not discover the service provider in modules not loaded/visible), even after the service providers are discovered there are various others issues  associated with osgi rules on import/export of packages and the dynamic lifecycle of bundles (http://coderthoughts.blogspot.com/2011/08/javautilserviceloader-in-osgi.html & http://hwellmann.blogspot.com/2009/04/jdbc-drivers-in-osgi.html)
 
-While in CS-Studio we could follow the philosophy of the author of the Aries project, which states that the osgi services are superior in every possible way and thus should be used everywhere, unless we rewrite the above mentioned libraries and many more we have to come up with the mechanism on how to use java SPI within CS-Studio. 
+While in CS-Studio we could follow the philosophy of the author of the Aries project, which states that the osgi services are superior in every possible way and thus should be used everywhere, unless we rewrite the above mentioned libraries and many more we have to come up with a mechanism on how to use java SPI within CS-Studio. 
 
 Meanwhile, Project Jigsaw, an implementation of the [Java Module System](https://en.wikipedia.org/wiki/Java_Module_System), will arrive in Java 9.
 
