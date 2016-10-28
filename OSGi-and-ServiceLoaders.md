@@ -1,3 +1,5 @@
+### OSGi
+
 Since CS-Studio is built using Eclipse, it uses [OSGi](https://www.osgi.org/), "a component and service model for Java".
 
 One significant benefit of using OSGi is that it helps keep code modular with well-defined interfaces.  In Eclipse, OSGi bundles map to Eclipse plugins.
