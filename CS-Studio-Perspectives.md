@@ -1,3 +1,9 @@
+Eclipse Views and Perspectives
+----------------------------------
+
+In January 2016, CSS version 4.2 changes the *.opi runtimes to be based on "views".
+This allows their their arrangement to be saved, switched, restored as part of the Eclipse "Perspective" handling.
+
 
 How to create a new display perspective
 ----------------------------------
@@ -37,12 +43,6 @@ When these part stacks are empty, they are invisible and it is thus impossible t
 into them. A display can be positioned "left" from the center, but the actual LEFT part stack would be
 even further to the left.
 
-
-
-### Known Issues  
-
-https://github.com/ControlSystemStudio/cs-studio/issues/1707 (workaround: https://github.com/ControlSystemStudio/cs-studio/issues/1499)
-
 ### Multiple Windows
 
 If you want displays to be outside of the original workbench window, there are three options:
@@ -57,7 +57,36 @@ If you want displays to be outside of the original workbench window, there are t
 3) Standalone Window (shell)
    Not part of any perspective, will not be persisted over application restarts.
 
+
+### Locking the Display Layout
+
+By default, CS-Studio will start up with the same window layout in which it was last shut down.
+
+For operational setups it can sometimes be more practical to always start out with a known
+window layout, regardless of how it was shut down.
+For example, this allows you to create a setup where users always have some "Main" layout when they start CSS.
+They can then switch to a "Vacuum", "Experiment 1", etc. layout as desired.
+They can still move things around. For the most part, they can "reset" a perspective to get the original layout.
+When users close & restart CSS, that start again with the "Main" setup.
+
+If you want to "lock" a display setup:
+
+1. Create the desired perspectives
+2. Arrange windows as desired
+3. Exit CS-Studio
+4. Locate the workbench.xmi in the workspace folder, create a copy:
+ `cp YOUR_WORKSPACE/.metadata/.plugins/org.eclipse.e4.workbench/workbench.xmi $HOME/my_golden_workbench.xmi`
+5. Start CSS with the -workbench_xmi option:
+  `css -workbench_xmi  $HOME/my_golden_workbench.xmi`
+
+
+
+
 ----------
+
+### Known Issues  
+
+https://github.com/ControlSystemStudio/cs-studio/issues/1707 (workaround: https://github.com/ControlSystemStudio/cs-studio/issues/1499)
 
 For details on the evolution of perspective handling, see https://github.com/ControlSystemStudio/cs-studio/issues/544
 
