@@ -4,6 +4,8 @@ Eclipse Views and Perspectives
 In January 2016, CSS version 4.2 changes the *.opi runtimes to be based on "views".
 This allows their their arrangement to be saved, switched, restored as part of the Eclipse "Perspective" handling.
 
+For previous users of BOY, the key change is that *.opi display files are best opened in the "OPI Runtime" perspective, where a newly opened display will by default appear in the center.
+When starting in other perspectives, the center is usually occupied by the editors area.
 
 How to create a new display perspective
 ----------------------------------
