@@ -3,6 +3,7 @@
 
 * Remove any trailing whitespace for all files
 * Files should have Unix-style line endings
+* Files should use spaces (no tabs) for indentation
 
 ### Java
 
