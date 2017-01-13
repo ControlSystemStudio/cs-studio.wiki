@@ -37,6 +37,8 @@
 * Window | Preferences | Maven | Discovery | Open Catalog
  * Search for Tycho
  * Install Tycho Project Configurators
+* Window | Preferences | Maven | Errors/Warnings
+  * Ignore "version" duplicate of parent version - this is not a useful warning for us
 
 ### Unit tests
 
