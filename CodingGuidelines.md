@@ -24,19 +24,19 @@
 ### Useful Eclipse settings
 
 * Window | Preferences | Java | Code Style | Formatter 
- * Edit ... and select the Indentation tab
- * Tab policy: Spaces only
- * Indentation size: 4
- * Tab size: 4
+  * Edit ... and select the Indentation tab
+  * Tab policy: Spaces only
+  * Indentation size: 4
+  * Tab size: 4
 * Window | Preferences | General | Editors | Text Editors | Show whitespace characters
 * Window | Preferences | Java | Editor | Save Actions | Configure... | Code Organising 
- * remove trailing whitespace
+  * remove trailing whitespace
 * Window | Preferences | General | Workspace
- * Set 'Text File Encoding' to UTF-8 if it's not the default already
- * Set 'New text file line delimiter' to Unix if it's not the default already
+  * Set 'Text File Encoding' to UTF-8 if it's not the default already
+  * Set 'New text file line delimiter' to Unix if it's not the default already
 * Window | Preferences | Maven | Discovery | Open Catalog
- * Search for Tycho
- * Install Tycho Project Configurators
+  * Search for Tycho
+  * Install Tycho Project Configurators
 * Window | Preferences | Maven | Errors/Warnings
   * Ignore _"version" duplicate of parent version_ - this is not a useful warning for us
 
