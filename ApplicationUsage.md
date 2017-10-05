@@ -13,7 +13,7 @@
 | PV Field Viewer | ITER, SNS |
 | PVTable | ITER |
 | Save-restore Git | NSLSII, ESS, FRIB |
-| Save-restore Maven | NSLSII, ESS, FRIB |
+| Save-restore Masar | NSLSII, ESS, FRIB |
 | ChannelFinder | NSLSII, FRIB |
 | SNL Editor | ITER |
 | Shift | NSLSII |
