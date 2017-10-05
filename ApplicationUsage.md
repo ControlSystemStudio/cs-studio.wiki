@@ -18,6 +18,8 @@
 | SNL Editor | ITER |
 | Shift | NSLSII |
 | Scan | ITER, SNS, FRIB |
+| Email | ITER, NSLSII, ESS |
+| Pretune | NSLSII |
 
 Possibly abandoned:
 
