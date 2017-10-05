@@ -20,6 +20,7 @@
 | Scan | ITER, SNS, FRIB |
 | Email | ITER, NSLSII, ESS |
 | Pretune | NSLSII |
+| Fault | NSLSII |
 
 Possibly abandoned:
 
