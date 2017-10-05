@@ -3,7 +3,7 @@
 |-------------|------------------|
 | Probe | SNS |
 | PVManager Probe | DLS, ESS, NSLSII, ITER, FRIB |
-| BOY | DLS, ITER, NSLSII, FRIB |
+| BOY | DLS, ITER, NSLSII, FRIB, CSNS, TPS, ISIS, RAON, ESS |
 | Databrowser | DLS, ESS, NSLSII, ITER |
 | Display Builder | SNS, ESS |
 | Beast | ITER, NSLSII, FRIB, ESS |
