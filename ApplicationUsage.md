@@ -13,4 +13,13 @@
 | PV Field Viewer | ITER, SNS |
 | Save-restore Git | NSLSII, ESS, FRIB |
 | Save-restore Maven | NSLSII, ESS, FRIB |
-| ChannelFinder | NSLSII |
+| ChannelFinder | NSLSII, FRIB |
+| SNL Editor | ITER |
+| Shift | NSLSII |
+| Scan | ITER, SNS, FRIB |
+
+Possibly abandoned:
+
+* ADL Tree Viewer
+* SNL Details View
+* Signoff
