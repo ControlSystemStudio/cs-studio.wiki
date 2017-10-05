@@ -7,5 +7,6 @@
 | Databrowser | DLS, ESS, NSLSII, ITER |
 | Display Builder | SNS, ESS |
 | Beast | ITER, NSLSII, FRIB, ESS |
-
+| Logbook writer | NSLSII, ITER, CSS |
+| Logbook viewer | ESS, FRIB, ITER, NSLSII, RAON |
 
