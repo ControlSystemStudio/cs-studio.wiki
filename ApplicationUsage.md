@@ -11,3 +11,6 @@
 | Logbook viewer | ESS, FRIB, ITER, NSLSII, RAON, SNS |
 | PVTree | ITER, ESS, DLS, NSLSII, FRIB |
 | PV Field Viewer | ITER |
+| Save-restore Git | NSLSII, ESS |
+| Save-restore Maven | NSLSII, ESS |
+| ChannelFinder | NSLSII |
