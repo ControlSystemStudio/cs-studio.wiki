@@ -10,7 +10,7 @@
 | Logbook writer | NSLSII, ITER, CSS, RAON, ESS, FRIB, SNS |
 | Logbook viewer | ESS, FRIB, ITER, NSLSII, RAON, SNS |
 | PVTree | ITER, ESS, DLS, NSLSII, FRIB |
-| PV Field Viewer | ITER |
+| PV Field Viewer | ITER, SNS |
 | Save-restore Git | NSLSII, ESS, FRIB |
 | Save-restore Maven | NSLSII, ESS, FRIB |
 | ChannelFinder | NSLSII |
