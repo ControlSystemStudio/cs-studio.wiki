@@ -6,3 +6,6 @@
 | BOY | DLS, ITER, NSLSII, FRIB |
 | Databrowser | DLS, ESS, NSLSII, ITER |
 | Display Builder | SNS, ESS |
+| Beast | ITER, NSLSII, FRIB, ESS |
+
+
