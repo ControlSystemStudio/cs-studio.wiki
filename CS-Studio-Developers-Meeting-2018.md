@@ -1,6 +1,6 @@
-## May 7-11, 2018 CS-Studio Meeting
+## May 7-11, 2018 CS-Studio & EPICS developers Meeting
 
-A meeting for CS-Studio users and developers 
+A meeting for CS-Studio and EPICS developers to prepare for the next development cycles and future releases of the EPICS control system and the CS-Studio toolkit. 
 
 ### Location: 
 NSLSII Brookhaven National Laboratory
