@@ -5,6 +5,9 @@ A meeting for CS-Studio and EPICS developers to prepare for the next development
 ### Location: 
 NSLSII Brookhaven National Laboratory
 
+### Register:
+https://docs.google.com/forms/d/1R7pca-ExPmXLChIzkiv9maHh4vlmniVNfWVsRvtsvyo/edit
+
 ### Hotel information:
 [Fairfield Inn Medford Long Island ](http://www.marriott.com/hotels/travel/ispmf-fairfield-inn-medford-long-island/) 
 
