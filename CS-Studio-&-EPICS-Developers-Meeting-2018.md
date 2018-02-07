@@ -33,7 +33,7 @@ Phoebus
 * Demonstration of current features.
 * Add hooks into CS-Studio/RCP to launch content in phoebus.
   Idea: CSS serializes PVs etc. into clipboard, then start something like 
-	“phoebus clipboard?app=databrowser”
+	“phoebus clipboard://?app=databrowser”
   to have it start an application with content from clipboard.
 * Review 'help wanted' issues as opportunity for those interested in joining to get started.
 
