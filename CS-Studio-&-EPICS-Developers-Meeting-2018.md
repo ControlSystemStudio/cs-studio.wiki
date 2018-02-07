@@ -24,7 +24,7 @@ Phone:(631) 924-0090
 ### Agenda: 
 _Details depend on specific interests of actual participants._
 
-Ideas:
+_Please add your ideas here:_
 
 CS-Studio/RCP on Java 9
 * It simply needs to run on Java 9. How do we get there?
