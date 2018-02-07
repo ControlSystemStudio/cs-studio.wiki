@@ -22,12 +22,12 @@ Address: 2 Sawgrass Dr, Bellport, NY 11713
 Phone:(631) 924-0090  
 
 ### Agenda: 
-Details depend on specific interests of actual participants.
+_Details depend on specific interests of actual participants._
 
 Ideas:
 
 CS-Studio/RCP on Java 9
-It simply needs to run on Java 9. How do we get there?
+* It simply needs to run on Java 9. How do we get there?
 
 Phoebus
 * Demonstration of current features.
@@ -38,5 +38,5 @@ Phoebus
 * Review 'help wanted' issues as opportunity for those interested in joining to get started.
 
 Web Displays
-RCP-based approach lacks performance.
-At last EPICS meeting, promise of joined effort by Klemen/SNS and Ryan/JLab on common web display tool. Should we support that and retire the webopi?
+* RCP-based approach lacks performance.
+  At last EPICS meeting, promise of joined effort by Klemen/SNS and Ryan/JLab on common web display tool. Should we support that and retire the webopi?
