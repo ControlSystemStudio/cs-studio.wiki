@@ -21,6 +21,12 @@ Phone:(631) 447-6200
 Address: 2 Sawgrass Dr, Bellport, NY 11713  
 Phone:(631) 924-0090  
 
+[Hampton Inn Long Island - Brookhaven](https://secure3.hilton.com/en_US/hp/reservation/book.htm?execution=e1s1)
+
+3-star hotel  
+2000 North Ocean Avenue, Farmingville, New York, 11738  
+Phone: (631)-732-7300   
+
 ### Agenda: 
 _Details depend on specific interests of actual participants._
 
