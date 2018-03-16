@@ -1,6 +1,8 @@
-## May 7-11, 2018 CS-Studio & EPICS developers Meeting
+## May 7-11, 2018 CS-Studio & EPICS Core developers Meeting
 
-A meeting for CS-Studio and EPICS developers to prepare for the next development cycles and future releases of the EPICS control system and the CS-Studio toolkit. 
+A meeting for CS-Studio and EPICS Core developers to prepare for the next development cycles and future releases of the EPICS control system and the CS-Studio toolkit. 
+
+The EPICS Core group will meet from Tuesday morning (May 8th) through lunchtime on Thursday (May 10th). Which parts of this period will be joint with the CS-Studio group has yet TBD.
 
 ### Location: 
 NSLSII Brookhaven National Laboratory
@@ -27,7 +29,7 @@ Phone:(631) 924-0090
 2000 North Ocean Avenue, Farmingville, New York, 11738  
 Phone: (631)-732-7300   
 
-### Agenda: 
+### CS-Studio Agenda: 
 _Details depend on specific interests of actual participants._
 
 _Please add your ideas here:_
