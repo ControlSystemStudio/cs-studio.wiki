@@ -33,5 +33,7 @@ Phone: (631)-732-7300
 _Details depend on specific interests of actual participants._
 
 _Please add your ideas here:_
+https://docs.google.com/document/d/1vLJ9T_N_4ExPZOdsZNS3UOVQCN5X9RhwlZ9mhb-rQtI/edit
 
+_Notes from the meeting:_
 https://docs.google.com/document/d/1Oe6aDGxId6R1nANHD1Kxs9tH7caE832eULO6JueX1YA/edit#heading=h.d8er19x4m034
