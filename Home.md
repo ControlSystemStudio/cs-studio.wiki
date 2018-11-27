@@ -38,5 +38,5 @@ Do you need Eclipse? Do you need to know Java? Find out!
 ## Collaborator Sites
 * Previous CSS page on Source Forge: http://cs-studio.sourceforge.net/
 * DESY: http://css.desy.de
-* SNS: [[SNS Version of CSS|SNS]], http://ics-web.sns.ornl.gov/css
+* SNS: [[SNS Version of CSS|SNS]], https://controlssoftware.sns.ornl.gov/
 * KEK: http://www-linac.kek.jp/cont/css/
